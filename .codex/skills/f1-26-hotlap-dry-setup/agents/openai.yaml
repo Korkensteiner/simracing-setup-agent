@@ -1,0 +1,4 @@
+interface:
+  display_name: "F1 26 Dry Hotlap"
+  short_description: "Build F1 26 dry hotlap setups"
+  default_prompt: "Use $f1-26-hotlap-dry-setup to build a dry Time Trial setup for F1 26."

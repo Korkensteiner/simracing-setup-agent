@@ -22,6 +22,8 @@ Alle Inhalte liegen im Ordner `docs/`.
 
 Geplante Struktur:
 
+- `.agents/` - Agentenleitfaeden, z. B. der generische Setup Agent.
+- `.codex/skills/` - repo-eigene Codex-Skills fuer wiederholbare Setup-Workflows.
 - `docs/simulations/` - Informationen zu einzelnen Simulatoren, Physikmodellen, Reifenverhalten und Setup-Menues.
 - `docs/tracks/` - Streckenprofile, wichtige Kurven, Kerbs, Bremspunkte und setup-relevante Besonderheiten.
 - `docs/setups/` - konkrete Setups nach Simulator, Fahrzeug, Strecke und Bedingungen.

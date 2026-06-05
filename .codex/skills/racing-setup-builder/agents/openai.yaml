@@ -1,0 +1,4 @@
+interface:
+  display_name: "Racing Setup Builder"
+  short_description: "Build simulator setup documents"
+  default_prompt: "Use $racing-setup-builder to create a structured racing setup for a simulator, car, track, session, and weather."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "F1 26 Wet Race"
+  short_description: "Build F1 26 wet race setups"
+  default_prompt: "Use $f1-26-race-wet-setup to build a wet race setup for F1 26."

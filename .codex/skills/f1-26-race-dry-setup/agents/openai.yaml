@@ -1,0 +1,4 @@
+interface:
+  display_name: "F1 26 Dry Race"
+  short_description: "Build F1 26 dry race setups"
+  default_prompt: "Use $f1-26-race-dry-setup to build a dry race setup for F1 26."

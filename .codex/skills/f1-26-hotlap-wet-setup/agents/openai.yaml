@@ -1,0 +1,4 @@
+interface:
+  display_name: "F1 26 Wet Hotlap"
+  short_description: "Build F1 26 wet hotlap setups"
+  default_prompt: "Use $f1-26-hotlap-wet-setup to build a wet Time Trial setup for F1 26."
