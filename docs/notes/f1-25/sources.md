@@ -8,7 +8,7 @@ Diese Datei sammelt Links, Videos, Guides und eigene Notizen, bevor daraus struk
 
 | Quelle | Thema | Status | Notizen |
 | --- | --- | --- | --- |
-| TBD | TBD | offen | Links hier eintragen und spaeter auswerten. |
+| https://www.overtake.gg/news/f1-25-track-guides.3245/ | F1 25 Track Guides, alle 24 Kalenderstrecken | uebernommen | Ausgewertet als kompakte Track- und Setup-Fokus-Notizen unter `docs/tracks/f1-25/`. |
 
 ## Statuswerte
 
