@@ -1,0 +1,55 @@
+# Operating system files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+*.local
+
+# Dependency and build folders
+node_modules/
+vendor/
+dist/
+build/
+out/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Archives and generated exports
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Large or local simulator data exports
+replays/
+telemetry/
+exports/
