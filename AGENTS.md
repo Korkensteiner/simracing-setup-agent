@@ -13,6 +13,7 @@ Empfohlene Struktur:
 - `docs/simulations/` fuer Grundlagen zu einzelnen Simulatoren, z. B. Physik, Reifenmodell, Wetter, Setup-Menues.
 - `docs/tracks/` fuer Streckenprofile, Bremspunkte, Kerbs, Hoehenunterschiede und typische Balance-Probleme.
 - `docs/setups/` fuer konkrete Setups, geordnet nach Simulator, Fahrzeug, Strecke und Bedingungen.
+- `docs/shared/` fuer allgemeine Setup-Prinzipien, die nicht an eine einzelne Simulation gebunden sind.
 - `docs/notes/` fuer Testprotokolle, Vergleiche und offene Fragen.
 
 Beispiel: `docs/setups/acc/gt3/spa-francorchamps/dry-baseline.md`.

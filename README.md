@@ -25,6 +25,7 @@ Geplante Struktur:
 - `docs/simulations/` - Informationen zu einzelnen Simulatoren, Physikmodellen, Reifenverhalten und Setup-Menues.
 - `docs/tracks/` - Streckenprofile, wichtige Kurven, Kerbs, Bremspunkte und setup-relevante Besonderheiten.
 - `docs/setups/` - konkrete Setups nach Simulator, Fahrzeug, Strecke und Bedingungen.
+- `docs/shared/` - allgemeine Setup-Prinzipien, die fuer mehrere Simulatoren nutzbar sind.
 - `docs/notes/` - Testnotizen, Vergleiche, offene Fragen und Erkenntnisse aus Stints.
 
 Beispiel fuer eine Setup-Datei:
