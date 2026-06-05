@@ -28,6 +28,8 @@ Geplante Struktur:
 - `docs/shared/` - allgemeine Setup-Prinzipien, die fuer mehrere Simulatoren nutzbar sind.
 - `docs/notes/` - Testnotizen, Vergleiche, offene Fragen und Erkenntnisse aus Stints.
 
+Aktuell angelegt sind Dokumentationsbereiche fuer `f1-25` und `f1-26`.
+
 Beispiel fuer eine Setup-Datei:
 
 ```text
