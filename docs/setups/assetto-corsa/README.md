@@ -21,6 +21,7 @@ docs/setups/assetto-corsa/
 | Track | Fahrzeug | Setup | Status |
 | --- | --- | --- | --- |
 | Red Bull Ring GP | Tatuus FA01 | [dry-baseline.md](red-bull-ring-gp/tatuus-fa01/dry-baseline.md) | Erste trockene Fahrbasis aus lokaler Tatuus-Baseline plus Track-Ableitung |
+| Red Bull Ring GP | Tatuus FA01 | [dry-hotlap.md](red-bull-ring-gp/tatuus-fa01/dry-hotlap.md) | Aggressive trockene Hotlap-Ableitung aus Baseline und Screenshot-Gears |
 
 ## Pflichtkontext
 

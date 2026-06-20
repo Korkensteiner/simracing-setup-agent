@@ -37,7 +37,7 @@
 | Aero | Front Wing `5`, Rear Wing `6` |
 | Alignment | Camber LF/RF `-3.2`, LR/RR `-2.1`; Toe LF/RF `4`, LR/RR `8` |
 | Dampers | Bump HF/LR/RR `23`; Fast Bump HF/LR/RR `31`; Rebound HF/LR/RR `15`; Fast Rebound HF/LR/RR `14` |
-| Drivetrain | Diff Power `20`, Diff Coast `80` |
+| Drivetrain | Diff Power `10`, Diff Coast `90` |
 | Gears | 1st `14/33` (`94 km/h`), 2nd `18/35` (`115 km/h`), 3rd `18/28` (`143 km/h`), 4th `21/27` (`173 km/h`), 5th `20/22` (`202 km/h`), 6th `26/24` (`242 km/h`) |
 | Suspension | Front ARB `28`, Rear ARB `2`; Spring HF `80`, LR/RR `94`; Rod Length HF `20`, LR/RR `17` |
 | Suspension Adv. | Packer Range LF/RF `30`, LR/RR `59` |
@@ -124,10 +124,10 @@ VALUE=15
 VALUE=15
 
 [DIFF_COAST]
-VALUE=80
+VALUE=90
 
 [DIFF_POWER]
-VALUE=20
+VALUE=10
 
 [FRONT_BIAS]
 VALUE=54
@@ -225,8 +225,8 @@ Stabile trockene Red-Bull-Ring-Basis fuer den Tatuus FA01: guter Topspeed auf de
 
 - Einlenken: Etwas weniger Frontfluegel und Front-Toe als die lokale Baseline, dadurch ruhiger auf den Geraden und beim harten Bremsen.
 - Kurvenmitte: Front ARB leicht weicher und Rear ARB minimal aktiver, damit das Auto in T3/T4 und Sektor 3 besser rotiert.
-- Traktion: Diff Power hoeher als Baseline fuer besseren Vortrieb bergauf; Rear ARB bleibt niedrig, um Wheelspin nicht zu provozieren.
-- Bremsstabilitaet: Front Bias `54` und Diff Coast `80` geben mehr Sicherheit fuer T3/T4 als ein reines Hotlap-Setup.
+- Traktion: Diff Power `10` ist offen und sicher; Rear ARB bleibt niedrig, um Wheelspin nicht zu provozieren.
+- Bremsstabilitaet: Front Bias `54` und Diff Coast `90` geben maximale Sicherheit fuer T3/T4.
 - Kerbs/Bodenwellen: Fast Bump minimal weicher als Baseline, damit Exit-Kerbs das Auto weniger versetzen.
 - Reifenverschleiss/Temperatur: Cold Pressure bleibt bei `17`, bis heisse Druecke und Temperaturbild gemessen sind.
 
@@ -237,8 +237,8 @@ Stabile trockene Red-Bull-Ring-Basis fuer den Tatuus FA01: guter Topspeed auf de
 | Front Wing `6 -> 5`, Rear Wing `6 -> 6` | Red Bull Ring braucht Topspeed, aber der Tatuus darf in Sektor 3 nicht lose werden. | Weniger Drag und ruhigere Front; bei Untersteuern in Sektor 3 wieder Front Wing `6` testen. |
 | Front ARB `30 -> 28` | Mehr mechanische Frontarbeit in T3/T4 und Zielkurven. | Besserer Kurveneingang, weniger Schieben; kann bei schnellen Richtungswechseln minimal weicher wirken. |
 | Rear ARB `0 -> 2` | Etwas mehr Rotation ohne die Traktion komplett zu opfern. | Auto dreht williger in T3/T4; bei Wheelspin wieder `1` oder `0`. |
-| Diff Power `10 -> 20` | Baseline ist sehr offen; bergauf aus T1/T3 braucht der Tatuus mehr Vortrieb. | Bessere Beschleunigung, aber mehr Risiko fuer Power-Oversteer bei zu fruehem Vollgas. |
-| Diff Coast `90 -> 80` | T3/T4 brauchen Rotation beim Einlenken, T4 bleibt aber downhill kritisch. | Weniger Einlenk-Untersteuern; wenn Heck beim Trailbraking kommt, zurueck auf `85-90`. |
+| Diff Power bleibt `10` | Der Tatuus erlaubt nur `10/50/90`; fuer eine stabile Baseline ist die offene Stufe am sichersten. | Gut kontrollierbarer Kurvenausgang; fuer Hotlap kann `50` getestet werden. |
+| Diff Coast bleibt `90` | T4 ist downhill kritisch und braucht Bremsstabilitaet. | Sehr stabiles Bremsen/Coasten; weniger Rotation als Hotlap. |
 | Front Bias `53 -> 54` | T4 ist bergab und instabiler als T1/T3. | Mehr Bremsruhe; bei Front-Lockups wieder `53`. |
 | Front Toe `5 -> 4` | Lange Geraden und kurze Runde bestrafen unnoetigen Scrub. | Etwas mehr Topspeed und weniger Fronttemperatur; weniger aggressives Initial-Einlenken. |
 | Front Camber `-3.1 -> -3.2`, Rear Camber `-2.2 -> -2.1` | Front fuer Sektor 3 staerken, Hinterachse fuer Traktion schonen. | Mehr Frontgriff, stabilere Hinterreifen am Ausgang; per Temperaturbild validieren. |
@@ -251,8 +251,8 @@ Stabile trockene Red-Bull-Ring-Basis fuer den Tatuus FA01: guter Topspeed auf de
 | --- | --- |
 | Untersteuern in Sektor 3 | Front Wing `5 -> 6` oder Front ARB `28 -> 27`; nur eine Aenderung testen. |
 | Zu wenig Topspeed vor T3/T4 | Front Wing `5 -> 4`; wenn Sektor 3 instabil wird, wieder `5`. |
-| Wheelspin aus T1/T3 | Diff Power `20 -> 15` oder Rear ARB `2 -> 1`; danach Rear Pressure/Temperaturen pruefen. |
-| Heck kommt beim Bremsen in T4 | Front Bias `54 -> 55` oder Diff Coast `80 -> 85`. |
+| Wheelspin aus T1/T3 | Diff Power bei `10` lassen, Rear ARB `2 -> 1`; danach Rear Pressure/Temperaturen pruefen. |
+| Heck kommt beim Bremsen in T4 | Front Bias `54 -> 55`; Diff Coast bleibt `90`. |
 | Front-Lockups T3/T4 | Front Bias `54 -> 53` oder Brake Power `100 -> 98`. |
 | Auto wirkt in schnellen Kurven nervoes | Rear Wing `6 -> 7` oder Rear Camber `-2.1 -> -2.2`. |
 | Reifen werden zu heiss | Toe vorn `4 -> 3`, Sliding reduzieren, Cold Pressure nach heissen Druecken korrigieren. |
