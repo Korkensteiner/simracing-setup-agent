@@ -8,6 +8,9 @@ Dieser Bereich enthaelt konkrete F1-26-Setups. Da F1 26 als F1-25-nahe Basis mit
 
 ```text
 docs/setups/f1-26/
+  generic/
+    audi/
+      dry-balanced.md
   australia/
     mercedes/
       dry-time-trial.md

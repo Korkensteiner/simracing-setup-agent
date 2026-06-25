@@ -17,6 +17,7 @@ Quellen:
 | Aerodynamik | Rear Wing | 0 | 50 | Stufen |
 | Transmission | Differential Adjustment On Throttle | 10 | 100 | % |
 | Transmission | Differential Adjustment Off Throttle | 10 | 100 | % |
+| Transmission | Engine Braking | 0 | 100 | % |
 | Suspension Geometry | Front Camber | -3.50 | -2.50 | Grad |
 | Suspension Geometry | Rear Camber | -2.20 | -0.70 | Grad |
 | Suspension Geometry | Front Toe | 0.00 | 0.50 | Grad |
@@ -36,17 +37,17 @@ Quellen:
 
 ## F1Laps Australia Meta-Setup
 
-F1Laps' F1-26-Australia-Meta am 2026-06-05:
+F1Laps' F1-26-Australia-Dry-Meta am 2026-06-25:
 
 | Bereich | Werte |
 | --- | --- |
-| Aerodynamik | Front `25`, Rear `25` |
-| Transmission | On Throttle `60%`, Off Throttle `40%` |
-| Geometry | Front Camber `-3.50`, Rear Camber `-2.00`, Front Toe `0.04`, Rear Toe `0.13` |
-| Suspension | Front Suspension `37`, Rear Suspension `13.50`, Front ARB `12.50`, Rear ARB `8` |
-| Ride Height | Front `24`, Rear `50` |
-| Brakes | Pressure `99%`, Bias `56%` |
-| Tyres | Front `24.20 psi`, Rear `21.30 psi` |
+| Aerodynamik | Front `37`, Rear `25` |
+| Transmission | On Throttle `85%`, Off Throttle `35%`, Engine Braking `50%` |
+| Geometry | Front Camber `-3.50`, Rear Camber `-2.00`, Front Toe `0.00`, Rear Toe `0.10` |
+| Suspension | Front Suspension `39`, Rear Suspension `10`, Front ARB `3`, Rear ARB `11` |
+| Ride Height | Front `22`, Rear `46` |
+| Brakes | Pressure `100%`, Bias `56%` |
+| Tyres | Front `28.50 psi`, Rear `21.50 psi` |
 
 ## Dokumentationsregel
 

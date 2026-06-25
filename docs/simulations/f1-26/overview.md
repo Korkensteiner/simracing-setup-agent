@@ -17,6 +17,10 @@ Stand der Auswertung: 2026-06-05. F1Laps listet fuer F1 26 aktuell `25` Tracks, 
 - Keine Track-Dateien duplizieren, solange sich Layout oder Fahrverhalten nicht nachweisbar unterscheiden.
 - Madrid ist als eigene F1-26-Abweichung dokumentiert, weil es keine F1-25-Basisdatei gibt.
 
+## Fahrzeug-Performance
+
+Alex Gillons Performance-Index fuer den F1 25: 2026 Season Pack wird in `docs/notes/f1-26/car-performance-index.md` dokumentiert. Fuer Setups ohne Equal Performance ist Mercedes die Referenz; Ferrari, McLaren und Red Bull bilden die Topgruppe, waehrend Cadillac und Aston Martin deutlich weiter hinten eingeordnet sind.
+
 ## Zu dokumentieren
 
 - Spielversion und Patchstand
