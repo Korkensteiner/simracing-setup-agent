@@ -1,23 +1,23 @@
-# Belgium - Spa-Francorchamps
+﻿# Belgium - Spa-Francorchamps
 
-Quelle: https://www.overtake.gg/news/f1-25-track-guides.3245/page/belgium-spa-francorchamps.347/
+Source: https://www.overtake.gg/news/f1-25-track-guides.3245/page/belgium-spa-francorchamps.347/
 
-## Charakter
+## Character
 
-Lange, schnelle Strecke mit starkem Momentum-Fokus. Sektor 1 und 3 brauchen Topspeed, Sektor 2 verlangt Aero-Balance, Vertrauen und konstante Linie.
+Long, fast track with a strong momentum focus. Sectors 1 and 3 need top speed; sector 2 demands aero balance, trust, and a consistent line.
 
-## Setup-Fokus
+## Setup Focus
 
-- Aero: mittel; Kompromiss aus Kemmel/DRS und Sektor-2-Grip.
-- Stabilitaet: Eau Rouge/Raidillon und schnelle Sektor-2-Kurven.
-- Traktion: La Source, Bruxelles und Bus Stop.
-- Bremsen: Les Combes und Bus Stop als wichtigste Zonen.
+- Aero: medium; compromise between Kemmel/DRS and sector 2 grip.
+- Stability: Eau Rouge/Raidillon and fast sector 2 corners.
+- Traction: La Source, Bruxelles, and Bus Stop.
+- Brakes: Les Combes and Bus Stop as the most important zones.
 
-## Track-Hinweise
+## Track Notes
 
-La Source-Ausgang bestimmt Eau Rouge und Kemmel. Les Combes braucht Trail-Braking und saubere Track-Limits. Bus Stop entscheidet ueber Start/Ziel und ist ein guter Setup-Test fuer Rotation.
+La Source exit determines Eau Rouge and Kemmel. Les Combes needs trail braking and clean track limits. Bus Stop decides start/finish and is a good setup test for rotation.
 
-## Offene Tests
+## Open Tests
 
-- Fluegelkompromiss fuer Rennen gegen Qualifying pruefen.
-- Reifenverhalten in langem Sektor 2 beobachten.
+- Check wing compromise for race versus qualifying.
+- Monitor tyre behaviour in the long sector 2.

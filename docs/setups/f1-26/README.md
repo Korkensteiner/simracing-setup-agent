@@ -1,10 +1,10 @@
 # F1 26 - Setup Index
 
-## Zweck
+## Purpose
 
-Dieser Bereich enthaelt konkrete F1-26-Setups. Da F1 26 als F1-25-nahe Basis mit anderen Autos behandelt wird, muss jedes Setup das verwendete Team/Fahrzeug eindeutig nennen.
+This area contains concrete F1 26 setups. Because F1 26 is treated as an F1 25-adjacent baseline with different cars, every setup must clearly name the team/vehicle used.
 
-## Empfohlene Struktur
+## Recommended Structure
 
 ```text
 docs/setups/f1-26/
@@ -19,26 +19,26 @@ docs/setups/f1-26/
       dry-time-trial.md
 ```
 
-## Pflichtkontext
+## Required Context
 
-Jedes Setup braucht:
+Every setup needs:
 
-- Track und Layout
-- Team/Fahrzeug
-- Equal Performance: ja/nein/unbekannt
-- Modus: Time Trial, Qualifying oder Race
-- Controller/Wheel und Fahrhilfen
-- Wetter, Reifenmischung, Track-Temperatur und Spritlast
+- track and layout
+- team/vehicle
+- Equal Performance: yes/no/unknown
+- mode: Time Trial, Qualifying, or Race
+- controller/wheel and assists
+- weather, tyre compound, track temperature, and fuel load
 
-## Setup-Ziele
+## Setup Targets
 
-Nutze klare Dateinamen:
+Use clear file names:
 
-- `dry-time-trial.md` fuer Hotlap-Pace
-- `dry-race-stable.md` fuer reproduzierbare Rennpace
-- `wet-race.md` fuer Regenrennen
-- `controller-stable.md` fuer kontrollierbares Fahrverhalten
+- `dry-time-trial.md` for hotlap pace
+- `dry-race-stable.md` for reproducible race pace
+- `wet-race.md` for wet races
+- `controller-stable.md` for controllable handling
 
-## Vergleichbarkeit
+## Comparability
 
-F1-25-Werte sind nur Startpunkte. Bei F1 26 muessen Fluegel, Differential, Ride Height und Reifendruecke wegen anderer Autos erneut validiert werden.
+F1 25 values are only starting points. In F1 26, wings, differential, ride height, and tyre pressures must be revalidated because the cars are different.

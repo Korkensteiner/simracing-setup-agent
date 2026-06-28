@@ -31,6 +31,6 @@ Use the F1 26 template. Mark missing F1 26 wet data and separate it from F1 25-d
 ## Quality Check
 
 - Session is F1 26 wet race, not wet hotlap.
-- `Fahrzeug/Team` is documented.
+- `Vehicle/Team` is documented.
 - Setup remains predictable with fuel and tyre age.
 - Wet-risk notes cover traction, lockups, kerbs, and tyre temperatures.

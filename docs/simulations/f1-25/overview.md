@@ -1,21 +1,21 @@
 # F1 25 - Simulation Overview
 
-## Zweck
+## Purpose
 
-Diese Datei sammelt Grundinformationen zu F1 25 als Simulation. Hier gehoeren keine einzelnen Track-Setups hinein, sondern uebergeordnete Erkenntnisse, die fuer mehrere Strecken gelten.
+This file collects basic information about F1 25 as a simulation. Individual track setups do not belong here; this file is for higher-level findings that apply to multiple tracks.
 
-## Zu dokumentieren
+## To Document
 
-- Spielversion und Patchstand
-- Fahrhilfen und Controller-/Wheel-Konfiguration
-- relevante Setup-Menues und Einstellbereiche
-- Reifenverhalten und Temperaturfenster
-- Einfluss von Wetter, Track-Grip und Session-Typ
-- Unterschiede zwischen Time Trial, Karriere, Grand Prix und Multiplayer
+- game version and patch level
+- assists and controller/wheel configuration
+- relevant setup menus and adjustment ranges
+- tyre behaviour and temperature windows
+- influence of weather, track grip, and session type
+- differences between Time Trial, Career, Grand Prix, and Multiplayer
 
-## Offene Punkte
+## Open Points
 
-- Welche Spielversion dient als Referenz?
-- Welche Fahrhilfen werden standardmaessig genutzt?
-- Werden Setups fuer Wheel, Controller oder beides dokumentiert?
-- Welche Modi sind wichtig: Time Trial, Rennen, Karriere oder Liga?
+- Which game version serves as the reference?
+- Which assists are used by default?
+- Are setups documented for wheel, controller, or both?
+- Which modes matter: Time Trial, Race, Career, or League?

@@ -1,23 +1,23 @@
 # Assetto Corsa - Sources
 
-## Zweck
+## Purpose
 
-Diese Datei sammelt Quellen und Auswertungsstatus fuer Assetto Corsa.
+This file collects sources and evaluation status for Assetto Corsa.
 
-## Quellenliste
+## Source List
 
-| Quelle | Thema | Status | Notizen |
+| Source | Topic | Status | Notes |
 | --- | --- | --- | --- |
-| https://steamcommunity.com/sharedfiles/filedetails/?id=2231125504 | Beginner Setup Guide: Aero, Alignment, Dampers, Drivetrain, Gears, Suspension, Brakes, Tyres, Troubleshooting | uebernommen | Am 2026-06-15 gelesen. Steam markiert die Seite als entfernt/inkompatibel; daher nur als allgemeine Grundlage, nicht als harte Meta. |
-| docs/shared/setup-principles.md | Simulatoruebergreifende Setup-Grundlagen | uebernommen | Reihenfolge und Symptomlogik fuer Assetto Corsa angepasst. |
+| https://steamcommunity.com/sharedfiles/filedetails/?id=2231125504 | Beginner Setup Guide: Aero, Alignment, Dampers, Drivetrain, Gears, Suspension, Brakes, Tyres, Troubleshooting | adopted | Read on 2026-06-15. Steam marks the page as removed/incompatible; therefore used only as general fundamentals, not hard meta. |
+| docs/shared/setup-principles.md | Cross-simulator setup fundamentals | adopted | Order and symptom logic adapted for Assetto Corsa. |
 
-## Statuswerte
+## Status Values
 
-- `offen`: Quelle wurde gesammelt, aber noch nicht ausgewertet.
-- `geprueft`: Inhalt wurde gelesen und grob bewertet.
-- `uebernommen`: Relevante Punkte wurden in passende Dokumente uebertragen.
-- `verworfen`: Quelle war unpassend, veraltet oder nicht belastbar.
+- `open`: source was collected but not evaluated yet.
+- `checked`: content was read and roughly assessed.
+- `adopted`: relevant points were transferred into suitable documents.
+- `discarded`: source was unsuitable, outdated, or not robust.
 
-## Quellenqualitaet
+## Source Quality
 
-Die Steam-Quelle ist ein Community-Guide und keine offizielle Physikdokumentation. Sie ist hilfreich fuer Grundlagen und Troubleshooting, aber nicht ausreichend fuer konkrete Wertebereiche, optimale Reifendrucke oder car-spezifische Setups.
+The Steam source is a community guide, not official physics documentation. It is useful for fundamentals and troubleshooting, but not sufficient for concrete value ranges, optimal tyre pressures, or car-specific setups.

@@ -1,16 +1,16 @@
 # F1 26 - F1Laps Setup Meta Analysis
 
-## Quelle und Methode
+## Source and Method
 
-Quelle: https://www.f1laps.com/f1-26/setups/
+Source: https://www.f1laps.com/f1-26/setups/
 
-Auswertung am 2026-06-25. Betrachtet wurden die F1Laps-Dry-Meta-Seiten aller `25` F1-26-Strecken. F1Laps beschreibt diese Meta-Seiten als Analyse der `100` schnellsten Setups pro Strecke. Die Werte unten sind die streckenuebergreifenden Medianwerte dieser Track-Meta-Setups, nicht die Rohdaten einzelner User-Setups.
+Evaluated on 2026-06-25. The F1Laps dry meta pages of all `25` F1 26 tracks were reviewed. F1Laps describes these meta pages as an analysis of the `100` fastest setups per track. The values below are the cross-track median values of these track-meta setups, not the raw data of individual user setups.
 
-Wichtig: Ein globaler Median ist ein Baseline-Werkzeug. Er ersetzt kein streckenspezifisches Setup, weil Aero-Level, Kerbverhalten und Traktionsanforderung stark variieren.
+Important: a global median is a baseline tool. It does not replace a track-specific setup because aero level, kerb behaviour, and traction demand vary strongly.
 
-## Track-Abdeckung
+## Track Coverage
 
-| Track | Meta-Seite | Ausgewertet |
+| Track | Meta Page | Evaluated |
 | --- | --- | ---: |
 | abudhabi | https://www.f1laps.com/f1-26/setups/abudhabi/meta/ | 1 |
 | australia | https://www.f1laps.com/f1-26/setups/australia/meta/ | 1 |
@@ -38,12 +38,12 @@ Wichtig: Ein globaler Median ist ein Baseline-Werkzeug. Er ersetzt kein strecken
 | spain | https://www.f1laps.com/f1-26/setups/spain/meta/ | 1 |
 | usa | https://www.f1laps.com/f1-26/setups/usa/meta/ | 1 |
 
-## Globales Dry-Median-Meta-Setup
+## Global Dry Median Meta Setup
 
-| Bereich | Parameter | Median | Schnitt | Spannweite |
+| Area | Parameter | Median | Average | Range |
 | --- | --- | ---: | ---: | --- |
-| Aerodynamik | Front Wing | `39` | `37.66` | `8-50` |
-| Aerodynamik | Rear Wing | `27` | `26.34` | `0-50` |
+| Aerodynamics | Front Wing | `39` | `37.66` | `8-50` |
+| Aerodynamics | Rear Wing | `27` | `26.34` | `0-50` |
 | Transmission | On-throttle Differential | `90%` | `89.40%` | `65-100%` |
 | Transmission | Off-throttle Differential | `37.5%` | `37.60%` | `25-55%` |
 | Transmission | Engine Braking | `50%` | `50.00%` | `50-50%` |
@@ -64,7 +64,7 @@ Wichtig: Ein globaler Median ist ein Baseline-Werkzeug. Er ersetzt kein strecken
 | Tyres | Rear Right Pressure | `21.3 psi` | `21.51 psi` | `20.5-24.5` |
 | Tyres | Rear Left Pressure | `21.3 psi` | `21.49 psi` | `20.5-24.5` |
 
-## Track-Meta-Kurzwerte
+## Track Meta Short Values
 
 | Track | FW | RW | Diff On | Diff Off | EB | FS | RS | FARB | RARB | FRH | RRH | BB | FP | RP |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -94,21 +94,21 @@ Wichtig: Ein globaler Median ist ein Baseline-Werkzeug. Er ersetzt kein strecken
 | abudhabi | 38 | 25 | 90 | 40 | 50 | 37 | 13 | 11.5 | 5 | 21 | 44.5 | 55 | 24.5 | 21.15 |
 | imola | 50 | 38 | 100 | 55 | 50 | 40 | 14 | 4 | 9 | 23 | 44 | 56 | 29.5 | 24.5 |
 
-Legende: `FW/RW` = Front/Rear Wing, `EB` = Engine Braking, `FS/RS` = Front/Rear Suspension, `FARB/RARB` = Front/Rear Anti-Roll Bar, `FRH/RRH` = Front/Rear Ride Height, `BB` = Front Brake Bias, `FP/RP` = Front/Rear Tyre Pressure. Wenn links/rechts abweichen, sind beide Werte als `rechts/links` notiert.
+Legend: `FW/RW` = Front/Rear Wing, `EB` = Engine Braking, `FS/RS` = Front/Rear Suspension, `FARB/RARB` = Front/Rear Anti-Roll Bar, `FRH/RRH` = Front/Rear Ride Height, `BB` = Front Brake Bias, `FP/RP` = Front/Rear Tyre Pressure. If left/right differ, both values are noted as `right/left`.
 
-## Praktische Ableitung
+## Practical Derivation
 
-- Aero: Global `39/27` ist nur eine Mixed-Track-Basis. Monza, Las Vegas, Spa und Azerbaijan brauchen deutlich weniger Heckfluegel; Monaco, Singapore, Madrid und Imola liegen am oberen Ende.
-- Transmission: On-throttle-Diff `90%` ist die neue Median-Basis fuer Dry-Time-Trial. Bei Wheelspin zuerst auf `85%` oder `80%` oeffnen, bevor Aero oder Reifendrucke veraendert werden.
-- Engine Braking: Alle ausgewerteten Dry-Meta-Seiten stehen bei `50%`; Abweichungen sollten als gezielter Test dokumentiert werden.
-- Geometry: Camber und Toe sind fast fixiert: Front Camber `-3.50`, Rear Camber `-2.00`, Front Toe `0.00`, Rear Toe `0.10`.
-- Suspension: Die Front bleibt sehr steif (`39` Median), das Heck mittel-weich (`13` Median). ARBs sind nicht extrem; `7/9` ist ein reproduzierbarer Startpunkt.
-- Ride Height: `22/46` ist die trockene Median-Plattform. Fuel, Kerbs und Bottoming koennen hoehere Werte erzwingen.
-- Brakes: `100%` Pressure und `56%` Bias sind die Dry-Meta-Basis. Bei Front-Lockups Bias in `1%`-Schritten senken oder Pressure auf `99%`.
-- Tyres: Frontdruck `26.0 psi` ist deutlich hoeher als in der fruehen Stichprobe; Rear `21.3 psi` bleibt moderat. Track-spezifische Frontwerte streuen stark von `22.9` bis `29.5 psi`.
+- Aero: Global `39/27` is only a mixed-track baseline. Monza, Las Vegas, Spa, and Azerbaijan need significantly less rear wing; Monaco, Singapore, Madrid, and Imola sit at the upper end.
+- Transmission: On-throttle diff `90%` is the new median baseline for dry Time Trial. With wheelspin, first open to `85%` or `80%` before changing aero or tyre pressures.
+- Engine Braking: All evaluated dry meta pages sit at `50%`; deviations should be documented as targeted tests.
+- Geometry: Camber and toe are nearly fixed: front camber `-3.50`, rear camber `-2.00`, front toe `0.00`, rear toe `0.10`.
+- Suspension: The front remains very stiff (`39` median), the rear medium-soft (`13` median). ARBs are not extreme; `7/9` is a reproducible starting point.
+- Ride Height: `22/46` is the dry median platform. Fuel, kerbs, and bottoming can force higher values.
+- Brakes: `100%` pressure and `56%` bias are the dry-meta baseline. With front lockups, lower bias in `1%` steps or pressure to `99%`.
+- Tyres: Front pressure `26.0 psi` is significantly higher than in the early sample; rear `21.3 psi` remains moderate. Track-specific front values vary strongly from `22.9` to `29.5 psi`.
 
-## Datenqualitaet
+## Data Quality
 
-- Quelle ist live und kann sich aendern; Werte wurden am 2026-06-25 ausgelesen.
-- F1Laps-Meta-Seiten aggregieren laut Seitentext die schnellsten `100` Setups pro Strecke, aber die Rohverteilung ist nicht sichtbar.
-- Die Werte sind Dry-Meta. Wet-Setups muessen separat ausgewertet werden.
+- The source is live and can change; values were read on 2026-06-25.
+- According to page text, F1Laps meta pages aggregate the fastest `100` setups per track, but the raw distribution is not visible.
+- The values are dry meta. Wet setups must be evaluated separately.

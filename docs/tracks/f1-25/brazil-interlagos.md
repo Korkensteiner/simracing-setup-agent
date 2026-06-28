@@ -1,23 +1,23 @@
-# Brazil - Interlagos
+﻿# Brazil - Interlagos
 
-Quelle: https://www.overtake.gg/news/f1-25-track-guides.3245/page/brazil-aut%C3%B3dromo-jos%C3%A9-carlos-pace.363/
+Source: https://www.overtake.gg/news/f1-25-track-guides.3245/page/brazil-aut%C3%B3dromo-jos%C3%A9-carlos-pace.363/
 
-## Charakter
+## Character
 
-Kurze, gegen den Uhrzeigersinn gefahrene Strecke mit Hoehenwechseln, wechselhaftem Rhythmus und starkem Fokus auf Kurvenausgaenge. Wetter und Reifen koennen grosse Unterschiede machen.
+Short counter-clockwise track with elevation changes, shifting rhythm, and a strong focus on corner exits. Weather and tyres can make a large difference.
 
-## Setup-Fokus
+## Setup Focus
 
-- Aero: mittel; genug Grip fuer Sektor 2, aber Speed bergauf behalten.
-- Traktion: Senna-S, langsame Hairpins und Juncao.
-- Bremsen: T1 und T4 muessen stabil bleiben.
-- Reifen: Hinterachse in langsamen Ausgaengen schonen.
+- Aero: medium; enough grip for sector 2, but keep uphill speed.
+- Traction: Senna-S, slow hairpins, and Juncao.
+- Brakes: T1 and T4 must remain stable.
+- Tyres: protect the rear axle on slow exits.
 
-## Track-Hinweise
+## Track Notes
 
-Senna-S-Ausgang bestimmt die Reta Oposta. Sektor 2 ist rhythmisch und leicht zu ueberfahren. Juncao-Ausgang ist der wichtigste Traktionspunkt fuer Start/Ziel.
+Senna-S exit determines the Reta Oposta. Sector 2 is rhythmic and easy to overdrive. Juncao exit is the most important traction point for start/finish.
 
-## Offene Tests
+## Open Tests
 
-- Regensetup als eigenes Dokument vorbereiten.
-- Balance fuer Sektor 2 gegen Topspeed bergauf vergleichen.
+- Prepare wet setup as a separate document.
+- Compare balance for sector 2 against uphill top speed.

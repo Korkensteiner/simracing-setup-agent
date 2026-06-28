@@ -1,21 +1,21 @@
 # F1 25 - Sources
 
-## Zweck
+## Purpose
 
-Diese Datei sammelt Links, Videos, Guides und eigene Notizen, bevor daraus strukturierte Track- oder Setup-Dokumente entstehen.
+This file collects links, videos, guides, and own notes before they become structured track or setup documents.
 
-## Quellenliste
+## Source List
 
-| Quelle | Thema | Status | Notizen |
+| Source | Topic | Status | Notes |
 | --- | --- | --- | --- |
-| https://www.overtake.gg/news/f1-25-track-guides.3245/ | F1 25 Track Guides, alle 24 Kalenderstrecken | uebernommen | Ausgewertet als kompakte Track- und Setup-Fokus-Notizen unter `docs/tracks/f1-25/`. |
-| https://www.f1laps.com/f1-25/setups/ | F1 25 Setup-Datenbank und Meta-Setups | uebernommen | Wertebereiche, Setup-Struktur und erste 5 Dry-Setups je Kalenderstrecke ausgewertet. Details siehe `docs/notes/f1-25/setup-meta-analysis.md`. |
-| https://traxion.gg/f1-25-setup-guide/ | F1 25 Setup-Erklaerung und Setup-Wirkung | uebernommen | Allgemeine Prinzipien nach `docs/shared/setup-principles.md`, F1-25-spezifische Punkte nach `docs/notes/f1-25/setup-guide-essences.md` uebertragen. |
-| https://simracingsetup.com/ea-sports-f1/f1-25-how-to-create-the-perfect-car-setup/ | Schrittweiser F1-25-Setup-Workflow und Handling-Fixes | uebernommen | Workflow, Race-vs-Time-Trial-Unterschiede und Diagnose-Tabelle uebertragen. |
+| https://www.overtake.gg/news/f1-25-track-guides.3245/ | F1 25 track guides, all 24 calendar tracks | adopted | Evaluated as compact track and setup-focus notes under `docs/tracks/f1-25/`. |
+| https://www.f1laps.com/f1-25/setups/ | F1 25 setup database and meta setups | adopted | Value ranges, setup structure, and first 5 dry setups per calendar track evaluated. Details in `docs/notes/f1-25/setup-meta-analysis.md`. |
+| https://traxion.gg/f1-25-setup-guide/ | F1 25 setup explanation and setup effects | adopted | General principles transferred to `docs/shared/setup-principles.md`, F1 25-specific points to `docs/notes/f1-25/setup-guide-essences.md`. |
+| https://simracingsetup.com/ea-sports-f1/f1-25-how-to-create-the-perfect-car-setup/ | Step-by-step F1 25 setup workflow and handling fixes | adopted | Workflow, race-vs-Time-Trial differences, and diagnosis table transferred. |
 
-## Statuswerte
+## Status Values
 
-- `offen`: Quelle wurde gesammelt, aber noch nicht ausgewertet.
-- `geprueft`: Inhalt wurde gelesen und grob bewertet.
-- `uebernommen`: Relevante Punkte wurden in passende Dokumente uebertragen.
-- `verworfen`: Quelle war unpassend, veraltet oder nicht belastbar.
+- `open`: source was collected but not evaluated yet.
+- `checked`: content was read and roughly assessed.
+- `adopted`: relevant points were transferred into suitable documents.
+- `discarded`: source was unsuitable, outdated, or not robust.

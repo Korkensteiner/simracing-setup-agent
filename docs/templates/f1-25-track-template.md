@@ -1,14 +1,14 @@
 # Track Name
 
-## Charakter
+## Character
 
 - Downforce-Level: TBD
-- Reifenbelastung: TBD
-- Topspeed-Relevanz: TBD
-- Traktions-Relevanz: TBD
-- Kerb-Nutzung: TBD
+- Tyre Load: TBD
+- Top-Speed Relevance: TBD
+- Traction Relevance: TBD
+- Kerb Usage: TBD
 
-## Bremszonen
+## Braking Zones
 
 TBD
 
@@ -16,7 +16,7 @@ TBD
 
 TBD
 
-## Traktion
+## Traction
 
 TBD
 
@@ -24,17 +24,17 @@ TBD
 
 TBD
 
-## Reifen & Temperaturen
+## Tyres & Temperatures
 
 TBD
 
-## Setup-Hinweise
+## Setup Notes
 
 - Qualifying: TBD
-- Rennen: TBD
-- Regen: TBD
+- Race: TBD
+- Rain: TBD
 - Controller/Wheel: TBD
 
-## Quellen
+## Sources
 
 - TBD

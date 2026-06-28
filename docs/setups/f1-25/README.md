@@ -1,10 +1,10 @@
 # F1 25 - Setup Index
 
-## Zweck
+## Purpose
 
-Dieser Bereich enthaelt konkrete F1-25-Setups. Setups werden nach Strecke, Modus und Ziel sortiert.
+This area contains concrete F1 25 setups. Setups are sorted by track, mode, and target.
 
-## Empfohlene Struktur
+## Recommended Structure
 
 ```text
 docs/setups/f1-25/
@@ -15,15 +15,15 @@ docs/setups/f1-25/
     dry-race-low-downforce.md
 ```
 
-## Setup-Ziele
+## Setup Targets
 
-Nutze klare Namen fuer den Einsatzzweck:
+Use clear names for the intended purpose:
 
-- `dry-race-stable.md` fuer ein stabiles Rennsetup
-- `dry-qualifying.md` fuer maximale Rundenzeit
-- `wet-race.md` fuer Regenrennen
-- `controller-stable.md` fuer kontrollierbares Fahrverhalten mit Controller
+- `dry-race-stable.md` for a stable race setup
+- `dry-qualifying.md` for maximum lap time
+- `wet-race.md` for wet races
+- `controller-stable.md` for controllable handling with a controller
 
-## Vergleichbarkeit
+## Comparability
 
-Jedes Setup sollte Testbedingungen, Rundenzeiten, Reifenalter und subjektives Fahrgefuehl getrennt notieren.
+Each setup should document test conditions, lap times, tyre age, and subjective handling feel separately.

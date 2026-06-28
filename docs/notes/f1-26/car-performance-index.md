@@ -1,53 +1,53 @@
 # F1 26 - Car Performance Index
 
-## Quelle und Methode
+## Source and Method
 
-Primaerquelle: Alex Gillon auf X, `F1 26 DLC car performance breakdown`, veroeffentlicht am 2026-05-27.
+Primary source: Alex Gillon on X, `F1 26 DLC car performance breakdown`, published on 2026-05-27.
 
 - Tweet: https://x.com/Alex_Gillon/status/2059694884798214373
 - Direkt abrufbarer Tweet-Text: `F1 26 DLC car performance breakdown`
-- Tweet-Media: Performance-Index-Grafik wurde ueber eine Reddit-Spiegelung mit Quellenhinweis `Source: Alex Gillon, X` sichtbar.
-- Reddit-Spiegelung und Kommentare: https://www.reddit.com/r/F1Game/comments/1tpzlwz/f1_26_car_performance/
+- Tweet media: the performance-index graphic was visible through a Reddit mirror with source note `Source: Alex Gillon, X`.
+- Reddit mirror and comments: https://www.reddit.com/r/F1Game/comments/1tpzlwz/f1_26_car_performance/
 
-Die Werte sind keine Telemetrie und keine offiziellen EA/Codemasters-Rohwerte. Sie sind als Community-/Creator-Performance-Einschaetzung fuer F1 25: 2026 Season Pack zu behandeln.
+The values are not telemetry and not official EA/Codemasters raw values. Treat them as a community/creator performance assessment for F1 25: 2026 Season Pack.
 
-## Performance-Reihenfolge
+## Performance Order
 
-| Rang | Team/Fahrzeug | Abstand laut Grafik | Setup-/Vergleichsnotiz |
+| Rank | Team/Vehicle | Gap According to Graphic | Setup/Comparison Note |
 | ---: | --- | --- | --- |
-| 1 | Mercedes | Referenz / schnellstes Auto | Benchmark fuer Non-Equal-Performance-Vergleiche. |
-| 2 | Ferrari | Kommentar: Abstand zu Mercedes unklar; laut Reddit nicht so gross wie erwartet | Nicht direkt mit Mercedes-Setups gleichsetzen, aber Topgruppe. |
-| 3 | McLaren | `Small Gap` zu Ferrari | Sehr nahe an Ferrari; Community diskutiert, ob McLaren vor Ferrari stehen sollte. |
-| 4 | Red Bull | `Slightly Bigger Gap` hinter McLaren | Ende der klaren Topgruppe; Abstand zu McLaren groesser als Ferrari-McLaren. |
-| 5 | Alpine | `Pretty Similar` zu Haas/Audi | Beginn der oberen Mittelfeldgruppe. |
-| 6 | Haas | `Pretty Similar` zu Alpine/Audi | Mittelfeld; direkte Vergleiche mit Alpine/Audi sinnvoller als mit Red Bull. |
-| 7 | Audi | `Pretty Similar` zu Alpine/Haas | Community-Kommentare sehen Racing Bulls/VCARB teils vor Audi. |
-| 8 | Racing Bulls | `Little bit further back, not much` hinter Audi | Knapp hinter Audi; Community sieht moegliche Positionsumkehr mit Audi. |
-| 9 | Williams | `Little further back` hinter Racing Bulls | Eigenes Mittelfeld-Ende; Kommentar sagt, Williams habe zum Mittelfeld aufgeholt. |
-| 10 | Cadillac | `Reasonable step back` hinter Williams | Untere Gruppe; Upgrades koennten fuer Career-Mode besonders wichtig sein. |
-| 11 | Aston Martin | `Reasonable step back` hinter Cadillac | Schlusslicht in der Grafik; Kommentar behauptet ca. `2 s` Rueckstand auf Mercedes, Quelle unbestaetigt. |
+| 1 | Mercedes | Reference / fastest car | Benchmark for non-Equal-Performance comparisons. |
+| 2 | Ferrari | Comment: gap to Mercedes unclear; according to Reddit not as large as expected | Do not equate directly with Mercedes setups, but top group. |
+| 3 | McLaren | `Small Gap` to Ferrari | Very close to Ferrari; community discusses whether McLaren should be ahead of Ferrari. |
+| 4 | Red Bull | `Slightly Bigger Gap` behind McLaren | End of the clear top group; gap to McLaren larger than Ferrari-McLaren. |
+| 5 | Alpine | `Pretty Similar` to Haas/Audi | Start of the upper midfield group. |
+| 6 | Haas | `Pretty Similar` to Alpine/Audi | Midfield; direct comparisons with Alpine/Audi are more useful than with Red Bull. |
+| 7 | Audi | `Pretty Similar` to Alpine/Haas | Community comments partly place Racing Bulls/VCARB ahead of Audi. |
+| 8 | Racing Bulls | `Little bit further back, not much` behind Audi | Just behind Audi; community sees a possible order swap with Audi. |
+| 9 | Williams | `Little further back` behind Racing Bulls | Own midfield tail; comment says Williams caught up to the midfield group. |
+| 10 | Cadillac | `Reasonable step back` behind Williams | Lower group; upgrades could be especially important for Career Mode. |
+| 11 | Aston Martin | `Reasonable step back` behind Cadillac | Last in the graphic; comment claims about `2 s` gap to Mercedes, source unconfirmed. |
 
-## Kommentar-Auswertung
+## Comment Evaluation
 
-- Ferrari vs. McLaren: Ein Kommentar argumentiert, McLaren sollte auf reiner Pace vor Ferrari liegen; ein anderer vermutet, dass Gesamtperformance eventuell Zuverlaessigkeit mit abbildet. Gegenkommentar: Zuverlaessigkeit werde vermutlich nicht in Performance einbezogen.
-- Mercedes vs. Ferrari: Ein Kommentar fragt nach dem genauen Abstand. In der sichtbaren Diskussion gibt es keine genaue Zahl; ein Nutzer schreibt nur, der Abstand sei nicht so gross wie erwartet.
-- Audi / Racing Bulls: Mehrere Kommentare wuerden Racing Bulls bzw. VCARB vor Audi sehen. Fuer Setup- und Career-Notizen daher als unsichere Reihenfolge markieren.
-- Aston Martin / Cadillac: Ein Kommentar sagt, Aston und Cadillac koennten seit Saisonstart in reiner Performance getauscht haben; ein anderer nennt Aston `2 s` hinter Mercedes. Beide Aussagen sind Community-Kommentare, keine bestaetigten Messdaten.
-- Alpine: Ein Kommentar betont, Alpine sei in dieser Saison einen Schritt nach vorn.
-- Williams: Ein Kommentar sagt, Williams habe zur Mittelfeldgruppe aufgeholt.
-- Career-Mode: Ein Kommentar wuenscht, dass Upgrades fuer Teams wie Aston Martin und Cadillac staerker wirken als bei Topteams, damit die grossen Ausgangsabstaende nicht ueber mehrere Saisons erhalten bleiben.
+- Ferrari vs. McLaren: One comment argues McLaren should be ahead of Ferrari on pure pace; another suspects total performance may include reliability. Counter-comment: reliability is probably not included in performance.
+- Mercedes vs. Ferrari: One comment asks for the exact gap. The visible discussion gives no exact number; one user only writes that the gap is not as large as expected.
+- Audi / Racing Bulls: Several comments would place Racing Bulls or VCARB ahead of Audi. For setup and Career notes, therefore mark the order as uncertain.
+- Aston Martin / Cadillac: One comment says Aston and Cadillac may have swapped in pure performance since the season start; another puts Aston `2 s` behind Mercedes. Both statements are community comments, not confirmed measurement data.
+- Alpine: One comment emphasizes that Alpine has taken a step forward this season.
+- Williams: One comment says Williams has caught up to the midfield group.
+- Career Mode: One comment wants upgrades for teams like Aston Martin and Cadillac to have a stronger effect than for top teams, so large starting gaps do not persist across several seasons.
 
-## Praktische Ableitung fuer Setup-Arbeit
+## Practical Derivation for Setup Work
 
-- Non-Equal-Performance-Setups muessen Fahrzeug/Team immer im Kontext nennen; Mercedes-Zeiten sind nicht direkt auf Cadillac oder Aston Martin uebertragbar.
-- Topgruppen-Vergleiche: Mercedes, Ferrari, McLaren und Red Bull getrennt von Alpine/Haas/Audi bewerten.
-- Mittelfeld-Vergleiche: Alpine, Haas, Audi, Racing Bulls und Williams nur mit vorsichtiger Reihenfolge nutzen, weil Kommentare Audi/Racing Bulls und Williams-Pace infrage stellen.
-- Untere Gruppe: Cadillac und Aston Martin brauchen bei Karriere- oder Liga-Setups realistische Erwartung an Topspeed, Kurvenleistung und AI-Difficulty.
-- Keine Setup-Werte aus dieser Quelle ableiten. Die Quelle hilft bei Fahrzeugwahl, Erwartungsmanagement und Vergleichbarkeit von Rundenzeiten.
+- Non-Equal-Performance setups must always name vehicle/team in the context; Mercedes times cannot be transferred directly to Cadillac or Aston Martin.
+- Top-group comparisons: evaluate Mercedes, Ferrari, McLaren, and Red Bull separately from Alpine/Haas/Audi.
+- Midfield comparisons: use Alpine, Haas, Audi, Racing Bulls, and Williams only with a cautious order because comments question Audi/Racing Bulls and Williams pace.
+- Lower group: for Career or League setups, Cadillac and Aston Martin need realistic expectations for top speed, cornering performance, and AI difficulty.
+- Do not derive setup values from this source. The source helps with vehicle choice, expectation management, and lap-time comparability.
 
-## Datenqualitaet
+## Data Quality
 
-- Status: `geprueft`, aber nicht als harte Telemetrie.
-- Stand der Auswertung: 2026-06-25.
-- X zeigte den Tweet und `6` Replies; die Antworten waren ohne Login nicht vollstaendig direkt aus X extrahierbar.
-- Reddit-Kommentare wurden als zusaetzlicher Kontext genutzt, weil sie die Alex-Gillon-Grafik spiegeln und sichtbar diskutieren.
+- Status: `checked`, but not hard telemetry.
+- Evaluation status: 2026-06-25.
+- X showed the tweet and `6` replies; without login, the replies could not be fully extracted directly from X.
+- Reddit comments were used as additional context because they mirror and visibly discuss the Alex Gillon graphic.

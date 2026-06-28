@@ -1,23 +1,23 @@
-# Italy - Imola
+﻿# Italy - Imola
 
-Quelle: https://www.overtake.gg/news/f1-25-track-guides.3245/page/italy-autodromo-internazionale-enzo-e-dino-ferrari.351/
+Source: https://www.overtake.gg/news/f1-25-track-guides.3245/page/italy-autodromo-internazionale-enzo-e-dino-ferrari.351/
 
-## Charakter
+## Character
 
-Old-School-Strecke mit wenig Auslauf, hohen Kerbs, Rhythmuspassagen und wichtigen Traktionspunkten. Fehler in Schikanen kosten viel Zeit oder beenden die Runde.
+Old-school track with little runoff, high kerbs, rhythm passages, and important traction points. Mistakes in chicanes cost a lot of time or end the lap.
 
-## Setup-Fokus
+## Setup Focus
 
-- Aero: mittel bis mittelhoch; Stabilitaet in schnellen Einlenkphasen.
-- Fahrwerk: Kerbs schlucken, ohne Aero-Plattform zu verlieren.
-- Traktion: Tosa, Acque Minerali und Rivazza.
-- Bremsen: stabile Verzogerung bei Gefaelle und Lastwechseln.
+- Aero: medium to medium-high; stability in fast turn-in phases.
+- Suspension: absorb kerbs without losing the aero platform.
+- Traction: Tosa, Acque Minerali, and Rivazza.
+- Brakes: stable deceleration through gradients and load changes.
 
-## Track-Hinweise
+## Track Notes
 
-Tamburello und Villeneuve brauchen Kerbvertrauen, aber keine harte Attacke. Acque Minerali bestraft zu fruehes Gas. Rivazza-Ausgang bestimmt die komplette Gerade.
+Tamburello and Villeneuve need kerb confidence, but not a hard attack. Acque Minerali punishes throttle too early. Rivazza exit determines the whole straight.
 
-## Offene Tests
+## Open Tests
 
-- Weicheres Fahrwerk fuer Schikanen gegen Aero-Stabilitaet vergleichen.
-- Low-Rear-Wing-Setup auf Wheelspin pruefen.
+- Compare softer suspension for chicanes against aero stability.
+- Check low-rear-wing setup for wheelspin.

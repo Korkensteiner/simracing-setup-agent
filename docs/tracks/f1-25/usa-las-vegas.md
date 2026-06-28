@@ -1,23 +1,23 @@
-# USA - Las Vegas Street Circuit
+﻿# USA - Las Vegas Street Circuit
 
-Quelle: https://www.overtake.gg/news/f1-25-track-guides.3245/page/las-vegas-las-vegas-street-circuit.364/
+Source: https://www.overtake.gg/news/f1-25-track-guides.3245/page/las-vegas-las-vegas-street-circuit.364/
 
-## Charakter
+## Character
 
-Temporarer Street Circuit mit sehr langen Vollgasphasen, niedriger Grip-Tendenz und engen Brems-/Traktionszonen. Stabilitaet beim Anbremsen ist wichtiger als aggressive Rotation.
+Temporary street circuit with very long full-throttle phases, low-grip tendency, and tight braking/traction zones. Stability under braking matters more than aggressive rotation.
 
-## Setup-Fokus
+## Setup Focus
 
-- Aero: niedrig bis mittel; lange Geraden priorisieren.
-- Traktion: T1-T3, Strip-Schikane und Schlusssektor.
-- Bremsen: T12 nach langer Gerade als kritischer Punkt.
-- Fahrwerk: Kerbs meiden oder sehr kontrolliert nutzen.
+- Aero: low to medium; prioritize long straights.
+- Traction: T1-T3, Strip chicane, and final sector.
+- Brakes: T12 after a long straight as a critical point.
+- Suspension: avoid kerbs or use them very carefully.
 
-## Track-Hinweise
+## Track Notes
 
-Der langsame Anfang kann Hinterreifen schnell ueberhitzen. Die Schikane vor dem Strip-Ausgang muss sauber sein, da danach die laengste Vollgasphase folgt. T12 ist eine Haupt-Ueberholzone.
+The slow opening can quickly overheat rear tyres. The chicane before Strip exit must be clean because the longest full-throttle phase follows. T12 is a main overtaking zone.
 
-## Offene Tests
+## Open Tests
 
-- Low-Downforce gegen Bremsstabilitaet in T12 testen.
-- Reifenverhalten bei kalter Strecke dokumentieren.
+- Test low downforce against braking stability in T12.
+- Document tyre behaviour on cold track.

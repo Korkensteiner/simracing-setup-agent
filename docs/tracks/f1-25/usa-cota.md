@@ -1,23 +1,23 @@
-# USA - Circuit of The Americas
+﻿# USA - Circuit of The Americas
 
-Quelle: https://www.overtake.gg/news/f1-25-track-guides.3245/page/usa-circuit-of-the-americas.361/
+Source: https://www.overtake.gg/news/f1-25-track-guides.3245/page/usa-circuit-of-the-americas.361/
 
-## Charakter
+## Character
 
-Abwechslungsreiche Strecke mit starker Hoehenaenderung, schnellen Esses, langer Gegengerade und technischem Stadionsektor. Setup muss mehrere Kurventypen abdecken.
+Varied track with strong elevation change, fast Esses, long back straight, and technical stadium sector. Setup must cover several corner types.
 
-## Setup-Fokus
+## Setup Focus
 
-- Aero: mittelhoch; Sektor 1 und Triple-Right brauchen Grip.
-- Traktion: T1, T11, T15 und letzte Kurve.
-- Bremsen: T1, T11 und T12.
-- Reifen: Lastwechsel in den Esses und lange Rechtskurve beobachten.
+- Aero: medium-high; sector 1 and triple-right need grip.
+- Traction: T1, T11, T15, and final corner.
+- Brakes: T1, T11, and T12.
+- Tyres: monitor load changes in the Esses and the long right-hander.
 
-## Track-Hinweise
+## Track Notes
 
-T1 ist blind und bergauf, Rotation ist wichtiger als spaetes Bremsen. Sektor 1 muss rhythmisch bleiben. T11-Ausgang ist entscheidend fuer die lange DRS-Gerade.
+T1 is blind and uphill; rotation matters more than late braking. Sector 1 must remain rhythmic. T11 exit is decisive for the long DRS straight.
 
-## Offene Tests
+## Open Tests
 
-- Frontstabilitaet in Esses gegen Heckschutz im Stadionsektor testen.
-- ERS-/Setup-Fokus fuer T11-Gerade notieren.
+- Test front stability in the Esses against rear protection in the stadium sector.
+- Note ERS/setup focus for the T11 straight.

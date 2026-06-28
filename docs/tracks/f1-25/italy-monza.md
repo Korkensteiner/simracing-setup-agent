@@ -1,23 +1,23 @@
 # Italy - Monza
 
-Quelle: https://www.overtake.gg/news/f1-25-track-guides.3245/page/italy-autodromo-nazionale-monza.358/
+Source: https://www.overtake.gg/news/f1-25-track-guides.3245/page/italy-autodromo-nazionale-monza.358/
 
-## Charakter
+## Character
 
-Extrem schnelle Low-Downforce-Strecke mit schweren Bremszonen und chicanenlastigem Kerb-Management. Topspeed ist zentral, aber Instabilitaet kostet sofort Zeit.
+Extremely fast low-downforce track with heavy braking zones and chicane-heavy kerb management. Top speed is central, but instability costs time immediately.
 
-## Setup-Fokus
+## Setup Focus
 
-- Aero: niedrig; so wenig Drag wie fahrbar.
-- Bremsen: T1/T2, Roggia und Ascari.
-- Traktion: Lesmo 2 und Parabolica-Ausgang.
-- Kerbs: Schikanen aggressiv, aber kontrolliert nutzen.
+- Aero: low; as little drag as remains drivable.
+- Brakes: T1/T2, Roggia, and Ascari.
+- Traction: Lesmo 2 and Parabolica exit.
+- Kerbs: use chicanes aggressively, but controlled.
 
-## Track-Hinweise
+## Track Notes
 
-T1/T2 verlangt maximale Bremsstabilitaet und sauberen Exit. Lesmo 2 ist wichtiger als Lesmo 1, weil die DRS-Gerade folgt. Ascari braucht Balance ueber mehrere Kerbs.
+T1/T2 demands maximum braking stability and clean exit. Lesmo 2 is more important than Lesmo 1 because the DRS straight follows. Ascari needs balance across several kerbs.
 
-## Offene Tests
+## Open Tests
 
-- Minimaler Heckfluegel gegen Lesmo-/Ascari-Stabilitaet testen.
-- Bremsbalance fuer volle Tanks validieren.
+- Test minimum rear wing against Lesmo/Ascari stability.
+- Validate brake balance for full tanks.

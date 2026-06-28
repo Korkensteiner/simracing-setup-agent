@@ -1,23 +1,23 @@
-# Spain - Barcelona-Catalunya
+﻿# Spain - Barcelona-Catalunya
 
-Quelle: https://www.overtake.gg/news/f1-25-track-guides.3245/page/spain-barcelona.343/
+Source: https://www.overtake.gg/news/f1-25-track-guides.3245/page/spain-barcelona.343/
 
-## Charakter
+## Character
 
-Flow-Strecke mit langen Kurven, hoher Vorderreifenbelastung und seit 2023 schnellerem Schlusssektor ohne alte Schikane. Gut geeignet als allgemeiner Setup-Benchmark.
+Flow track with long corners, high front-tyre load, and since 2023 a faster final sector without the old chicane. Well suited as a general setup benchmark.
 
-## Setup-Fokus
+## Setup Focus
 
-- Aero: mittelhoch; wichtig fuer Renault, Campsa und die letzten Kurven.
-- Reifen: Vorderreifen und Ueberhitzen in langen Rechtskurven beobachten.
-- Traktion: aus Seat, La Caixa und Banc Sabadell.
-- Bremsen: T1 und La Caixa als Referenz-Bremszonen.
+- Aero: medium-high; important for Renault, Campsa, and the final corners.
+- Tyres: monitor front tyres and overheating in long right-handers.
+- Traction: out of Seat, La Caixa, and Banc Sabadell.
+- Brakes: T1 and La Caixa as reference braking zones.
 
-## Track-Hinweise
+## Track Notes
 
-T1/T2 muss fliessend bleiben. Campsa kann je nach Benzin und Grip fast voll sein. Im Schlusssektor nicht zu frueh ans Gas, sonst schiebt das Auto weit.
+T1/T2 must stay flowing. Campsa can be nearly flat depending on fuel and grip. In the final sector, do not go to throttle too early or the car will push wide.
 
-## Offene Tests
+## Open Tests
 
-- Qualifying-Fluegel gegen Rennverschleiss vergleichen.
-- Reifendrucke fuer lange Rechtskurven validieren.
+- Compare qualifying wing against race wear.
+- Validate tyre pressures for long right-handers.

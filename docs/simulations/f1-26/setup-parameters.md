@@ -1,33 +1,33 @@
 # F1 26 - Setup Parameters
 
-## Zweck
+## Purpose
 
-Diese Datei beschreibt die Setup-Struktur fuer F1 26. Da F1 26 setupseitig wie F1 25 behandelt wird, werden die bekannten Wertebereiche uebernommen. F1Laps zeigt in den Detailseiten Reifendrucke pro Ecke; deshalb werden sie hier getrennt dokumentiert.
+This file describes the setup structure for F1 26. Because F1 26 is treated setup-wise like F1 25, the known value ranges are carried over. F1Laps shows tyre pressures per corner on detail pages, so they are documented separately here.
 
-Quellen:
+Sources:
 
 - https://www.f1laps.com/f1-26/setups/australia/meta/
 - https://www.f1laps.com/f1-25/setups/australia/meta/
 
-## Wertebereiche
+## Value Ranges
 
-| Bereich | Parameter | Min | Max | Einheit |
+| Area | Parameter | Min | Max | Unit |
 | --- | --- | ---: | ---: | --- |
-| Aerodynamik | Front Wing | 0 | 50 | Stufen |
-| Aerodynamik | Rear Wing | 0 | 50 | Stufen |
+| Aerodynamics | Front Wing | 0 | 50 | steps |
+| Aerodynamics | Rear Wing | 0 | 50 | steps |
 | Transmission | Differential Adjustment On Throttle | 10 | 100 | % |
 | Transmission | Differential Adjustment Off Throttle | 10 | 100 | % |
 | Transmission | Engine Braking | 0 | 100 | % |
-| Suspension Geometry | Front Camber | -3.50 | -2.50 | Grad |
-| Suspension Geometry | Rear Camber | -2.20 | -0.70 | Grad |
-| Suspension Geometry | Front Toe | 0.00 | 0.50 | Grad |
-| Suspension Geometry | Rear Toe | 0.00 | 0.50 | Grad |
-| Suspension | Front Suspension | 1 | 41 | Stufen |
-| Suspension | Rear Suspension | 1 | 41 | Stufen |
-| Suspension | Front Anti-Roll Bar | 1 | 21 | Stufen |
-| Suspension | Rear Anti-Roll Bar | 1 | 21 | Stufen |
-| Suspension | Front Ride Height | 10 | 40 | Stufen |
-| Suspension | Rear Ride Height | 40 | 100 | Stufen |
+| Suspension Geometry | Front Camber | -3.50 | -2.50 | degrees |
+| Suspension Geometry | Rear Camber | -2.20 | -0.70 | degrees |
+| Suspension Geometry | Front Toe | 0.00 | 0.50 | degrees |
+| Suspension Geometry | Rear Toe | 0.00 | 0.50 | degrees |
+| Suspension | Front Suspension | 1 | 41 | steps |
+| Suspension | Rear Suspension | 1 | 41 | steps |
+| Suspension | Front Anti-Roll Bar | 1 | 21 | steps |
+| Suspension | Rear Anti-Roll Bar | 1 | 21 | steps |
+| Suspension | Front Ride Height | 10 | 40 | steps |
+| Suspension | Rear Ride Height | 40 | 100 | steps |
 | Brakes | Brake Pressure | 80 | 100 | % |
 | Brakes | Front Brake Bias | 50 | 70 | % |
 | Tyres | Front Right Tyre Pressure | 22.5 | 29.5 | psi |
@@ -37,11 +37,11 @@ Quellen:
 
 ## F1Laps Australia Meta-Setup
 
-F1Laps' F1-26-Australia-Dry-Meta am 2026-06-25:
+F1Laps' F1 26 Australia dry meta on 2026-06-25:
 
-| Bereich | Werte |
+| Area | Values |
 | --- | --- |
-| Aerodynamik | Front `37`, Rear `25` |
+| Aerodynamics | Front `37`, Rear `25` |
 | Transmission | On Throttle `85%`, Off Throttle `35%`, Engine Braking `50%` |
 | Geometry | Front Camber `-3.50`, Rear Camber `-2.00`, Front Toe `0.00`, Rear Toe `0.10` |
 | Suspension | Front Suspension `39`, Rear Suspension `10`, Front ARB `3`, Rear ARB `11` |
@@ -49,6 +49,6 @@ F1Laps' F1-26-Australia-Dry-Meta am 2026-06-25:
 | Brakes | Pressure `100%`, Bias `56%` |
 | Tyres | Front `28.50 psi`, Rear `21.50 psi` |
 
-## Dokumentationsregel
+## Documentation Rule
 
-F1-26-Setups muessen immer Fahrzeug/Team und Equal-Performance-Status enthalten. Bei unterschiedlichen Autos kann derselbe Track andere Fluegel-, Ride-Height- oder Traktionswerte brauchen.
+F1 26 setups must always include vehicle/team and Equal Performance status. With different cars, the same track can need different wing, ride-height, or traction values.

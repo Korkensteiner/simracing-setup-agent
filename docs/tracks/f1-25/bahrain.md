@@ -1,23 +1,23 @@
 # Bahrain - Bahrain International Circuit
 
-Quelle: https://www.overtake.gg/news/f1-25-track-guides.3245/page/bahrain-bahrain-international-circuit.352/
+Source: https://www.overtake.gg/news/f1-25-track-guides.3245/page/bahrain-bahrain-international-circuit.352/
 
-## Charakter
+## Character
 
-Stop-and-go-Strecke mit mehreren harten Bremszonen, starken Traktionsphasen und hoher Hinterreifenbelastung. Rennen und Longruns sind wichtiger als reine Einzelrunde.
+Stop-and-go track with several hard braking zones, strong traction phases, and high rear-tyre load. Races and long runs matter more than pure single-lap pace.
 
-## Setup-Fokus
+## Setup Focus
 
-- Traktion: sehr wichtig aus T1/T2, T8, T10 und T14/T15.
-- Bremsen: Stabilitaet fuer T1, T4 und besonders T9/T10.
-- Aero: mittel; genug Heck fuer langsame Ausgaenge, aber DRS-Geraden beachten.
-- Reifen: Hinterreifenverschleiss und Ueberhitzen beobachten.
+- Traction: very important out of T1/T2, T8, T10, and T14/T15.
+- Brakes: stability for T1, T4, and especially T9/T10.
+- Aero: medium; enough rear for slow exits, but consider DRS straights.
+- Tyres: monitor rear-tyre wear and overheating.
 
-## Track-Hinweise
+## Track Notes
 
-T9/T10 ist die kritischste Bremsphase, weil gebremst und eingelenkt wird. T8 und T14 brauchen spaete Apex-Linien und kurze Schaltwege gegen Wheelspin.
+T9/T10 is the most critical braking phase because braking and turn-in overlap. T8 and T14 need late-apex lines and short-shift options against wheelspin.
 
-## Offene Tests
+## Open Tests
 
-- Differential On-throttle fuer Traktion testen.
-- Bremsbalance fuer T10 ohne Frontlock optimieren.
+- Test differential on-throttle for traction.
+- Optimize brake balance for T10 without front lockup.

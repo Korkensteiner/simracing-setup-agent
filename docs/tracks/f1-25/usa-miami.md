@@ -1,23 +1,23 @@
-# USA - Miami International Autodrome
+﻿# USA - Miami International Autodrome
 
-Quelle: https://www.overtake.gg/news/f1-25-track-guides.3245/page/usa-miami-international-autodrome.356/
+Source: https://www.overtake.gg/news/f1-25-track-guides.3245/page/usa-miami-international-autodrome.356/
 
-## Charakter
+## Character
 
-Moderner Semi-Street-Circuit mit langen Geraden, schnellen Kurven und einem langsamen, engen Mittelteil. Traktion und stabile Richtungswechsel sind gleich wichtig.
+Modern semi-street circuit with long straights, fast corners, and a slow, tight middle section. Traction and stable direction changes are equally important.
 
-## Setup-Fokus
+## Setup Focus
 
-- Aero: mittel; Balance zwischen Topspeed und Sektor-1-Stabilitaet.
-- Traktion: kritisch aus T8/T9 und der letzten Kurve.
-- Bremsen: T11 und T17 als starke Ueberholzonen.
-- Kerbs: nur kontrolliert nutzen, da sie die Balance schnell stoeren.
+- Aero: medium; balance between top speed and sector 1 stability.
+- Traction: critical out of T8/T9 and the final corner.
+- Brakes: T11 and T17 as strong overtaking zones.
+- Kerbs: use only in a controlled way because they quickly disturb balance.
 
-## Track-Hinweise
+## Track Notes
 
-Sektor 1 verlangt Mut und saubere Lenkimpulse. Der langsame Mittelteil ist fehleranfaellig und braucht Geduld am Gas. T17-Ausgang ist entscheidend fuer die Gerade.
+Sector 1 demands courage and clean steering inputs. The slow middle section is error-prone and needs patience on throttle. T17 exit is decisive for the straight.
 
-## Offene Tests
+## Open Tests
 
-- Controller-stabile Differentialwerte pruefen.
-- Hecktemperaturen nach langsamen Traktionszonen beobachten.
+- Check controller-stable differential values.
+- Monitor rear temperatures after slow traction zones.

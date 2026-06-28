@@ -1,23 +1,23 @@
 # Qatar - Losail Circuit
 
-Quelle: https://www.overtake.gg/news/f1-25-track-guides.3245/page/qatar-losail-circuit.365/
+Source: https://www.overtake.gg/news/f1-25-track-guides.3245/page/qatar-losail-circuit.365/
 
-## Charakter
+## Character
 
-Sehr schnelle, rhythmische Strecke mit langen Kurven und hoher Reifenbelastung. Vertrauen in Aero und saubere Lenkbewegungen sind entscheidend.
+Very fast, rhythmic track with long corners and high tyre load. Trust in aero and clean steering inputs are decisive.
 
-## Setup-Fokus
+## Setup Focus
 
-- Aero: hoch bis mittelhoch; lange Sweeps brauchen stabile Plattform.
-- Reifen: Verschleiss und Temperaturen sind zentral.
-- Fahrwerk: ruhig bei schnellen Richtungswechseln.
-- Traktion: letzte Kurvenfolge fuer die lange Gerade.
+- Aero: high to medium-high; long sweeps need a stable platform.
+- Tyres: wear and temperatures are central.
+- Suspension: calm during fast direction changes.
+- Traction: final corner sequence for the long straight.
 
-## Track-Hinweise
+## Track Notes
 
-T1 ist breit, aber Exit-Speed ist wichtiger als spaetes Bremsen. Sektor 2 braucht konstante Mindestgeschwindigkeit. T12-T14 testen Aero-Balance und Track-Limits.
+T1 is wide, but exit speed matters more than late braking. Sector 2 needs constant minimum speed. T12-T14 test aero balance and track limits.
 
-## Offene Tests
+## Open Tests
 
-- Reifendrucke fuer lange, schnelle Kurven pruefen.
-- Race-Setup mit Lift-and-Coast gegen Push-Lap vergleichen.
+- Check tyre pressures for long, fast corners.
+- Compare race setup with lift-and-coast against push lap.

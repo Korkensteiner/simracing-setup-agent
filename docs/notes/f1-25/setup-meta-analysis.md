@@ -1,35 +1,35 @@
 # F1 25 - F1Laps Setup Meta Analysis
 
-## Quelle und Methode
+## Source and Method
 
-Quelle: https://www.f1laps.com/f1-25/setups/
+Source: https://www.f1laps.com/f1-25/setups/
 
-Auswertung am 2026-06-05. Betrachtet wurden die ersten 5 Dry-Setups je normaler Kalenderstrecke auf F1Laps, insgesamt 120 Setups. Reverse-Strecken wurden ausgeschlossen. Die Werte sind eine Stichprobe der oeffentlich gelisteten Top-Setups, keine garantierte optimale Rennabstimmung.
+Evaluated on 2026-06-05. The first 5 dry setups per normal calendar track on F1Laps were reviewed, 120 setups in total. Reverse tracks were excluded. The values are a sample of publicly listed top setups, not a guaranteed optimal race setup.
 
-## Grundstruktur eines Setups
+## Basic Setup Structure
 
-F1-25-Setups bestehen aus Aerodynamik, Transmission, Fahrwerksgeometrie, Aufhaengung, Bremsen und Reifendruck. Die Wertebereiche sind in `docs/simulations/f1-25/setup-parameters.md` dokumentiert.
+F1 25 setups consist of aerodynamics, transmission, suspension geometry, suspension, brakes, and tyre pressure. The value ranges are documented in `docs/simulations/f1-25/setup-parameters.md`.
 
-## Generelle Meta aus der Stichprobe
+## General Meta from the Sample
 
-- Aerodynamik: Frontfluegel liegt fast immer ueber dem Heckfluegel. Globaler Schnitt: Front `29.62`, Heck `23.97`.
-- Differential: On-throttle ist stark geschlossen. Schnitt `92.25%`; viele Top-Setups nutzen `100%`. Off-throttle ist deutlich offener, Schnitt `27.46%`.
-- Geometrie: Sehr starke Korrelation. Front Camber fast immer `-3.50`, Rear Camber fast immer `-2.00`, Front Toe fast immer `0.00`, Rear Toe meist `0.10`.
-- Aufhaengung: Sehr steife Front und weiche Hinterachse. Schnitt Front Suspension `39.43`, Rear Suspension `4.89`.
-- Anti-Roll Bars: Rear ARB ist im Schnitt deutlich hoeher als Front ARB (`14.78` vs. `6.46`), vermutlich fuer Rotation.
-- Ride Height: Top-Setups bleiben vorne nahe `20-22`, hinten meist `40-46`. Monaco, Imola und Australia liegen hinten hoeher.
-- Bremsen: Brake Pressure ist praktisch immer `100%`. Front Brake Bias liegt eng um `53-55%`.
-- Reifen: Frontdruck haeufig hoch, Schnitt `27.47 psi`. Reardruck meist niedrig bis mittel, Schnitt `22.07 psi`; Monza, Spa und Silverstone nutzen auffaellig hohe Rear-Pressures.
+- Aerodynamics: Front wing is almost always above rear wing. Global average: front `29.62`, rear `23.97`.
+- Differential: On-throttle is strongly locked. Average `92.25%`; many top setups use `100%`. Off-throttle is much more open, average `27.46%`.
+- Geometry: Very strong correlation. Front camber is almost always `-3.50`, rear camber almost always `-2.00`, front toe almost always `0.00`, rear toe usually `0.10`.
+- Suspension: Very stiff front and soft rear axle. Average front suspension `39.43`, rear suspension `4.89`.
+- Anti-Roll Bars: Rear ARB is significantly higher on average than front ARB (`14.78` vs. `6.46`), likely for rotation.
+- Ride Height: Top setups remain near `20-22` at the front, usually `40-46` at the rear. Monaco, Imola, and Australia are higher at the rear.
+- Brakes: Brake pressure is practically always `100%`. Front brake bias sits tightly around `53-55%`.
+- Tyres: Front pressure is often high, average `27.47 psi`. Rear pressure is usually low to medium, average `22.07 psi`; Monza, Spa, and Silverstone use noticeably high rear pressures.
 
 ## Track-Cluster
 
-Low-Downforce-Strecken: Monza, Las Vegas, Baku und Spa liegen bei sehr niedrigen Fluegelwerten. Monza ist der Extremfall mit Front `2.4`, Rear `0.0`.
+Low-downforce tracks: Monza, Las Vegas, Baku, and Spa sit at very low wing values. Monza is the extreme case with front `2.4`, rear `0.0`.
 
-High-Downforce-Strecken: Monaco, Singapore und Hungary liegen nahe Maximalfluegel. Monaco und Singapore sind zugleich klare Beispiele fuer hohe Heckstabilitaet und niedrige Reardruecke.
+High-downforce tracks: Monaco, Singapore, and Hungary are close to maximum wing. Monaco and Singapore are also clear examples of high rear stability and low rear pressures.
 
-Gemischte Strecken: Spain, COTA, Qatar, Netherlands, Imola und China nutzen hohe bis mittelhohe Fluegel. Canada, Mexico, Bahrain, Brazil und Abu Dhabi liegen im mittleren Bereich, aber mit starkem Fokus auf Traktion und Bremsstabilitaet.
+Mixed tracks: Spain, COTA, Qatar, Netherlands, Imola, and China use high to medium-high wings. Canada, Mexico, Bahrain, Brazil, and Abu Dhabi sit in the medium range, but with a strong focus on traction and braking stability.
 
-## Durchschnitt der ersten 5 Dry-Setups je Strecke
+## Average of the First 5 Dry Setups per Track
 
 | Track | FW | RW | Diff On | Diff Off | FS | RS | FARB | RARB | FRH | RRH | Bias | F Tyre | R Tyre |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -58,8 +58,8 @@ Gemischte Strecken: Spain, COTA, Qatar, Netherlands, Imola und China nutzen hohe
 | Qatar | 43.4 | 34.6 | 100 | 26 | 40.6 | 3.0 | 1.0 | 12.4 | 20.6 | 45.2 | 52.4 | 28.06 | 21.80 |
 | Abu Dhabi | 26.6 | 16.6 | 100 | 35 | 41.0 | 1.0 | 2.0 | 10.8 | 18.8 | 42.0 | 53.4 | 28.20 | 21.06 |
 
-Legende: `FW/RW` = Front/Rear Wing, `FS/RS` = Front/Rear Suspension, `FARB/RARB` = Front/Rear Anti-Roll Bar, `FRH/RRH` = Front/Rear Ride Height. Tyre-Werte sind je rechte Seite gemittelt; links war meist identisch oder sehr nah.
+Legend: `FW/RW` = Front/Rear Wing, `FS/RS` = Front/Rear Suspension, `FARB/RARB` = Front/Rear Anti-Roll Bar, `FRH/RRH` = Front/Rear Ride Height. Tyre values are averaged per right side; left was usually identical or very close.
 
-## Praktische Ableitung fuer eigene Setups
+## Practical Derivation for Own Setups
 
-Als Baseline fuer trockene Time-Trial-Setups lohnt sich: maximale negative Camber-Werte, fast keine Toe-Werte, `100%` Brake Pressure, `52-55%` Brake Bias, sehr steife Front Suspension, weiche Rear Suspension, niedrige Front Ride Height und niedrige bis mittlere Rear Ride Height. Danach zuerst Fluegel und Reifendruecke streckenspezifisch anpassen.
+As a baseline for dry Time Trial setups, use: maximum negative camber values, almost no toe values, `100%` brake pressure, `52-55%` brake bias, very stiff front suspension, soft rear suspension, low front ride height, and low to medium rear ride height. Then adjust wings and tyre pressures track-specifically first.

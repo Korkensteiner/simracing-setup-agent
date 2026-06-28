@@ -1,22 +1,22 @@
 # F1 26 - Sources
 
-## Zweck
+## Purpose
 
-Diese Datei sammelt Quellen und Auswertungsstatus fuer F1 26.
+This file collects sources and evaluation status for F1 26.
 
-## Quellenliste
+## Source List
 
-| Quelle | Thema | Status | Notizen |
+| Source | Topic | Status | Notes |
 | --- | --- | --- | --- |
-| https://www.f1laps.com/f1-26/ | F1 26 Uebersicht, Tracks, Teams, Kennzahlen | uebernommen | Trackliste mit 25 Tracks, inklusive Madrid, in `docs/tracks/f1-26/README.md` dokumentiert. |
-| https://www.f1laps.com/f1-26/setups/ | F1 26 Setup-Datenbank | uebernommen | Dry-Meta-Seiten aller 25 Strecken am 2026-06-25 ausgewertet. Details siehe `setup-meta-analysis.md`. |
-| https://www.f1laps.com/f1-26/setups/australia/meta/ | F1 26 Australia Meta-Setup | uebernommen | Dry-Meta-Werte am 2026-06-25 in `docs/simulations/f1-26/setup-parameters.md` aktualisiert. |
-| https://x.com/Alex_Gillon/status/2059694884798214373 | F1 25: 2026 Season Pack Car Performance Index | geprueft | Tweet und gespiegelte Grafik mit Kommentaren am 2026-06-25 ausgewertet. Details siehe `car-performance-index.md`. |
-| https://www.reddit.com/r/F1Game/comments/1tpzlwz/f1_26_car_performance/ | Reddit-Spiegelung und Diskussion zur Alex-Gillon-Grafik | geprueft | Sichtbare Kommentare als Kontext zu Ferrari/McLaren, Audi/Racing Bulls, Williams, Cadillac und Aston Martin uebernommen. |
+| https://www.f1laps.com/f1-26/ | F1 26 overview, tracks, teams, metrics | adopted | Track list with 25 tracks, including Madrid, documented in `docs/tracks/f1-26/README.md`. |
+| https://www.f1laps.com/f1-26/setups/ | F1 26 setup database | adopted | Dry meta pages of all 25 tracks evaluated on 2026-06-25. Details in `setup-meta-analysis.md`. |
+| https://www.f1laps.com/f1-26/setups/australia/meta/ | F1 26 Australia meta setup | adopted | Dry meta values updated in `docs/simulations/f1-26/setup-parameters.md` on 2026-06-25. |
+| https://x.com/Alex_Gillon/status/2059694884798214373 | F1 25: 2026 Season Pack Car Performance Index | checked | Tweet and mirrored graphic with comments evaluated on 2026-06-25. Details in `car-performance-index.md`. |
+| https://www.reddit.com/r/F1Game/comments/1tpzlwz/f1_26_car_performance/ | Reddit mirror and discussion of the Alex Gillon graphic | checked | Visible comments adopted as context for Ferrari/McLaren, Audi/Racing Bulls, Williams, Cadillac, and Aston Martin. |
 
-## Statuswerte
+## Status Values
 
-- `offen`: Quelle wurde gesammelt, aber noch nicht ausgewertet.
-- `geprueft`: Inhalt wurde gelesen und grob bewertet.
-- `uebernommen`: Relevante Punkte wurden in passende Dokumente uebertragen.
-- `verworfen`: Quelle war unpassend, veraltet oder nicht belastbar.
+- `open`: source was collected but not evaluated yet.
+- `checked`: content was read and roughly assessed.
+- `adopted`: relevant points were transferred into suitable documents.
+- `discarded`: source was unsuitable, outdated, or not robust.

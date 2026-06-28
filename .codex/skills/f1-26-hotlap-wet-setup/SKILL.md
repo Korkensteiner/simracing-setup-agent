@@ -31,6 +31,6 @@ Use the F1 26 template. Separate F1 26 data from F1 25-derived assumptions.
 ## Quality Check
 
 - Session is F1 26 wet hotlap, not race.
-- `Fahrzeug/Team` is documented.
+- `Vehicle/Team` is documented.
 - Wet traction and lockup prevention are explicit.
 - Missing F1 26 wet data is clearly marked.

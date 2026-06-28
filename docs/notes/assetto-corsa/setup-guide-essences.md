@@ -1,51 +1,51 @@
 # Assetto Corsa - Setup Guide Key Essences
 
-## Quellen
+## Sources
 
 - https://steamcommunity.com/sharedfiles/filedetails/?id=2231125504
 - docs/shared/setup-principles.md
 
-## Kernaussage
+## Core Statement
 
-Assetto-Corsa-Setups sollen zuerst Stabilitaet, Traktion und reproduzierbares Fahrverhalten herstellen. Maximale Rundenzeit entsteht danach durch kontrollierte Balance-Arbeit an Aero, Differential, Reifen, Bremsen und Fahrwerk.
+Assetto Corsa setups should first establish stability, traction, and reproducible handling. Maximum lap time then comes from controlled balance work on aero, differential, tyres, brakes, and suspension.
 
-## Prioritaeten
+## Priorities
 
-- Primaer: Kurvenausgangsgrip maximieren, ohne das Auto auf dem restlichen Track langsamer zu machen.
-- Sekundaer: Kurveneingangs-Balance optimieren, ohne Traktion am Ausgang zu zerstoeren.
-- Fahrerbezug: Ein theoretisch schnelles Setup ist wertlos, wenn der Fahrer ihm nicht vertraut.
+- Primary: maximize corner-exit grip without making the car slower on the rest of the track.
+- Secondary: optimize corner-entry balance without destroying exit traction.
+- Driver relation: a theoretically fast setup is worthless if the driver does not trust it.
 
-## Parameter-Essenzen
+## Parameter Essences
 
-- Aero: Mehr Frontabtrieb reduziert Medium-/Highspeed-Untersteuern, kostet aber Drag. Mehr Heckabtrieb stabilisiert, kostet Topspeed.
-- Camber: Mehr negativer Sturz kann Seitenfuehrung und Turn-in verbessern, reduziert aber longitudinalen Grip beim Bremsen/Beschleunigen und kann Temperaturen erhoehen.
-- Toe: Toe ist wirksam, aber vorzeichenkritisch. Immer pruefen, wie Assetto Corsa beziehungsweise das Fahrzeug den Wert darstellt.
-- Dampers: Bump/Rebound steuern Reaktion auf Lastwechsel und Bodenwellen; zu hart wird nervoes, zu weich wird traege.
-- Diff Power: Mehr Sperre kann Vortrieb verbessern, kann bei zu viel Gas aber beide angetriebenen Raeder ueberfordern.
-- Diff Coast: Mehr Sperre stabilisiert beim Bremsen/Coasten, kann aber Einlenk-Untersteuern erzeugen.
-- Diff Preload: Hohe Werte koennen Stabilitaet und Traktion geben, aber das Auto auch eng und drehunwillig machen.
-- Gears: Kuerzere Uebersetzung verbessert Beschleunigung, laengere Uebersetzung Topspeed und Drehzahlreserve.
-- Springs/ARB: Steifer macht direkter, weicher macht verzeihender; Wirkung haengt stark von Fahrzeuggeometrie und Strecke ab.
-- Ride Height: Nur tiefer fahren, wenn das Auto nicht aufsetzt und die Aero-Plattform stabil bleibt.
-- Brakes: Brake Bias so weit nach hinten wie stabil moeglich; Rear-Lockups haben Vorrang vor theoretischem Bremsweg.
-- Tyres: Kaltdrucke nur ueber heisse Druecke, Temperaturen und Stintlange bewerten.
+- Aero: More front downforce reduces medium/high-speed understeer, but costs drag. More rear downforce stabilizes, but costs top speed.
+- Camber: More negative camber can improve lateral grip and turn-in, but reduces longitudinal grip under braking/acceleration and can increase temperatures.
+- Toe: Toe is effective, but sign-sensitive. Always check how Assetto Corsa or the vehicle displays the value.
+- Dampers: Bump/rebound control reaction to load changes and bumps; too hard becomes nervous, too soft becomes sluggish.
+- Diff Power: More locking can improve drive, but with too much throttle it can overload both driven wheels.
+- Diff Coast: More locking stabilizes while braking/coasting, but can create turn-in understeer.
+- Diff Preload: High values can provide stability and traction, but can also make the car tight and reluctant to rotate.
+- Gears: Shorter gearing improves acceleration; longer gearing improves top speed and rev reserve.
+- Springs/ARB: Stiffer makes the car more direct, softer makes it more forgiving; the effect depends strongly on vehicle geometry and track.
+- Ride Height: Only go lower if the car does not bottom out and the aero platform remains stable.
+- Brakes: Move brake bias as far rearward as remains stable; rear lockups take priority over theoretical braking distance.
+- Tyres: Evaluate cold pressures only through hot pressures, temperatures, and stint length.
 
-## Troubleshooting-Ableitungen
+## Troubleshooting Derivations
 
-| Problem | Erste Anpassungen |
+| Problem | First Adjustments |
 | --- | --- |
-| Kontrollverlust beim Bremsen | Brake Bias nach vorne, Daempfung/Heckstabilitaet pruefen. |
-| Front-Lockups | Brake Bias nach hinten oder Brake Power reduzieren. |
-| Rear-Lockups | Brake Bias nach vorne, Diff Coast sperrender testen. |
-| Untersteuern beim Einlenken | Frontdruck pruefen, Front ARB weicher, Front-Toe/Toe-out pruefen, Diff Coast oeffnen. |
-| Uebersteuern beim Einlenken | Rear Pressure pruefen, Front ARB steifer, Front-Toe weniger aggressiv, Heck stabilisieren. |
-| Lift-Off-Oversteer | Diff Coast oder Preload erhoehen. |
-| Untersteuern am Ausgang | Rear ARB steifer, Diff Power sperrender, rear Springs steifer testen. |
-| Uebersteuern am Ausgang | Rear ARB weicher, Diff Power offener, rear Springs weicher testen. |
-| Reifen ueberhitzen | Druckfenster pruefen, Toe reduzieren, Sliding reduzieren. |
-| Reifen bleiben kalt | Druck senken oder mehr mechanische Belastung/Toe testen. |
-| Zu wenig Topspeed | Wings reduzieren, Toe reduzieren, Reifendruck und Gear Ratio pruefen. |
+| Loss of control under braking | Move brake bias forward, check damping/rear stability. |
+| Front lockups | Move brake bias rearward or reduce brake power. |
+| Rear lockups | Move brake bias forward, test more locked diff coast. |
+| Understeer on turn-in | Check front pressure, soften front ARB, check front toe/toe-out, open diff coast. |
+| Oversteer on turn-in | Check rear pressure, stiffen front ARB, make front toe less aggressive, stabilize rear. |
+| Lift-off oversteer | Increase diff coast or preload. |
+| Understeer on exit | Stiffen rear ARB, lock diff power more, test stiffer rear springs. |
+| Oversteer on exit | Soften rear ARB, open diff power, test softer rear springs. |
+| Tyres overheating | Check pressure window, reduce toe, reduce sliding. |
+| Tyres stay cold | Lower pressure or test more mechanical load/toe. |
+| Too little top speed | Reduce wings, reduce toe, check tyre pressure and gear ratio. |
 
-## Arbeitsregel
+## Working Rule
 
-Jede Assetto-Corsa-Setupnotiz trennt `Quelle`, `Ableitung`, `Annahme` und `Testergebnis`. Exakte Werte aus Community-Guides werden nicht uebernommen, wenn Fahrzeug, Strecke, Bedingungen und Version fehlen.
+Every Assetto Corsa setup note separates `Source`, `Derivation`, `Assumption`, and `Test Result`. Exact values from community guides are not adopted if vehicle, track, conditions, and version are missing.

@@ -1,23 +1,23 @@
-# Azerbaijan - Baku City Circuit
+﻿# Azerbaijan - Baku City Circuit
 
-Quelle: https://www.overtake.gg/news/f1-25-track-guides.3245/page/azerbaijan-baku-city-circuit.359/
+Source: https://www.overtake.gg/news/f1-25-track-guides.3245/page/azerbaijan-baku-city-circuit.359/
 
-## Charakter
+## Character
 
-Street Circuit mit sehr langer Gerade, engen 90-Grad-Kurven und extrem engem Castle-Sektor. Der Setup-Kompromiss liegt zwischen Topspeed und langsamer Rotation.
+Street circuit with a very long straight, tight 90-degree corners, and an extremely narrow castle sector. The setup compromise sits between top speed and slow-corner rotation.
 
-## Setup-Fokus
+## Setup Focus
 
-- Aero: niedrig bis mittel; Topspeed ist entscheidend.
-- Traktion: T2, T4 und T16 fuer lange Vollgasphasen.
-- Bremsen: T1, T3, T15 und T16.
-- Lenkung: praezise Rotation bei niedriger Geschwindigkeit ohne Snap.
+- Aero: low to medium; top speed is decisive.
+- Traction: T2, T4, and T16 for long full-throttle phases.
+- Brakes: T1, T3, T15, and T16.
+- Steering: precise low-speed rotation without snap.
 
-## Track-Hinweise
+## Track Notes
 
-Die Castle-Sektion muss konservativ gefahren werden; Kontakt beendet die Runde. T15 ist downhill und off-camber. T16-Ausgang bestimmt die laengste Gerade.
+The castle section must be driven conservatively; contact ends the lap. T15 is downhill and off-camber. T16 exit determines the longest straight.
 
-## Offene Tests
+## Open Tests
 
-- Low-Downforce-Rennsetup gegen Castle-Sicherheit vergleichen.
-- Differential fuer 2.-Gang-Traktion testen.
+- Compare low-downforce race setup against castle safety.
+- Test differential for 2nd-gear traction.

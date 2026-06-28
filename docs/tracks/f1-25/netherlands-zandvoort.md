@@ -1,23 +1,23 @@
-# Netherlands - Zandvoort
+﻿# Netherlands - Zandvoort
 
-Quelle: https://www.overtake.gg/news/f1-25-track-guides.3245/page/netherlands-circuit-zandvoort.350/
+Source: https://www.overtake.gg/news/f1-25-track-guides.3245/page/netherlands-circuit-zandvoort.350/
 
-## Charakter
+## Character
 
-Kurze, wellige Strecke mit Banking, blinden Kurven und vielen schnellen Lastwechseln. Das Auto muss stabil rotieren, ohne auf Bodenwellen nervoes zu werden.
+Short, bumpy track with banking, blind corners, and many fast load changes. The car must rotate stably without becoming nervous over bumps.
 
-## Setup-Fokus
+## Setup Focus
 
-- Aero: mittelhoch; wichtig fuer Scheivlak und den finalen Banking-Ausgang.
-- Traktion: T1, Hugenholtz und die langsame Schikane.
-- Fahrwerk: Bodenwellen und Kerbs kontrollieren.
-- Reifen: Vorderachse in schnellen Kurven und Hinterachse aus langsamen Ecken beobachten.
+- Aero: medium-high; important for Scheivlak and the final banked exit.
+- Traction: T1, Hugenholtz, and the slow chicane.
+- Suspension: control bumps and kerbs.
+- Tyres: monitor front axle in fast corners and rear axle out of slow corners.
 
-## Track-Hinweise
+## Track Notes
 
-T3 sollte auf der unteren Linie sauber beschleunigt werden. Scheivlak ist ein Vertrauenspunkt. Die letzte Kurve ist fast voll und entscheidet direkt ueber DRS und T1-Angriff.
+T3 should be accelerated cleanly on the lower line. Scheivlak is a confidence point. The final corner is almost flat and directly decides DRS and the T1 attack.
 
-## Offene Tests
+## Open Tests
 
-- Banking-Linien mit verschiedenen Fluegelwerten vergleichen.
-- Stabilitaet im schnellen Mittelteil mit Rennbenzin pruefen.
+- Compare banking lines with different wing values.
+- Check stability in the fast middle section with race fuel.

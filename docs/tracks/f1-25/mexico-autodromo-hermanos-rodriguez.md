@@ -1,23 +1,23 @@
-# Mexico - Autodromo Hermanos Rodriguez
+﻿# Mexico - Autodromo Hermanos Rodriguez
 
-Quelle: https://www.overtake.gg/news/f1-25-track-guides.3245/page/mexico-aut%C3%B3dromo-hermanos-rodr%C3%ADguez.362/
+Source: https://www.overtake.gg/news/f1-25-track-guides.3245/page/mexico-aut%C3%B3dromo-hermanos-rodr%C3%ADguez.362/
 
-## Charakter
+## Character
 
-Hoehenlage, lange Gerade, technische Esses und langsamer Stadionsektor. Das Auto braucht gute Bremsstabilitaet und Traktion, ohne auf der Geraden zu langsam zu sein.
+Altitude, long straight, technical Esses, and slow stadium sector. The car needs good braking stability and traction without being too slow on the straight.
 
-## Setup-Fokus
+## Setup Focus
 
-- Aero: mittel; Hoehenlage und lange Gerade im Blick behalten.
-- Traktion: T3, T6 und Stadionsektor.
-- Bremsen: T1 und T4 als harte Verzogerungszonen.
-- Reifen: Hinterreifen im langsamen Sektor 3 schuetzen.
+- Aero: medium; keep altitude and long straight in mind.
+- Traction: T3, T6, and stadium sector.
+- Brakes: T1 and T4 as hard deceleration zones.
+- Tyres: protect the rear tyres in slow sector 3.
 
-## Track-Hinweise
+## Track Notes
 
-T1/T2/T3 entscheidet ueber die erste DRS-Phase. Die Esses brauchen ein planted car und geringe Lenkkorrekturen. Im Stadion kurzschalten, um Wheelspin zu vermeiden.
+T1/T2/T3 decides the first DRS phase. The Esses need a planted car and small steering corrections. Short-shift in the stadium to avoid wheelspin.
 
-## Offene Tests
+## Open Tests
 
-- Top-Speed-Nachteil durch hoehere Fluegel pruefen.
-- Short-shift-Strategie im Stadion mit Rennreifen testen.
+- Check top-speed disadvantage from higher wings.
+- Test short-shift strategy in the stadium with race tyres.

@@ -1,57 +1,57 @@
 # Red Bull Ring - GP
 
-## Kontext
+## Context
 
-| Feld | Wert |
+| Field | Value |
 | --- | --- |
 | Simulation | Assetto Corsa |
 | Track/Layout | Red Bull Ring GP / `ks_red_bull_ring/layout_gp` |
 | Kunos/Mod | Kunos, Red Pack DLC |
-| Mod-Version | Kunos-Original, lokale Installation |
-| Referenzfahrzeuge | Tatuus FA01, Formula/Single Seater |
+| Mod Version | Kunos original, local installation |
+| Reference Vehicles | Tatuus FA01, Formula/Single Seater |
 
-## Charakter
+## Character
 
-- Downforce-Level: mittel bis niedrig; lange Vollgaspassagen erzwingen Drag-Kompromiss, Sektor 3 braucht aber Frontvertrauen.
-- Reifenbelastung: mittel; kurze Runde, viele harte Brems-/Beschleunigungsphasen, linksseitige Belastung durch mehrere Rechtskurven.
-- Topspeed-Relevanz: hoch; Start/Ziel, T1-T3 und T3-T4 sind entscheidend.
-- Traktions-Relevanz: hoch; T1, T3 und T4 bestimmen die Rundenzeit stark.
-- Kerb-Nutzung: wichtig, aber Track Limits und Exit-Kerbs nicht aggressiv ueberfahren.
-- Bodenwellen/Kompressionen: Hoehenunterschiede und harte Bremszonen belasten Pitch-Stabilitaet.
+- Downforce Level: medium to low; long full-throttle passages force a drag compromise, but sector 3 needs front confidence.
+- Tyre Load: medium; short lap, many hard braking/acceleration phases, left-side load from several right-handers.
+- Top-Speed Relevance: high; start/finish, T1-T3, and T3-T4 are decisive.
+- Traction Relevance: high; T1, T3, and T4 strongly determine lap time.
+- Kerb Usage: important, but do not overdrive track limits and exit kerbs aggressively.
+- Bumps/Compressions: elevation changes and hard braking zones load pitch stability.
 
-## Bremszonen
+## Braking Zones
 
-T1 ist bergauf und verleitet zu spaetem Bremsen; der Exit ist wichtiger als der letzte Meter am Eingang. T3 ist die wichtigste Ueberhol- und Bremszone, ebenfalls bergauf, aber mit starkem Traktionsfokus am Ausgang. T4 ist downhill und dadurch leichter zu ueberfahren; hier braucht das Auto mehr Bremsstabilitaet als maximale Rotation.
+T1 is uphill and tempts late braking; exit is more important than the final metre on entry. T3 is the most important overtaking and braking zone, also uphill, but with a strong traction focus on exit. T4 is downhill and therefore easier to overdrive; here the car needs more braking stability than maximum rotation.
 
-## Kerbs & Bodenwellen
+## Kerbs & Bumps
 
-Exit-Kerbs in T1, T3 und Sektor 3 sind fuer Rundenzeit nutzbar, koennen aber das leichte Formelauto beim Beschleunigen versetzen. Das Setup soll schnelle Kerbkontakte tolerieren, ohne die Plattform so weich zu machen, dass Sektor 3 schwammig wird.
+Exit kerbs in T1, T3, and sector 3 are useful for lap time, but can unsettle the light formula car during acceleration. The setup should tolerate fast kerb contacts without making the platform so soft that sector 3 becomes vague.
 
-## Traktion
+## Traction
 
-Die kritischen Traktionspunkte sind T1, T3 und T4. Zu viel Diff-Sperre oder zu steife Hinterachse erzeugt Wheelspin; zu wenig Sperre kostet Vortrieb bergauf. Gasannahme und rear ARB sind hier wichtiger als reine Spitzenrotation.
+The critical traction points are T1, T3, and T4. Too much diff locking or too stiff a rear axle creates wheelspin; too little locking costs uphill drive. Throttle application and rear ARB are more important here than pure peak rotation.
 
 ## Aero-Balance
 
-Der Red Bull Ring belohnt niedrigen Drag, aber der Tatuus FA01 braucht genug Heckruhe fuer schnelle Richtungswechsel und die Zielkurven. Eine leicht topspeed-orientierte Front mit stabilem Heck ist fuer eine erste Basis sinnvoller als ein aggressives Low-Downforce-Setup.
+The Red Bull Ring rewards low drag, but the Tatuus FA01 needs enough rear calm for fast direction changes and the final corners. A slightly top-speed-oriented front with a stable rear is more useful for a first baseline than an aggressive low-downforce setup.
 
-## Reifen & Temperaturen
+## Tyres & Temperatures
 
-Kalte Druecke nur als Startwert behandeln. Heisse Druecke und Innen/Mitte/Aussen-Temperaturen nach mindestens drei fliegenden Runden pruefen. Wenn die Front im Sektor 3 schiebt, zuerst Frontdruck/Frontfluegel pruefen, nicht sofort die Hinterachse nervoes machen.
+Treat cold pressures only as starting values. Check hot pressures and inside/middle/outside temperatures after at least three flying laps. If the front pushes in sector 3, check front pressure/front wing first, instead of immediately making the rear nervous.
 
-## Setup-Hinweise
+## Setup Notes
 
-- Hotlap: Frontfluegel und Diff Coast schrittweise aggressiver machen, wenn T4 stabil bleibt.
-- Rennen: Brake Bias stabiler, rear ARB niedrig halten und Reifendruecke ueber Stintdaten validieren.
-- Road Cars: mehr Kerb- und Bremsstabilitaet, weniger aggressive Toe-/Camber-Werte.
-- GT: Topspeed gegen Traktion aus T1/T3 abwaegen; ABS-Lockup-Balance separat pruefen.
-- Formula/Prototype: Plattformstabilitaet und Aero-Vertrauen fuer Sektor 3 priorisieren.
-- Controller/Wheel: Controller braucht weniger aggressive Front und mehr Diff-/Heckruhe am Ausgang.
+- Hotlap: make front wing and diff coast progressively more aggressive if T4 remains stable.
+- Race: make brake bias more stable, keep rear ARB low, and validate tyre pressures through stint data.
+- Road Cars: more kerb and braking stability, less aggressive toe/camber values.
+- GT: weigh top speed against traction out of T1/T3; check ABS lockup balance separately.
+- Formula/Prototype: prioritize platform stability and aero confidence for sector 3.
+- Controller/Wheel: controller needs a less aggressive front and more diff/rear calm on exit.
 
-## Quellen
+## Sources
 
-- Lokale Assetto-Corsa-Installation: `content/tracks/ks_red_bull_ring/ui/layout_gp/ui_track.json`, Laenge `4326`, Breite `12`, Richtung `clockwise`, Pitboxes `24`.
-- Lokale Assetto-Corsa-Installation: `content/tracks/ks_red_bull_ring/layout_gp/data/surfaces.ini`, Hauptasphalt-Friction `0.995`, Kerbs `0.95`.
+- Local Assetto Corsa installation: `content/tracks/ks_red_bull_ring/ui/layout_gp/ui_track.json`, length `4326`, width `12`, direction `clockwise`, pit boxes `24`.
+- Local Assetto Corsa installation: `content/tracks/ks_red_bull_ring/layout_gp/data/surfaces.ini`, main asphalt friction `0.995`, kerbs `0.95`.
 - https://en.wikipedia.org/wiki/Red_Bull_Ring
 - https://de.wikipedia.org/wiki/Red_Bull_Ring
 - docs/tracks/f1-25/austria-red-bull-ring.md

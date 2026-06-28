@@ -1,23 +1,23 @@
 # Singapore - Marina Bay Street Circuit
 
-Quelle: https://www.overtake.gg/news/f1-25-track-guides.3245/page/singapore-marina-bay-street-circuit.360/
+Source: https://www.overtake.gg/news/f1-25-track-guides.3245/page/singapore-marina-bay-street-circuit.360/
 
-## Charakter
+## Character
 
-Langer, enger und koerperlich harter Street Circuit mit vielen langsamen Kurven, Bodenwellen und Mauern. Konstanz und Hinterachsgrip sind wichtiger als Topspeed.
+Long, tight, physically demanding street circuit with many slow corners, bumps, and walls. Consistency and rear-axle grip matter more than top speed.
 
-## Setup-Fokus
+## Setup Focus
 
-- Aero: hoch; langsamer Grip und Stabilitaet priorisieren.
-- Traktion: viele 2.-Gang-Ausgaenge, besonders T3, T13 und Schlusssektor.
-- Fahrwerk: Bodenwellen schlucken, ohne schwammig zu werden.
-- Bremsen: stabile Bremsphase in mehreren 90-Grad-Kurven.
+- Aero: high; prioritize slow-speed grip and stability.
+- Traction: many 2nd-gear exits, especially T3, T13, and final sector.
+- Suspension: absorb bumps without becoming vague.
+- Brakes: stable braking phase in several 90-degree corners.
 
-## Track-Hinweise
+## Track Notes
 
-Track Limits und Mauern sind staendig relevant. T13-Ausgang entscheidet ueber Momentum in Sektor 3. Im Schlusssektor nicht zu aggressiv ueber Kerbs, sonst springt das Auto.
+Track limits and walls are constantly relevant. T13 exit decides momentum into sector 3. In the final sector, do not attack kerbs too aggressively or the car will hop.
 
-## Offene Tests
+## Open Tests
 
-- Heckstabile Rennabstimmung gegen Qualifying-Rotation testen.
-- Reifentemperaturen bei langen Stints dokumentieren.
+- Test rear-stable race tuning against qualifying rotation.
+- Document tyre temperatures over long stints.

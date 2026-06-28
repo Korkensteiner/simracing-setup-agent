@@ -1,23 +1,23 @@
-# Japan - Suzuka
+﻿# Japan - Suzuka
 
-Quelle: https://www.overtake.gg/news/f1-25-track-guides.3245/page/japan-suzuka.354/
+Source: https://www.overtake.gg/news/f1-25-track-guides.3245/page/japan-suzuka.354/
 
-## Charakter
+## Character
 
-Old-School-Strecke mit hohem Aero-Anteil, schnellen Rhythmuspassagen und wenig Fehlertoleranz. Sektor 1 und 130R zeigen sofort, ob das Auto stabil und praezise ist.
+Old-school track with high aero share, fast rhythm passages, and little error tolerance. Sector 1 and 130R immediately show whether the car is stable and precise.
 
-## Setup-Fokus
+## Setup Focus
 
-- Aero: hoch bis mittelhoch; Stabilitaet in Esses, Spoon und 130R.
-- Fahrwerk: reaktionsschnell, aber nicht nervoes ueber Kerbs.
-- Traktion: wichtig aus Hairpin, Spoon und der Schikane.
-- Reifen: Vorderreifen werden durch lange Kurven stark belastet.
+- Aero: high to medium-high; stability in the Esses, Spoon, and 130R.
+- Suspension: responsive, but not nervous over kerbs.
+- Traction: important out of the hairpin, Spoon, and the chicane.
+- Tyres: front tyres are heavily loaded by long corners.
 
-## Track-Hinweise
+## Track Notes
 
-Die Esses muessen im Rhythmus gefahren werden; Ueberfahren kostet den ganzen Sektor. Spoon verlangt einen sauberen zweiten Apex fuer die lange Gerade. In 130R je nach Reifenalter mit Sicherheitsmarge arbeiten.
+The Esses must be driven in rhythm; overdriving costs the whole sector. Spoon demands a clean second apex for the long straight. In 130R, work with a safety margin depending on tyre age.
 
-## Offene Tests
+## Open Tests
 
-- Mehr Frontfluegel gegen Reifenverschleiss testen.
-- Stabilitaet ueber die letzte Schikane mit Rennbenzin pruefen.
+- Test more front wing against tyre wear.
+- Check stability through the final chicane with race fuel.

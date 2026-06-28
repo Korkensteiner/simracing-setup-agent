@@ -1,23 +1,23 @@
 # Saudi Arabia - Jeddah Corniche Circuit
 
-Quelle: https://www.overtake.gg/news/f1-25-track-guides.3245/page/saudi-arabia-jeddah-corniche-circuit.355/
+Source: https://www.overtake.gg/news/f1-25-track-guides.3245/page/saudi-arabia-jeddah-corniche-circuit.355/
 
-## Charakter
+## Character
 
-Sehr schneller Street Circuit mit engen Mauern, vielen blinden Kinks und nur wenigen echten Bremszonen. Praezision und Vertrauen in das Auto sind entscheidend.
+Very fast street circuit with tight walls, many blind kinks, and only a few real braking zones. Precision and trust in the car are decisive.
 
-## Setup-Fokus
+## Setup Focus
 
-- Aero: mittelhoch; genug Stabilitaet fuer schnelle Richtungswechsel.
-- Lenkverhalten: direkt, aber nicht ueberempfindlich.
-- Differential: kontrollierbares Heck in schnellen Lastwechseln.
-- Bremsen: finaler Bremspunkt T27 muss stabil bleiben.
+- Aero: medium-high; enough stability for fast direction changes.
+- Steering behaviour: direct, but not oversensitive.
+- Differential: controllable rear in fast load changes.
+- Brakes: final braking point T27 must remain stable.
 
-## Track-Hinweise
+## Track Notes
 
-Viele Kurven sind fast voll, aber kleine Korrekturen kosten sofort Zeit oder enden in der Mauer. Die finale Bremszone entscheidet ueber die komplette Start/Ziel-Gerade.
+Many corners are almost flat, but small corrections immediately cost time or end in the wall. The final braking zone decides the whole start/finish straight.
 
-## Offene Tests
+## Open Tests
 
-- Heckstabilitaet in T17-T20 mit alten Reifen testen.
-- Low-Drag-Variante gegen sichere Rennvariante vergleichen.
+- Test rear stability in T17-T20 with old tyres.
+- Compare low-drag variant against safe race variant.

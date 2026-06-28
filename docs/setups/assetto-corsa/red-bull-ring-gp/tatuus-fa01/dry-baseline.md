@@ -1,38 +1,38 @@
-# Red Bull Ring GP - Tatuus FA01 - Dry Baseline
+﻿# Red Bull Ring GP - Tatuus FA01 - Dry Baseline
 
-## Kontext
+## Context
 
-| Feld | Wert |
+| Field | Value |
 | --- | --- |
 | Simulation | Assetto Corsa |
-| Spielversion | TBD |
-| Content Manager / CSP | CSP lokal vorhanden: `0.2.11` laut `last.ini`; Nutzung TBD |
-| Fahrzeug | Tatuus FA01 / `tatuusfa1` |
-| Kunos/Mod | Kunos-Original |
-| Antriebskonzept | RWD, Single Seater, sequential, turbo |
-| Strecke/Layout | Red Bull Ring GP / `ks_red_bull_ring/layout_gp` |
-| Modus | Dry Baseline fuer Practice/kurzen Race-Stint |
-| Wetter/Uhrzeit | Trocken, Uhrzeit TBD |
+| Game Version | TBD |
+| Content Manager / CSP | CSP locally present: `0.2.11` according to `last.ini`; usage TBD |
+| Vehicle | Tatuus FA01 / `tatuusfa1` |
+| Kunos/Mod | Kunos original |
+| Drivetrain Concept | RWD, Single Seater, sequential, turbo |
+| Track/Layout | Red Bull Ring GP / `ks_red_bull_ring/layout_gp` |
+| Mode | Dry Baseline for Practice/kurzen Race-Stint |
+| Weather/Time of Day | Dry, time of day TBD |
 | Track Grip | TBD; Startannahme: Optimum/Fast |
-| Luft-/Streckentemperatur | TBD |
-| Reifentyp | `TYRES=1`, aus lokaler Baseline uebernommen |
-| Tankmenge | `20 L`, Annahme fuer kurzen Stint |
-| Eingabegeraet | Wheel, Annahme |
-| Fahrhilfen | Factory/Server-Default, TBD |
+| Air/Track Temperature | TBD |
+| Tyre Compound | `TYRES=1`, adopted from local baseline |
+| Fuel Load | `20 L`, assumption for kurzen Stint |
+| Input Device | Wheel, assumption |
+| Assists | Factory/Server-Default, TBD |
 
-## Quellenstatus
+## Source Status
 
-| Quelle | Status | Nutzung |
+| Source | Status | Usage |
 | --- | --- | --- |
-| Lokale AC-Datei `content/cars/tatuusfa1/ui/ui_car.json` | geprueft | Fahrzeugdaten: `198bhp`, `230Nm`, `455kg`, `230+km/h`, RWD/Single-Seater-Kontext |
-| Lokale AC-Datei `Documents/Assetto Corsa/setups/tatuusfa1/generic/last.ini` | uebernommen | Primaere Wertebasis; keine vorhandene Red-Bull-Ring-Tatuus-Datei gefunden |
-| Lokale AC-Datei `content/tracks/ks_red_bull_ring/ui/layout_gp/ui_track.json` | geprueft | Trackdaten: GP-Layout, `4326 m`, `12 m`, clockwise |
-| `docs/tracks/assetto-corsa/red-bull-ring-gp.md` | uebernommen | Track-Fokus: Topspeed, T1/T3/T4-Traktion, T4-Bremsstabilitaet, Sektor-3-Aero |
-| https://steamcommunity.com/sharedfiles/filedetails/?id=2231125504 | uebernommen | Allgemeine Setup-Wirklogik fuer Aero, Diff, Bremsen, Reifen und Fahrwerk |
+| Local AC file `content/cars/tatuusfa1/ui/ui_car.json` | checked | vehicle data: `198bhp`, `230Nm`, `455kg`, `230+km/h`, RWD/Single-Seater-Context |
+| Local AC file `Documents/Assetto Corsa/setups/tatuusfa1/generic/last.ini` | adopted | Primaere valuesbasis; keine vorhandene Red-Bull-Ring-Tatuus-Datei gefunden |
+| Local AC file `content/tracks/ks_red_bull_ring/ui/layout_gp/ui_track.json` | checked | Trackdaten: GP-Layout, `4326 m`, `12 m`, clockwise |
+| `docs/tracks/assetto-corsa/red-bull-ring-gp.md` | adopted | Track focus: top speed, T1/T3/T4 traction, T4 braking stability, sector 3 aero |
+| https://steamcommunity.com/sharedfiles/filedetails/?id=2231125504 | adopted | General setup effect logic for aero, diff, brakes, tyres, and suspension |
 
-## Setup-Werte
+## Setup Values
 
-| Bereich | Wert |
+| Area | Value |
 | --- | --- |
 | Aero | Front Wing `5`, Rear Wing `6` |
 | Alignment | Camber LF/RF `-3.2`, LR/RR `-2.1`; Toe LF/RF `4`, LR/RR `8` |
@@ -45,11 +45,11 @@
 | Tyres | LF/RF/LR/RR Cold Pressure `17`, Tyre Set `1` |
 | Fuel | `20 L` |
 
-## Gears im Spiel
+## In-Game Gears
 
-Die Gangwerte hier sind die sichtbaren Werte aus dem Assetto-Corsa-Setupscreen. Die `INTERNAL_GEAR_*`-Werte im INI-Block weiter unten sind nur technische Auswahl-Indizes und nicht zur manuellen Eingabe gedacht.
+The gear values here are the visible values from the Assetto Corsa setup screen. The `INTERNAL_GEAR_*` values in the INI block below are only technical selection indices and not intended for manual entry.
 
-| Gang | Ratio im Spiel | Max Speed |
+| Gear | In-Game Ratio | Max Speed |
 | --- | --- | ---: |
 | 1st Gear | `14/33` | `94 km/h` |
 | 2nd Gear | `18/35` | `115 km/h` |
@@ -58,9 +58,9 @@ Die Gangwerte hier sind die sichtbaren Werte aus dem Assetto-Corsa-Setupscreen. 
 | 5th Gear | `20/22` | `202 km/h` |
 | 6th Gear | `26/24` | `242 km/h` |
 
-Praxisregel fuer Red Bull Ring: Wenn du vor T3 oder T4 in den Begrenzer kommst, zuerst 6th Gear laenger stellen. Wenn der Wagen aus T1/T3 zu traege beschleunigt, 2nd/3rd Gear eine Stufe kuerzer testen. Danach immer die neue sichtbare Ratio und Max-Speed-Anzeige dokumentieren.
+Practical rule for Red Bull Ring: if you hit the limiter before T3 or T4, lengthen 6th gear first. If the car accelerates too sluggishly out of T1/T3, test 2nd/3rd gear one step shorter. Afterwards, always document the new visible ratio and max-speed display.
 
-## Assetto-Corsa-INI-Werte
+## Assetto Corsa INI Values
 
 ```ini
 [ARB_FRONT]
@@ -217,58 +217,58 @@ VALUE=5
 VALUE=6
 ```
 
-## Ziel
+## Target
 
-Stabile trockene Red-Bull-Ring-Basis fuer den Tatuus FA01: guter Topspeed auf den langen Geraden, saubere Traktion aus T1/T3/T4 und genug Heckruhe fuer die schnelle zweite Haelfte der Runde. Das Setup ist bewusst nicht maximal aggressiv, sondern als validierbare erste Basis gedacht.
+Stable dry Red Bull Ring baseline for the Tatuus FA01: good top speed on the long straights, clean traction out of T1/T3/T4, and enough rear calm for the fast second half of the lap. The setup is deliberately not maximum-aggressive, but intended as a validatable first baseline.
 
-## Verhalten
+## Handling
 
-- Einlenken: Etwas weniger Frontfluegel und Front-Toe als die lokale Baseline, dadurch ruhiger auf den Geraden und beim harten Bremsen.
-- Kurvenmitte: Front ARB leicht weicher und Rear ARB minimal aktiver, damit das Auto in T3/T4 und Sektor 3 besser rotiert.
-- Traktion: Diff Power `10` ist offen und sicher; Rear ARB bleibt niedrig, um Wheelspin nicht zu provozieren.
-- Bremsstabilitaet: Front Bias `54` und Diff Coast `90` geben maximale Sicherheit fuer T3/T4.
+- Turn-in: Slightly less front wing and front toe than the local baseline, making it calmer on the straights and under hard braking.
+- Mid-corner: Front ARB slightly softer and rear ARB minimally more active, so the car rotates better in T3/T4 and sector 3.
+- Traction: Diff Power `10` is open and safe; rear ARB remains low to avoid provoking wheelspin.
+- Braking Stability: Front Bias `54` and Diff Coast `90` provide maximum safety for T3/T4.
 - Kerbs/Bodenwellen: Fast Bump minimal weicher als Baseline, damit Exit-Kerbs das Auto weniger versetzen.
-- Reifenverschleiss/Temperatur: Cold Pressure bleibt bei `17`, bis heisse Druecke und Temperaturbild gemessen sind.
+- Tyre Wear/Temperature: Cold pressure remains at `17` until hot pressures and temperature pattern are measured.
 
-## Aenderungen & Wirkung
+## Changes & Effects
 
-| Aenderung | Grund | Wirkung |
+| Change | Reason | Effect |
 | --- | --- | --- |
-| Front Wing `6 -> 5`, Rear Wing `6 -> 6` | Red Bull Ring braucht Topspeed, aber der Tatuus darf in Sektor 3 nicht lose werden. | Weniger Drag und ruhigere Front; bei Untersteuern in Sektor 3 wieder Front Wing `6` testen. |
-| Front ARB `30 -> 28` | Mehr mechanische Frontarbeit in T3/T4 und Zielkurven. | Besserer Kurveneingang, weniger Schieben; kann bei schnellen Richtungswechseln minimal weicher wirken. |
-| Rear ARB `0 -> 2` | Etwas mehr Rotation ohne die Traktion komplett zu opfern. | Auto dreht williger in T3/T4; bei Wheelspin wieder `1` oder `0`. |
-| Diff Power bleibt `10` | Der Tatuus erlaubt nur `10/50/90`; fuer eine stabile Baseline ist die offene Stufe am sichersten. | Gut kontrollierbarer Kurvenausgang; fuer Hotlap kann `50` getestet werden. |
-| Diff Coast bleibt `90` | T4 ist downhill kritisch und braucht Bremsstabilitaet. | Sehr stabiles Bremsen/Coasten; weniger Rotation als Hotlap. |
-| Front Bias `53 -> 54` | T4 ist bergab und instabiler als T1/T3. | Mehr Bremsruhe; bei Front-Lockups wieder `53`. |
-| Front Toe `5 -> 4` | Lange Geraden und kurze Runde bestrafen unnoetigen Scrub. | Etwas mehr Topspeed und weniger Fronttemperatur; weniger aggressives Initial-Einlenken. |
-| Front Camber `-3.1 -> -3.2`, Rear Camber `-2.2 -> -2.1` | Front fuer Sektor 3 staerken, Hinterachse fuer Traktion schonen. | Mehr Frontgriff, stabilere Hinterreifen am Ausgang; per Temperaturbild validieren. |
-| Fast Bump `32 -> 31` | Exit-Kerbs in T1/T3 und Sektor 3 sollen weniger stoeren. | Etwas mehr Kerbtoleranz; bei schwammigem Verhalten wieder `32`. |
-| Fuel `30 -> 20` | Kurzer Test-/Practice-Stint statt schwerer Race-Baseline. | Vergleichbare 5-8 Runden ohne zu schwere Anfangsphase. |
+| Front Wing `6 -> 5`, Rear Wing `6 -> 6` | Red Bull Ring needs top speed, but the Tatuus must not become loose in sector 3. | Less drag and calmer front; if understeer appears in sector 3, test Front Wing `6` again. |
+| Front ARB `30 -> 28` | More mechanical front work in T3/T4 and final corners. | Better corner entry, less pushing; can feel minimally softer during fast direction changes. |
+| Rear ARB `0 -> 2` | Slightly more rotation without fully sacrificing traction. | Car rotates more willingly in T3/T4; with wheelspin, return to `1` or `0`. |
+| Diff Power remains `10` | The Tatuus only allows `10/50/90`; for a stable baseline, the open step is safest. | Well-controlled corner exit; for hotlap, `50` can be tested. |
+| Diff Coast remains `90` | T4 is downhill-critical and needs braking stability. | Very stable braking/coasting; less rotation than hotlap. |
+| Front Bias `53 -> 54` | T4 is downhill and more unstable than T1/T3. | More braking calm; with front lockups, return to `53`. |
+| Front Toe `5 -> 4` | Long straights and the short lap punish unnecessary scrub. | Slightly more top speed and less front temperature; less aggressive initial turn-in. |
+| Front Camber `-3.1 -> -3.2`, Rear Camber `-2.2 -> -2.1` | Strengthen the front for sector 3, protect the rear axle for traction. | More front grip, more stable rear tyres on exit; validate with the temperature pattern. |
+| Fast Bump `32 -> 31` | Exit kerbs in T1/T3 and sector 3 should unsettle the car less. | Slightly more kerb tolerance; return to `32` if handling becomes vague. |
+| Fuel `30 -> 20` | Kurzer Test-/Practice-Stint statt schwerer Race-Baseline. | Vergleichbare 5-8 laps ohne zu schwere Anfangsphase. |
 
-## Feintuning
+## Fine-Tuning
 
-| Symptom | Anpassung |
+| Symptom | Adjustment |
 | --- | --- |
-| Untersteuern in Sektor 3 | Front Wing `5 -> 6` oder Front ARB `28 -> 27`; nur eine Aenderung testen. |
-| Zu wenig Topspeed vor T3/T4 | Front Wing `5 -> 4`; wenn Sektor 3 instabil wird, wieder `5`. |
-| Wheelspin aus T1/T3 | Diff Power bei `10` lassen, Rear ARB `2 -> 1`; danach Rear Pressure/Temperaturen pruefen. |
-| Heck kommt beim Bremsen in T4 | Front Bias `54 -> 55`; Diff Coast bleibt `90`. |
-| Front-Lockups T3/T4 | Front Bias `54 -> 53` oder Brake Power `100 -> 98`. |
-| Auto wirkt in schnellen Kurven nervoes | Rear Wing `6 -> 7` oder Rear Camber `-2.1 -> -2.2`. |
-| Reifen werden zu heiss | Toe vorn `4 -> 3`, Sliding reduzieren, Cold Pressure nach heissen Druecken korrigieren. |
+| Understeer in sector 3 | Front Wing `5 -> 6` or Front ARB `28 -> 27`; test only one change. |
+| Too little top speed before T3/T4 | Front Wing `5 -> 4`; if sector 3 becomes unstable, return to `5`. |
+| Wheelspin out of T1/T3 | Keep Diff Power at `10`, Rear ARB `2 -> 1`; then check rear pressure/temperatures. |
+| Rear steps out under braking in T4 | Front Bias `54 -> 55`; Diff Coast remains `90`. |
+| Front-Lockups T3/T4 | Front Bias `54 -> 53` or Brake Power `100 -> 98`. |
+| Car feels nervous in fast corners | Rear Wing `6 -> 7` or Rear Camber `-2.1 -> -2.2`. |
+| Tyres get too hot | Front toe `4 -> 3`, reduce sliding, correct cold pressure after hot pressures. |
 
-## Testergebnis
+## Test Result
 
-| Runde/Stint | Zeit | Reifenalter/Sprit | Notiz |
+| Lap/Stint | Time | Tyre Age/Fuel | Note |
 | --- | --- | --- | --- |
-| Baseline-Test | TBD | `20 L`, Reifen TBD | 5 gezeitete Runden fahren; Hot Pressures und I/M/O-Temperaturen notieren. |
-| Vergleich gegen `generic/last.ini` | TBD | gleiche Bedingungen | Pruefen: Topspeed vor T3/T4, T4-Bremsruhe, Exit T1/T3, Sektor-3-Balance. |
+| Baseline Test | TBD | `20 L`, tyres TBD | Drive 5 timed laps; note hot pressures and I/M/O temperatures. |
+| Comparison against `generic/last.ini` | TBD | same conditions | Check: top speed before T3/T4, T4 braking calm, T1/T3 exit, sector 3 balance. |
 
-## Annahmen / Datenqualitaet
+## Assumptions / Data Quality
 
-- Harte Fahrzeugdaten stammen aus der lokalen Kunos-UI-Datei; exakte Setup-Ranges aus `data.acd` wurden nicht entpackt.
-- Die Werte sind eine dokumentierte Fahrbasis aus lokaler `last.ini` plus Track-Ableitung, keine gefahrene Meta.
-- Gear-Werte im sichtbaren Setup sind aus dem AC-Setupscreen/Screenshot uebernommen. Die `INTERNAL_GEAR_*`-Zeilen im INI-Block sind nur technische Importwerte aus Assetto Corsa.
-- `WING_1` wird als Front Wing und `WING_2` als Rear Wing behandelt; im Setupscreen pruefen.
-- Reifendrucke bleiben bewusst auf Baseline, bis heisse Druecke vorliegen.
-- Eingabegeraet, Assists, Track Grip und Temperaturen sind `TBD` und muessen fuer Vergleichbarkeit nachgetragen werden.
+- Hard vehicle data comes from the local Kunos UI file; exact setup ranges from `data.acd` were not unpacked.
+- The values are a documented driving baseline from local `last.ini` plus track derivation, not driven meta.
+- Visible setup gear values are adopted from the AC setup screen/screenshot. The `INTERNAL_GEAR_*` lines in the INI block are only technical import values from Assetto Corsa.
+- `WING_1` is treated as front wing and `WING_2` as rear wing; check in the setup screen.
+- Tyre pressures deliberately remain at baseline until hot pressures are available.
+- Input device, assists, track grip, and temperatures are `TBD` and must be added for comparability.

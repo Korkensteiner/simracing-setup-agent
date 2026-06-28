@@ -1,23 +1,23 @@
-# Austria - Red Bull Ring
+﻿# Austria - Red Bull Ring
 
-Quelle: https://www.overtake.gg/news/f1-25-track-guides.3245/page/austria-red-bull-ring.344/
+Source: https://www.overtake.gg/news/f1-25-track-guides.3245/page/austria-red-bull-ring.344/
 
-## Charakter
+## Character
 
-Kurze Runde mit langen Vollgaspassagen, starken Hoehenunterschieden und strengen Track Limits. Kleine Fehler kosten wegen der kurzen Rundenzeit viel Position.
+Short lap with long full-throttle passages, major elevation changes, and strict track limits. Small mistakes cost many positions because the lap time is short.
 
-## Setup-Fokus
+## Setup Focus
 
-- Aero: mittel bis niedrig; Topspeed bergauf und auf DRS-Geraden wichtig.
-- Traktion: T1, T3 und T4.
-- Bremsen: T3 und T4 als wichtigste Verzogerungszonen.
-- Track Limits: Setup muss kontrollierte Exit-Kerbs erlauben.
+- Aero: medium to low; uphill top speed and DRS straights matter.
+- Traction: T1, T3, and T4.
+- Brakes: T3 and T4 as the most important deceleration zones.
+- Track Limits: setup must allow controlled exit-kerb usage.
 
-## Track-Hinweise
+## Track Notes
 
-T1 und T3 belohnen fruehes Gas, bestrafen aber Wheelspin. T4 ist downhill und leicht zu ueberfahren. Sektor 3 ist schnell, aber Track Limits entscheiden ueber Gueltigkeit.
+T1 and T3 reward early throttle but punish wheelspin. T4 is downhill and easy to overdrive. Sector 3 is fast, but track limits decide lap validity.
 
-## Offene Tests
+## Open Tests
 
-- Exit-Stabilitaet ueber Kerbs mit Rennbenzin testen.
-- Frontfluegel fuer T6-T10 gegen Geradeaus-Speed abstimmen.
+- Test exit stability over kerbs with race fuel.
+- Tune front wing for T6-T10 against straight-line speed.

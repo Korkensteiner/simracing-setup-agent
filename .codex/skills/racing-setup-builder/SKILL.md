@@ -32,7 +32,7 @@ Read only relevant files:
 
 ## Step 4: Produce Output
 
-Use these sections: `Kontext`, `Setup-Werte`, `Ziel`, `Verhalten`, `Aenderungen & Wirkung`, `Testergebnis/Testplan`, and `Annahmen / Datenqualitaet`. If writing a file, use `docs/setups/<simulation>/<track>/<setup-name>.md` with `kebab-case`.
+Use these sections: `Context`, `Setup Values`, `Target`, `Handling`, `Changes & Effects`, `Test Result/Test Plan`, and `Assumptions / Data Quality`. If writing a file, use `docs/setups/<simulation>/<track>/<setup-name>.md` with `kebab-case`.
 
 ## Quality Check
 

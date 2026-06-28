@@ -1,58 +1,58 @@
 # Setup Agent
 
-Dieses Repository sammelt Wissen und Dokumentation zum Erstellen, Verstehen und Vergleichen von Racing-Setups fuer Racing-Simulatoren.
+This repository collects knowledge and documentation for creating, understanding, and comparing racing setups for racing simulators.
 
-Es ist kein Software- oder Coding-Projekt. Ziel ist es, Setup-Arbeit nachvollziehbar zu machen: Welche Simulation wird gefahren, welche Strecke ist relevant, welches Fahrzeug wird genutzt, welche Bedingungen lagen vor und warum wurde ein Setup in eine bestimmte Richtung veraendert?
+It is not a software or coding project. The goal is to make setup work reproducible: which simulation is being driven, which track is relevant, which vehicle is used, which conditions applied, and why a setup was changed in a specific direction.
 
-## Worum es geht
+## Scope
 
-Racing-Setups bestehen aus vielen zusammenhaengenden Bereichen: Reifendruck, Fahrwerk, Stabilisatoren, Aero-Balance, Differential, Bremsbalance, Hoehe, Daempfer und weiteren Parametern. Dieses Repository soll helfen, diese Entscheidungen zu dokumentieren und spaeter gezielt wiederzuverwenden.
+Racing setups consist of many connected areas: tyre pressure, suspension, anti-roll bars, aero balance, differential, brake bias, ride height, dampers, and other parameters. This repository helps document those decisions so they can be reused later in a targeted way.
 
-Die Dokumentation soll nicht nur Werte sammeln, sondern auch erklaeren, welches Problem ein Setup loest. Zum Beispiel:
+The documentation should not only collect values, but also explain which problem a setup solves. For example:
 
-- mehr Stabilitaet beim Anbremsen
-- bessere Rotation am Kurveneingang
-- mehr Traktion am Kurvenausgang
-- stabileres Verhalten ueber Kerbs
-- Anpassung an hohe oder niedrige Streckentemperaturen
+- more stability under braking
+- better rotation on corner entry
+- more traction on corner exit
+- more stable behaviour over kerbs
+- adaptation to high or low track temperatures
 
-## Struktur
+## Structure
 
-Alle Inhalte liegen im Ordner `docs/`.
+All content lives in the `docs/` folder.
 
-Geplante Struktur:
+Planned structure:
 
-- `.agents/` - Agentenleitfaeden, z. B. der generische Setup Agent.
-- `.codex/skills/` - repo-eigene Codex-Skills fuer wiederholbare Setup-Workflows.
-- `docs/simulations/` - Informationen zu einzelnen Simulatoren, Physikmodellen, Reifenverhalten und Setup-Menues.
-- `docs/tracks/` - Streckenprofile, wichtige Kurven, Kerbs, Bremspunkte und setup-relevante Besonderheiten.
-- `docs/setups/` - konkrete Setups nach Simulator, Fahrzeug, Strecke und Bedingungen.
-- `docs/shared/` - allgemeine Setup-Prinzipien, die fuer mehrere Simulatoren nutzbar sind.
-- `docs/notes/` - Testnotizen, Vergleiche, offene Fragen und Erkenntnisse aus Stints.
+- `.agents/` - agent guides, for example the generic Setup Agent.
+- `.codex/skills/` - repository-local Codex skills for repeatable setup workflows.
+- `docs/simulations/` - information about individual simulators, physics models, tyre behaviour, and setup menus.
+- `docs/tracks/` - track profiles, important corners, kerbs, braking points, and setup-relevant characteristics.
+- `docs/setups/` - concrete setups by simulator, vehicle, track, and conditions.
+- `docs/shared/` - general setup principles that apply across multiple simulators.
+- `docs/notes/` - test notes, comparisons, open questions, and stint findings.
 
-Aktuell angelegt sind Dokumentationsbereiche fuer `f1-25` und `f1-26`.
+Documentation areas currently exist for `f1-25` and `f1-26`.
 
-Beispiel fuer eine Setup-Datei:
+Example setup file:
 
 ```text
 docs/setups/acc/gt3/spa-francorchamps/dry-race-stable.md
 ```
 
-## Dokumentationsprinzip
+## Documentation Principle
 
-Ein gutes Setup-Dokument beschreibt immer den Kontext:
+A good setup document always describes the context:
 
-- Simulator und Version
-- Fahrzeug und Klasse
-- Strecke und Layout
-- Wetter, Track-Temperatur und Grip-Level
-- Tankmenge und Reifenalter
-- Ziel des Setups, z. B. Qualifying, Rennen, Langstrecke oder Einsteiger-Stabilitaet
+- simulator and version
+- vehicle and class
+- track and layout
+- weather, track temperature, and grip level
+- fuel load and tyre age
+- setup goal, for example qualifying, race, endurance, or beginner stability
 
-Aenderungen sollen mit Wirkung und Grund beschrieben werden. Statt nur Werte zu notieren, soll klar werden, warum ein Wert geaendert wurde und wie sich das Auto danach verhaelt.
+Changes should be described with effect and reason. Instead of only noting values, the document should make clear why a value was changed and how the car behaves afterwards.
 
-## Mitwirken
+## Contributing
 
-Neue Dokumente sollten klar benannt und nachvollziehbar strukturiert sein. Dateinamen verwenden `kebab-case`, zum Beispiel `nuerburgring-gp.md` oder `dry-baseline.md`.
+New documents should be clearly named and reproducibly structured. File names use `kebab-case`, for example `nuerburgring-gp.md` or `dry-baseline.md`.
 
-Wenn Informationen unsicher sind, sollten sie als Annahme markiert werden. Setup-Werte, Rundenzeiten und subjektives Fahrgefuehl sollten getrennt dokumentiert werden, damit Vergleiche spaeter einfacher sind.
+If information is uncertain, mark it as an assumption. Setup values, lap times, and subjective handling feel should be documented separately so later comparisons are easier.

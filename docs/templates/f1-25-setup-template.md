@@ -1,51 +1,51 @@
 # Track - Setup Name
 
-## Kontext
+## Context
 
-| Feld | Wert |
+| Field | Value |
 | --- | --- |
 | Simulation | F1 25 |
-| Spielversion | TBD |
-| Strecke | TBD |
-| Fahrzeug/Team | TBD |
-| Modus | TBD |
-| Wetter | TBD |
-| Track-Temperatur | TBD |
-| Reifentyp | TBD |
-| Tankmenge | TBD |
-| Fahrhilfe/Controller | TBD |
+| Game Version | TBD |
+| Track | TBD |
+| Vehicle/Team | TBD |
+| Mode | TBD |
+| Weather | TBD |
+| Track Temperature | TBD |
+| Tyre Compound | TBD |
+| Fuel Load | TBD |
+| Assists/Controller | TBD |
 
-## Setup-Werte
+## Setup Values
 
-| Bereich | Wert |
+| Area | Value |
 | --- | --- |
-| Aerodynamik | TBD |
-| Getriebe | TBD |
-| Fahrwerksgeometrie | TBD |
-| Aufhaengung | TBD |
-| Bremsen | TBD |
-| Reifen | TBD |
+| Aerodynamics | TBD |
+| Transmission | TBD |
+| Suspension Geometry | TBD |
+| Suspension | TBD |
+| Brakes | TBD |
+| Tyres | TBD |
 
-## Ziel
+## Target
 
 TBD
 
-## Verhalten
+## Handling
 
-- Einlenken: TBD
-- Kurvenmitte: TBD
-- Traktion: TBD
-- Bremsstabilitaet: TBD
-- Reifenverschleiss: TBD
+- Turn-in: TBD
+- Mid-corner: TBD
+- Traction: TBD
+- Braking Stability: TBD
+- Tyre Wear: TBD
 
-## Aenderungen & Wirkung
+## Changes & Effects
 
-| Aenderung | Grund | Wirkung |
+| Change | Reason | Effect |
 | --- | --- | --- |
 | TBD | TBD | TBD |
 
-## Testergebnis
+## Test Result
 
-| Runde/Stint | Zeit | Reifenalter | Notiz |
+| Lap/Stint | Time | Tyre Age | Note |
 | --- | --- | --- | --- |
 | TBD | TBD | TBD | TBD |

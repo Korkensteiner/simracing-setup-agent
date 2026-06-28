@@ -1,46 +1,46 @@
-# Assetto Corsa - Setup Meta Analysis
+﻿# Assetto Corsa - Setup Meta Analysis
 
-## Quelle und Methode
+## Source and Method
 
-Quelle: https://steamcommunity.com/sharedfiles/filedetails/?id=2231125504
+Source: https://steamcommunity.com/sharedfiles/filedetails/?id=2231125504
 
-Auswertung am 2026-06-15. Es wurde ein einzelner Community-Grundlagenguide betrachtet. Die Quelle enthaelt keine belastbare Datenbank mit Rundenzeiten, Fahrzeugen, Tracks und Setup-Werten. Diese Datei ist deshalb keine Zahlen-Meta, sondern eine strukturierte Ableitung fuer Setup-Arbeit.
+Evaluated on 2026-06-15. A single community fundamentals guide was reviewed. The source does not contain a robust database with lap times, vehicles, tracks, and setup values. This file is therefore not a numeric meta, but a structured derivation for setup work.
 
-## Datenqualitaet
+## Data Quality
 
-| Kriterium | Bewertung |
+| Criterion | Assessment |
 | --- | --- |
-| Quelle | Community-Guide |
-| Fahrzeugabdeckung | nicht systematisch |
-| Trackabdeckung | nicht systematisch |
-| Wertebereiche | nicht belastbar |
-| Konkrete Setup-Werte | nicht uebernommen |
-| Nutzbarkeit | gut fuer Grundlagen und Troubleshooting |
+| Source | Community guide |
+| Vehicle Coverage | not systematic |
+| Track Coverage | not systematic |
+| Value Ranges | not robust |
+| Concrete Setup Values | not adopted |
+| Usability | good for fundamentals and troubleshooting |
 
-## Globale Tendenzen
+## Global Tendencies
 
-- Assetto-Corsa-Setups muessen zuerst ueber Symptome gefuehrt werden, nicht ueber globale Zielwerte.
-- Reifendrucke und Temperaturen sind zentrale Kontrollgroessen, brauchen aber fahrzeug- und compound-spezifische Zielbereiche.
-- Aero-Aenderungen sind stark trackabhaengig: Highspeed-Stabilitaet und Topspeed muessen gemeinsam bewertet werden.
-- Differentialarbeit ist fuer RWD-Fahrzeuge besonders wichtig, aber FWD/AWD-Reaktionen unterscheiden sich deutlich.
-- Fahrwerk und Daempfung muessen mit Kerbs, Bodenwellen und Lastwechseln getestet werden; reine Tabellenwerte reichen nicht.
-- Brake Bias sollte fahrbar und lockup-stabil sein, nicht nur theoretisch kurz bremsen.
+- Assetto Corsa setups must first be guided by symptoms, not by global target values.
+- Tyre pressures and temperatures are central control variables, but need vehicle- and compound-specific target ranges.
+- Aero changes are strongly track-dependent: high-speed stability and top speed must be evaluated together.
+- Differential work is especially important for RWD vehicles, but FWD/AWD reactions differ clearly.
+- Suspension and damping must be tested with kerbs, bumps, and load changes; table values alone are not enough.
+- Brake bias should be drivable and lockup-stable, not just theoretically short under braking.
 
-## Praktische Ableitung
+## Practical Derivation
 
-Fuer neue Assetto-Corsa-Setups wird folgende Reihenfolge genutzt:
+For new Assetto Corsa setups, use this order:
 
-1. Baseline mit Default-Setup dokumentieren.
-2. Reifen kalibrieren: Kaltdruck, heisser Druck, Temperaturbild, Stintlange.
-3. Brake Bias und Brake Power fuer stabile Bremszonen festlegen.
-4. Differential fuer Einlenken, Coast-Stabilitaet und Kurvenausgang abstimmen.
-5. Aero und Ride Height fuer Track-Charakter pruefen.
-6. ARB/Springs/Dampers fuer Kerbs, Lastwechsel und Balance feinziehen.
-7. Gear Ratio erst finalisieren, wenn Aero und Traktion stabil sind.
+1. Document a baseline with the default setup.
+2. Calibrate tyres: cold pressure, hot pressure, temperature pattern, stint length.
+3. Define brake bias and brake power for stable braking zones.
+4. Tune differential for turn-in, coast stability, and corner exit.
+5. Check aero and ride height for track character.
+6. Fine-tune ARB/springs/dampers for kerbs, load changes, and balance.
+7. Finalize gear ratio only once aero and traction are stable.
 
-## Offene Daten
+## Open Data
 
-- Fahrzeugbezogene Setup-Ranges fehlen.
-- Reifendruck- und Temperaturfenster je Fahrzeug/Compound fehlen.
-- Track-spezifische Aero- und Gear-Ziele fehlen.
-- Keine validierten Hotlap- oder Race-Baselines vorhanden.
+- Vehicle-specific setup ranges are missing.
+- Tyre pressure and temperature windows per vehicle/compound are missing.
+- Track-specific aero and gear targets are missing.
+- No validated hotlap or race baselines exist.

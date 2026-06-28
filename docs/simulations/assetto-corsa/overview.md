@@ -1,51 +1,51 @@
 # Assetto Corsa - Simulation Overview
 
-## Zweck
+## Purpose
 
-Diese Datei sammelt Grundinformationen zu Assetto Corsa als Setup-Kontext. Assetto Corsa wird hier nicht wie ein Einheitsfahrzeug-Spiel behandelt: Setup-Optionen, Wertebereiche und sinnvolle Zielwerte haengen stark vom Fahrzeug, der Physikdatei und dem Track ab.
+This file collects basic information about Assetto Corsa as setup context. Assetto Corsa is not treated here like a single-vehicle game: setup options, value ranges, and useful target values depend strongly on the vehicle, physics file, and track.
 
-## Quellenstand
+## Source Status
 
-Quelle: https://steamcommunity.com/sharedfiles/filedetails/?id=2231125504
+Source: https://steamcommunity.com/sharedfiles/filedetails/?id=2231125504
 
-Auswertung am 2026-06-15. Die Steam-Seite zeigt den Guide `Beginner Setup Guide` fuer Assetto Corsa von `nachedel`; die Seite weist zugleich darauf hin, dass der Community-Eintrag entfernt wurde beziehungsweise als inkompatibel markiert ist. Die Inhalte werden deshalb nur als allgemeine Setup-Grundlagen und Troubleshooting-Hinweise genutzt, nicht als feste Meta.
+Evaluated on 2026-06-15. The Steam page shows the guide `Beginner Setup Guide` for Assetto Corsa by `nachedel`; the page also indicates that the community item was removed or marked incompatible. The content is therefore used only as general setup fundamentals and troubleshooting guidance, not as fixed meta.
 
-## Dokumentationslogik
+## Documentation Logic
 
-- Assetto-Corsa-Setups muessen immer Fahrzeug und Track/Layout nennen.
-- Wertebereiche sind fahrzeugspezifisch; keine globalen Min/Max erfinden.
-- Setup-Optionen koennen je Fahrzeug fehlen oder anders benannt sein.
-- Mod-Fahrzeuge koennen andere Physik, andere Setup-Range und andere Reifendaten haben.
-- Fahrhilfen, Reifenmodell, Track Grip und Temperaturen sind fuer Vergleichbarkeit wichtig.
+- Assetto Corsa setups must always name vehicle and track/layout.
+- Value ranges are vehicle-specific; do not invent global min/max values.
+- Setup options can be missing or named differently depending on vehicle.
+- Mod vehicles can have different physics, different setup ranges, and different tyre data.
+- Assists, tyre model, track grip, and temperatures are important for comparability.
 
-## Zu dokumentieren
+## To Document
 
-- Spielversion und Content: Kunos-Original oder Mod
-- Fahrzeug, Klasse, Antriebskonzept und Setup-Datei-Kontext
-- Strecke und Layout
-- Session-Typ: Hotlap, Qualifying, Race, Drift oder Training
-- Wetter, Uhrzeit, Track Grip, Luft-/Streckentemperatur
-- Reifenmischung, Reifendrucke kalt/heiss und Zieltemperaturen, falls bekannt
-- Spritlast und Damage/Tyre-Wear-Multiplikatoren
-- Eingabegeraet, Fahrhilfen und Force-Feedback-Auffaelligkeiten
+- game version and content: Kunos original or mod
+- vehicle, class, drivetrain concept, and setup-file context
+- track and layout
+- session type: Hotlap, Qualifying, Race, Drift, or Training
+- weather, time of day, track grip, air/track temperature
+- tyre compound, cold/hot tyre pressures, and target temperatures if known
+- fuel load and damage/tyre-wear multipliers
+- input device, assists, and force-feedback anomalies
 
-## Dateiablage
+## File Locations
 
-Assetto Corsa speichert Setups lokal typischerweise unter:
+Assetto Corsa typically stores setups locally under:
 
 ```text
 Documents/Assetto Corsa/setups/<car>/<track>/
 ```
 
-Diese Repo-Dokumentation speichert nachvollziehbare Setup-Notizen getrennt davon unter:
+This repository documentation stores reproducible setup notes separately under:
 
 ```text
 docs/setups/assetto-corsa/<track>/<car>/<setup-name>.md
 ```
 
-## Offene Punkte
+## Open Points
 
-- Welche Assetto-Corsa-Version und welcher Content Manager / CSP-Stand werden als Referenz genutzt?
-- Welche Fahrzeuge sollen zuerst dokumentiert werden?
-- Welche Tracks/Layout-Namen sollen als kanonische Repo-Namen gelten?
-- Gibt es Telemetrie- oder Motec-Daten, die fuer Temperatur- und Druckfenster genutzt werden duerfen?
+- Which Assetto Corsa version and Content Manager / CSP state are used as the reference?
+- Which vehicles should be documented first?
+- Which track/layout names should be canonical repository names?
+- Are there telemetry or Motec data that may be used for temperature and pressure windows?

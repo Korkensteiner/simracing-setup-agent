@@ -1,23 +1,23 @@
-# Hungary - Hungaroring
+﻿# Hungary - Hungaroring
 
-Quelle: https://www.overtake.gg/news/f1-25-track-guides.3245/page/hungary-hungaroring.349/
+Source: https://www.overtake.gg/news/f1-25-track-guides.3245/page/hungary-hungaroring.349/
 
-## Charakter
+## Character
 
-Kurvige Strecke mit wenig Erholungszeit, vielen mittelschnellen Passagen und hoher Konzentrationsanforderung. Aero-Grip und saubere Rotation sind wichtiger als Topspeed.
+Twisty track with little recovery time, many medium-speed passages, and high concentration demand. Aero grip and clean rotation matter more than top speed.
 
-## Setup-Fokus
+## Setup Focus
 
-- Aero: hoch bis mittelhoch; die Strecke belohnt Grip.
-- Traktion: T1, T2, T13 und T14.
-- Fahrwerk: stabil ueber die Schikane, aber nicht zu hart.
-- Bremsen: T1 und T12 als Hauptzonen.
+- Aero: high to medium-high; the track rewards grip.
+- Traction: T1, T2, T13, and T14.
+- Suspension: stable over the chicane, but not too hard.
+- Brakes: T1 and T12 as main zones.
 
-## Track-Hinweise
+## Track Notes
 
-T2 ist off-camber und leicht zu ueberfahren. T4 braucht Mut und stabile Front. Die Schikane darf nicht springen; im letzten Sektor zaehlt Geduld am Gas.
+T2 is off-camber and easy to overdrive. T4 needs courage and a stable front. The chicane must not make the car hop; in the final sector, patience on throttle counts.
 
-## Offene Tests
+## Open Tests
 
-- Frontfluegel fuer T4/T11 gegen Heckstabilitaet testen.
-- Reifenueberhitzung im engen Mittelteil pruefen.
+- Test front wing for T4/T11 against rear stability.
+- Check tyre overheating in the tight middle section.

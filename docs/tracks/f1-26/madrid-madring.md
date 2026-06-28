@@ -1,25 +1,25 @@
-# Madrid - Madring
+﻿# Madrid - Madring
 
 ## Status
 
-F1Laps listet `Spain (Madrid) - Madring` fuer F1 26. In der vorhandenen F1-25-Trackbasis gibt es dafuer keine Datei.
+F1Laps lists `Spain (Madrid) - Madring` for F1 26. There is no file for it in the existing F1 25 track baseline.
 
-Quelle: https://www.f1laps.com/f1-26/
+Source: https://www.f1laps.com/f1-26/
 
-## Charakter
+## Character
 
-TBD. Noch keine belastbaren Tracknotizen im Repository.
+TBD. No robust track notes in the repository yet.
 
-## Setup-Fokus
+## Setup Focus
 
 - Aero-Balance: TBD
-- Traktion: TBD
-- Bremsstabilitaet: TBD
+- Traction: TBD
+- Braking Stability: TBD
 - Kerbs: TBD
-- Reifentemperatur: TBD
+- Tyre Temperature: TBD
 
-## Offene Punkte
+## Open Points
 
-- Layout und Kurvennamen pruefen.
-- F1-26-Gameplay oder Trackguide als Quelle ergaenzen.
-- Erste Stints dokumentieren, bevor konkrete Setup-Aussagen getroffen werden.
+- Check layout and corner names.
+- Add F1 26 gameplay or track guide as a source.
+- Document first stints before making concrete setup claims.

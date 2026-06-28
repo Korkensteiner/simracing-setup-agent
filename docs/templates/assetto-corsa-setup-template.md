@@ -1,34 +1,34 @@
-# Track - Car - Setup Name
+﻿# Track - Car - Setup Name
 
-## Kontext
+## Context
 
-| Feld | Wert |
+| Field | Value |
 | --- | --- |
 | Simulation | Assetto Corsa |
-| Spielversion | TBD |
+| Game Version | TBD |
 | Content Manager / CSP | TBD |
-| Fahrzeug | TBD |
+| Vehicle | TBD |
 | Kunos/Mod | TBD |
-| Antriebskonzept | TBD |
-| Strecke/Layout | TBD |
-| Modus | TBD |
-| Wetter/Uhrzeit | TBD |
+| Drivetrain Concept | TBD |
+| Track/Layout | TBD |
+| Mode | TBD |
+| Weather/Time of Day | TBD |
 | Track Grip | TBD |
-| Luft-/Streckentemperatur | TBD |
-| Reifentyp | TBD |
-| Tankmenge | TBD |
-| Eingabegeraet | TBD |
-| Fahrhilfen | TBD |
+| Air/Track Temperature | TBD |
+| Tyre Compound | TBD |
+| Fuel Load | TBD |
+| Input Device | TBD |
+| Assists | TBD |
 
-## Quellenstatus
+## Source Status
 
-| Quelle | Status | Nutzung |
+| Source | Status | Usage |
 | --- | --- | --- |
 | TBD | TBD | TBD |
 
-## Setup-Werte
+## Setup Values
 
-| Bereich | Wert |
+| Area | Value |
 | --- | --- |
 | Aero | TBD |
 | Alignment | TBD |
@@ -40,37 +40,37 @@
 | Brakes | TBD |
 | Tyres | TBD |
 
-## Ziel
+## Target
 
 TBD
 
-## Verhalten
+## Handling
 
-- Einlenken: TBD
-- Kurvenmitte: TBD
-- Traktion: TBD
-- Bremsstabilitaet: TBD
-- Kerbs/Bodenwellen: TBD
-- Reifenverschleiss/Temperatur: TBD
+- Turn-in: TBD
+- Mid-corner: TBD
+- Traction: TBD
+- Braking Stability: TBD
+- Kerbs/Bumps: TBD
+- Tyre Wear/Temperature: TBD
 
-## Aenderungen & Wirkung
+## Changes & Effects
 
-| Aenderung | Grund | Wirkung |
+| Change | Reason | Effect |
 | --- | --- | --- |
 | TBD | TBD | TBD |
 
-## Feintuning
+## Fine-Tuning
 
-| Symptom | Anpassung |
+| Symptom | Adjustment |
 | --- | --- |
 | TBD | TBD |
 
-## Testergebnis
+## Test Result
 
-| Runde/Stint | Zeit | Reifenalter/Sprit | Notiz |
+| Lap/Stint | Time | Tyre Age/Fuel | Note |
 | --- | --- | --- | --- |
 | TBD | TBD | TBD | TBD |
 
-## Annahmen / Datenqualitaet
+## Assumptions / Data Quality
 
 - TBD

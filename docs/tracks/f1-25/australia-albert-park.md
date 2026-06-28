@@ -1,23 +1,23 @@
 # Australia - Albert Park
 
-Quelle: https://www.overtake.gg/news/f1-25-track-guides.3245/page/australia-albert-park.348/
+Source: https://www.overtake.gg/news/f1-25-track-guides.3245/page/australia-albert-park.348/
 
-## Charakter
+## Character
 
-Semi-permanente Strecke mit schnellen Passagen, technischen Bremszonen und mehreren Traktionspunkten. Der Flow durch die schnellen Richtungswechsel ist wichtiger als maximale Kerb-Aggression.
+Semi-permanent circuit with fast passages, technical braking zones, and several traction points. Flow through the fast direction changes is more important than maximum kerb aggression.
 
-## Setup-Fokus
+## Setup Focus
 
-- Aero: mittelhoch; wichtig fuer T6-T8 und die schnelle Schikane T9/T10.
-- Traktion: kritisch aus T3, T11/T12 und der letzten Kurvenfolge.
-- Bremsen: stabile Vorderachse fuer T1, T3 und die langsamen Sektor-3-Kurven.
-- Kerbs: nutzbar, aber in schnellen Sequenzen nicht zu hart attackieren.
+- Aero: medium-high; important for T6-T8 and the fast T9/T10 chicane.
+- Traction: critical out of T3, T11/T12, and the final corner sequence.
+- Brakes: stable front axle for T1, T3, and the slow sector 3 corners.
+- Kerbs: usable, but do not attack too hard in fast sequences.
 
-## Track-Hinweise
+## Track Notes
 
-Der Ausgang von T1/T2 entscheidet ueber die Anfahrt zu T3. T9/T10 verlangen Vertrauen in Aero und Fahrzeugbalance. In Sektor 3 Geduld am Gas priorisieren, damit das Heck nicht ueberhitzt oder ausbricht.
+The exit of T1/T2 decides the run to T3. T9/T10 demand trust in aero and vehicle balance. In sector 3, prioritize patience on throttle so the rear does not overheat or step out.
 
-## Offene Tests
+## Open Tests
 
-- Fluegelniveau fuer Rennen gegen Time Trial vergleichen.
-- Heckstabilitaet bei alten Reifen in Sektor 3 pruefen.
+- Compare wing level for race versus Time Trial.
+- Check rear stability on old tyres in sector 3.

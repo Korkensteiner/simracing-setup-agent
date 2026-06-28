@@ -1,33 +1,33 @@
 # Track Name - Layout
 
-## Kontext
+## Context
 
-| Feld | Wert |
+| Field | Value |
 | --- | --- |
 | Simulation | Assetto Corsa |
 | Track/Layout | TBD |
 | Kunos/Mod | TBD |
 | Mod-Version | TBD |
-| Referenzfahrzeuge | TBD |
+| Reference Vehicles | TBD |
 
-## Charakter
+## Character
 
 - Downforce-Level: TBD
-- Reifenbelastung: TBD
-- Topspeed-Relevanz: TBD
-- Traktions-Relevanz: TBD
-- Kerb-Nutzung: TBD
-- Bodenwellen/Kompressionen: TBD
+- Tyre Load: TBD
+- Top-Speed Relevance: TBD
+- Traction Relevance: TBD
+- Kerb Usage: TBD
+- Bumps/Compressions: TBD
 
-## Bremszonen
-
-TBD
-
-## Kerbs & Bodenwellen
+## Braking Zones
 
 TBD
 
-## Traktion
+## Kerbs & Bumps
+
+TBD
+
+## Traction
 
 TBD
 
@@ -35,19 +35,19 @@ TBD
 
 TBD
 
-## Reifen & Temperaturen
+## Tyres & Temperatures
 
 TBD
 
-## Setup-Hinweise
+## Setup Notes
 
 - Hotlap: TBD
-- Rennen: TBD
+- Race: TBD
 - Road Cars: TBD
 - GT: TBD
 - Formula/Prototype: TBD
 - Controller/Wheel: TBD
 
-## Quellen
+## Sources
 
 - TBD

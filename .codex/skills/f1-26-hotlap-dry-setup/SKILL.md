@@ -31,6 +31,6 @@ Use the F1 26 template. Mark each major value as F1 26 data, F1 25 carryover, or
 ## Quality Check
 
 - Session is F1 26 dry hotlap or Time Trial.
-- `Fahrzeug/Team` is documented.
+- `Vehicle/Team` is documented.
 - F1 25 carryovers are not presented as confirmed F1 26 meta.
 - Madrid uses `docs/tracks/f1-26/madrid-madring.md` until better data exists.

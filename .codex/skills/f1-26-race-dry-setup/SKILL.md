@@ -32,6 +32,6 @@ Use the F1 26 template and include a dry-race validation checklist.
 ## Quality Check
 
 - Session is F1 26 dry race or long run.
-- `Fahrzeug/Team` is documented.
+- `Vehicle/Team` is documented.
 - Fuel load, tyre age, traffic, and controller/wheel behavior are considered.
 - F1 25 carryovers are explicitly labeled.

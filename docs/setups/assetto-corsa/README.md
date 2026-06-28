@@ -1,10 +1,10 @@
 # Assetto Corsa - Setup Index
 
-## Zweck
+## Purpose
 
-Dieser Bereich enthaelt konkrete Assetto-Corsa-Setups. Jedes Setup muss Fahrzeug und Track/Layout eindeutig nennen, weil Wertebereiche und sinnvolle Aenderungen nicht global sind.
+This area contains concrete Assetto Corsa setups. Every setup must clearly name the vehicle and track/layout because value ranges and useful changes are not global.
 
-## Empfohlene Struktur
+## Recommended Structure
 
 ```text
 docs/setups/assetto-corsa/
@@ -16,36 +16,36 @@ docs/setups/assetto-corsa/
       dry-race-stable.md
 ```
 
-## Setup-Verweise
+## Setup References
 
-| Track | Fahrzeug | Setup | Status |
+| Track | Vehicle | Setup | Status |
 | --- | --- | --- | --- |
-| Red Bull Ring GP | Tatuus FA01 | [dry-baseline.md](red-bull-ring-gp/tatuus-fa01/dry-baseline.md) | Erste trockene Fahrbasis aus lokaler Tatuus-Baseline plus Track-Ableitung |
-| Red Bull Ring GP | Tatuus FA01 | [dry-hotlap.md](red-bull-ring-gp/tatuus-fa01/dry-hotlap.md) | Aggressive trockene Hotlap-Ableitung aus Baseline und Screenshot-Gears |
+| Red Bull Ring GP | Tatuus FA01 | [dry-baseline.md](red-bull-ring-gp/tatuus-fa01/dry-baseline.md) | First dry driving baseline from local Tatuus baseline plus track-derived tuning |
+| Red Bull Ring GP | Tatuus FA01 | [dry-hotlap.md](red-bull-ring-gp/tatuus-fa01/dry-hotlap.md) | Aggressive dry hotlap derivative from baseline and screenshot gears |
 
-## Pflichtkontext
+## Required Context
 
-Jedes Setup braucht:
+Every setup needs:
 
-- Assetto-Corsa-Version, Content Manager / CSP falls relevant
-- Fahrzeug, Klasse, Antriebskonzept und Kunos/Mod-Status
-- Track und Layout
-- Modus: Hotlap, Qualifying, Race, Drift oder Training
-- Wetter, Uhrzeit, Track Grip, Luft-/Streckentemperatur
-- Reifenmischung, Kaltdrucke, heisse Druecke und Stintlaenge
-- Spritlast
-- Eingabegeraet, Fahrhilfen und ABS/TC-Status
+- Assetto Corsa version, Content Manager / CSP if relevant
+- vehicle, class, drivetrain concept, and Kunos/mod status
+- track and layout
+- mode: Hotlap, Qualifying, Race, Drift, or Training
+- weather, time of day, track grip, air/track temperature
+- tyre compound, cold pressures, hot pressures, and stint length
+- fuel load
+- input device, assists, and ABS/TC status
 
-## Setup-Ziele
+## Setup Targets
 
-Nutze klare Dateinamen:
+Use clear file names:
 
-- `dry-hotlap.md` fuer eine schnelle Runde
-- `dry-race-stable.md` fuer reproduzierbare Rennpace
-- `wet-race.md` fuer Regen oder nasse Mod-/CSP-Bedingungen, falls genutzt
-- `controller-stable.md` fuer kontrollierbares Fahrverhalten mit Gamepad
-- `drift.md` fuer Drift-Setups
+- `dry-hotlap.md` for a fast lap
+- `dry-race-stable.md` for reproducible race pace
+- `wet-race.md` for rain or wet mod/CSP conditions, if used
+- `controller-stable.md` for controllable handling with a gamepad
+- `drift.md` for drift setups
 
-## Vergleichbarkeit
+## Comparability
 
-Assetto-Corsa-Setups sind nur vergleichbar, wenn Fahrzeug, Reifen, Grip-Level, Temperatur, Spritlast und Track/Layout identisch oder sauber markiert sind. Community-Werte ohne diesen Kontext bleiben `Quelle fehlt` oder `Annahme`.
+Assetto Corsa setups are only comparable when vehicle, tyres, grip level, temperature, fuel load, and track/layout are identical or clearly marked. Community values without this context remain `Source missing` or `Assumption`.

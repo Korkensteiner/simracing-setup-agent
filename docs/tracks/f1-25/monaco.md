@@ -1,23 +1,23 @@
-# Monaco - Circuit de Monaco
+﻿# Monaco - Circuit de Monaco
 
-Quelle: https://www.overtake.gg/news/f1-25-track-guides.3245/page/monaco-circuit-de-monaco.357/
+Source: https://www.overtake.gg/news/f1-25-track-guides.3245/page/monaco-circuit-de-monaco.357/
 
-## Charakter
+## Character
 
-Enger Street Circuit mit maximaler Fehlertoleranz-Anforderung, vielen langsamen Kurven und kaum echten Geraden. Rundenzeit entsteht durch Rotation, Traktion und Mauerpraezision.
+Tight street circuit with maximum error-tolerance demand, many slow corners, and hardly any real straights. Lap time comes from rotation, traction, and wall precision.
 
-## Setup-Fokus
+## Setup Focus
 
-- Aero: hoch; Topspeed ist weniger wichtig als Grip.
-- Lenkung/Rotation: stark fuer Loews, Portier und Rascasse.
-- Traktion: kritisch aus T1, Portier, Nouvelle Chicane und Rascasse.
-- Fahrwerk: kontrolliert ueber Kerbs, aber nicht schwammig.
+- Aero: high; top speed is less important than grip.
+- Steering/Rotation: strong for Loews, Portier, and Rascasse.
+- Traction: critical out of T1, Portier, Nouvelle Chicane, and Rascasse.
+- Suspension: controlled over kerbs, but not vague.
 
-## Track-Hinweise
+## Track Notes
 
-Portier-Ausgang ist wichtig fuer den Tunnel. Nouvelle Chicane braucht stabile Bremsen nach hoher Geschwindigkeit. Im Schwimmbad darf das Auto nicht springen oder nachlenken.
+Portier exit is important for the tunnel. Nouvelle Chicane needs stable brakes after high speed. In the swimming pool section, the car must not hop or need correction steering.
 
-## Offene Tests
+## Open Tests
 
-- Maximale Fluegelwerte gegen Geradeausgeschwindigkeit pruefen.
-- Differential fuer langsame Traktion ohne Snap-Oversteer abstimmen.
+- Check maximum wing values against straight-line speed.
+- Tune differential for slow traction without snap oversteer.

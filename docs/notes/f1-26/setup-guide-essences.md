@@ -1,25 +1,25 @@
 # F1 26 - Setup Guide Key Essences
 
-## Quellen
+## Sources
 
 - https://www.f1laps.com/f1-26/
 - https://www.f1laps.com/f1-26/setups/
 - docs/shared/setup-principles.md
 - docs/notes/f1-25/setup-guide-essences.md
 
-## Kernaussage
+## Core Statement
 
-F1 26 wird hier wie F1 25 mit anderer Fahrzeuggeneration behandelt. Track-Wissen bleibt wiederverwendbar, aber Setup-Werte muessen pro Auto erneut validiert werden.
+F1 26 is treated here like F1 25 with a different vehicle generation. Track knowledge remains reusable, but setup values must be revalidated per car.
 
-## Fruehe F1-26-Tendenzen
+## Early F1 26 Tendencies
 
-- Die F1Laps-Stichprobe ist klein und unausgewogen; viele Strecken haben noch keine oeffentlich gelisteten Dry-Setups.
-- Geometry bleibt F1-25-nahe: viel negativer Camber, sehr wenig Toe.
-- Brake Pressure bleibt sehr hoch; Brake Bias liegt in der Stichprobe meist im mittleren 50er-Bereich.
-- Differential On Throttle ist frueh weniger extrem als bei F1 25, aber die Stichprobe ist noch nicht stabil.
-- Rear Suspension und ARBs wirken weniger einheitlich als bei F1 25. Fuer Rennen nicht blind uebernehmen.
-- Reifendrucke sind pro Ecke zu dokumentieren, auch wenn links/rechts oft identisch sind.
+- The F1Laps sample is small and uneven; many tracks do not yet have publicly listed dry setups.
+- Geometry remains close to F1 25: lots of negative camber, very little toe.
+- Brake pressure remains very high; brake bias in the sample is usually in the mid-50s.
+- Differential on throttle is less extreme early on than in F1 25, but the sample is not stable yet.
+- Rear suspension and ARBs look less uniform than in F1 25. Do not carry them over blindly for races.
+- Tyre pressures must be documented per corner, even if left/right are often identical.
 
-## Arbeitsregel
+## Working Rule
 
-Nutze F1-25-Setups nur als Startpunkt. Fuer F1 26 zuerst Auto/Team, Equal Performance, Ride Height, Diff und Reifendrucke validieren. Danach erst streckenspezifisch feintunen.
+Use F1 25 setups only as a starting point. For F1 26, first validate car/team, Equal Performance, ride height, diff, and tyre pressures. Only then fine-tune track-specifically.

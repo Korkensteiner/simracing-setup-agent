@@ -1,55 +1,55 @@
 # Shared Setup Principles
 
-## Zweck
+## Purpose
 
-Diese Datei sammelt Setup-Grundlagen, die nicht nur fuer F1 25 gelten. Sie kann fuer andere Racing-Simulatoren wiederverwendet werden, sofern die jeweilige Simulation vergleichbare Setup-Optionen bietet.
+This file collects setup fundamentals that do not only apply to F1 25. It can be reused for other racing simulators as long as the simulation offers comparable setup options.
 
-Quellen:
+Sources:
 
 - https://traxion.gg/f1-25-setup-guide/
 - https://simracingsetup.com/ea-sports-f1/f1-25-how-to-create-the-perfect-car-setup/
 
-## Arbeitsweise
+## Working Method
 
-Ein gutes Setup entsteht durch kontrolliertes Testen, nicht durch zufaelliges Verstellen. Nutze eine reproduzierbare Session, gleiche Reifen, aehnliche Streckenbedingungen und kurze Stints. Notiere Rundenzeit, Reifentemperaturen, Reifenalter und Fahrverhalten getrennt.
+A good setup comes from controlled testing, not random adjustment. Use a reproducible session, the same tyres, similar track conditions, and short stints. Record lap time, tyre temperatures, tyre age, and handling separately.
 
-Grundregel: Nur eine relevante Aenderung auf einmal machen. Wenn mehrere Werte gleichzeitig geaendert werden, ist die Wirkung nicht mehr sauber nachvollziehbar.
+Basic rule: make only one relevant change at a time. If several values are changed at once, the effect can no longer be traced cleanly.
 
-## Setup-Reihenfolge
+## Setup Order
 
-1. Baseline fahren und Probleme notieren.
-2. Bremsen und Differential grob in einen stabilen Bereich bringen.
-3. Aero-Balance fuer Strecke und Topspeed festlegen.
-4. Reifendruecke ueber Temperaturen und Verschleiss pruefen.
-5. Suspension, Anti-Roll Bars und Ride Height fuer Balance, Kerbs und Stabilitaet abstimmen.
-6. Geometrie nur fein nachziehen, weil kleine Aenderungen Reifenverschleiss und Geradeauslauf stark beeinflussen koennen.
-7. Finalen Stint fahren und pruefen, ob das Setup auch mit Reifenalter funktioniert.
+1. Drive a baseline and note problems.
+2. Bring brakes and differential roughly into a stable range.
+3. Define aero balance for the track and top speed.
+4. Check tyre pressures through temperatures and wear.
+5. Tune suspension, anti-roll bars, and ride height for balance, kerbs, and stability.
+6. Fine-tune geometry only carefully because small changes can strongly affect tyre wear and straight-line stability.
+7. Drive a final stint and check whether the setup also works with tyre age.
 
-## Allgemeine Wirkzusammenhaenge
+## General Cause-Effect Relationships
 
-Mehr Abtrieb verbessert Kurvengrip und Stabilitaet, kostet aber Topspeed. Mehr Front-Aero hilft gegen Untersteuern, kann aber Uebersteuern erzeugen. Mehr Heck-Aero stabilisiert das Auto, kostet aber besonders auf langen Geraden.
+More downforce improves cornering grip and stability, but costs top speed. More front aero helps against understeer, but can create oversteer. More rear aero stabilizes the car, but is costly especially on long straights.
 
-Ein staerker gesperrtes On-throttle-Differential kann besseren Vortrieb bringen, macht das Auto am Kurvenausgang aber aggressiver. Ein offeneres Off-throttle-Differential hilft Rotation am Kurveneingang, kann aber instabil werden.
+A more locked on-throttle differential can improve drive, but makes the car more aggressive on corner exit. A more open off-throttle differential helps rotation on corner entry, but can become unstable.
 
-Steifere Suspension macht das Auto direkter, kann aber Grip auf Bodenwellen und Kerbs kosten. Weichere Suspension ist verzeihender, kann aber schwammig wirken oder Bottoming beguenstigen.
+Stiffer suspension makes the car more direct, but can cost grip over bumps and kerbs. Softer suspension is more forgiving, but can feel vague or promote bottoming.
 
-Steifere Anti-Roll Bars verbessern Richtungswechsel, koennen in langen Kurven aber Grip kosten. Mehr rear ARB kann Rotation erzeugen, zu viel davon fuehrt zu Uebersteuern.
+Stiffer anti-roll bars improve direction changes, but can cost grip in long corners. More rear ARB can create rotation; too much leads to oversteer.
 
-Niedrige Ride Height senkt Schwerpunkt und kann Aero verbessern, funktioniert aber nur, solange das Auto nicht schleift oder aufsetzt. Mehr Rake kann Rotation und Frontwirkung erhoehen, kostet aber Stabilitaet und Drag.
+Low ride height lowers the centre of gravity and can improve aero, but only works as long as the car does not scrape or bottom out. More rake can increase rotation and front effect, but costs stability and drag.
 
-## Symptom -> moegliche Aenderung
+## Symptom -> Possible Change
 
-| Symptom | Moegliche Aenderungen |
+| Symptom | Possible Changes |
 | --- | --- |
-| Untersteuern am Kurveneingang | Front-Aero erhoehen, Heck-Aero senken, Off-throttle-Diff oeffnen, Front direkter machen |
-| Uebersteuern am Kurveneingang | Heck-Aero erhoehen, Off-throttle-Diff sperren, Brake Bias nach vorne, mehr Stabilitaet hinten |
-| Wheelspin am Kurvenausgang | On-throttle-Diff oeffnen, Heck stabilisieren, rear ARB weicher, sanftere Gasannahme |
-| Zu langsam auf Geraden | Aero senken, Toe reduzieren, Ride Height/Bodenfreiheit auf Scraping pruefen |
-| Front lockups | Brake Bias nach hinten oder Bremsdruck reduzieren |
-| Rear lockups | Brake Bias nach vorne |
-| Reifen zu kalt | Druck senken oder mechanischen Grip/Belastung erhoehen |
-| Reifen zu heiss | Druck erhoehen, Sliding reduzieren, Setup/Fahrstil stabilisieren |
+| Understeer on corner entry | Increase front aero, reduce rear aero, open off-throttle diff, make the front more direct |
+| Oversteer on corner entry | Increase rear aero, lock off-throttle diff more, move brake bias forward, add rear stability |
+| Wheelspin on corner exit | Open on-throttle diff, stabilize the rear, soften rear ARB, smoother throttle application |
+| Too slow on straights | Lower aero, reduce toe, check ride height/clearance for scraping |
+| Front lockups | Move brake bias rearward or reduce brake pressure |
+| Rear lockups | Move brake bias forward |
+| Tyres too cold | Lower pressure or increase mechanical grip/load |
+| Tyres too hot | Increase pressure, reduce sliding, stabilize setup/driving style |
 
 ## Time Trial vs. Race
 
-Time-Trial-Setups priorisieren eine einzelne schnelle Runde und koennen instabil, reifenhart oder schwer kontrollierbar sein. Rennsetups muessen mit Sprit, Reifenalter, Verkehr und wechselndem Grip funktionieren. Fuer Rennen daher Stabilitaet, Reifenschutz und reproduzierbare Runden hoeher gewichten als absolute Spitzenrotation.
+Time Trial setups prioritize one fast lap and can be unstable, harsh on tyres, or difficult to control. Race setups must work with fuel, tyre age, traffic, and changing grip. For races, therefore weight stability, tyre protection, and reproducible laps more highly than absolute peak rotation.
