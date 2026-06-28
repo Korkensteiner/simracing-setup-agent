@@ -17,13 +17,10 @@ High-speed classic with aero-dependent corners and a technical first sector. Mag
 
 Copse needs confidence and a stable front. Maggotts/Becketts must not be overdriven, otherwise the whole Hangar Straight is lost. Club exit determines the start/finish straight.
 
-## Wikipedia Track Details
+## Shared Track Reference
 
-- Page: [Silverstone Circuit](https://en.wikipedia.org/wiki/Silverstone_Circuit).
-- 5.891 km layout with 18 turns, famous for very fast aero-loaded sections.
-- Key corner groups include Copse, Maggotts/Becketts/Chapel, Hangar Straight into Stowe, and the Club sequence.
-- Wikipedia history notes several layout changes, but the modern character remains high-speed and aero-sensitive.
-- Setup implication: platform stability and tyre temperature control through sustained high-speed load are central.
+- General circuit geometry, straights, corners, and layout notes: [Silverstone Circuit](../../shared/tracks/great-britain-silverstone.md).
+- Keep this F1 25 file focused on game-specific setup focus, handling notes, and 2025 season context.
 
 ## 2025 Calendar Context
 

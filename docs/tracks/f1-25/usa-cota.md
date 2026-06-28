@@ -17,13 +17,10 @@ Varied track with strong elevation change, fast Esses, long back straight, and t
 
 T1 is blind and uphill; rotation matters more than late braking. Sector 1 must remain rhythmic. T11 exit is decisive for the long DRS straight.
 
-## Wikipedia Track Details
+## Shared Track Reference
 
-- Page: [Circuit of the Americas](https://en.wikipedia.org/wiki/Circuit_of_the_Americas).
-- 5.513 km layout with 20 turns and a steep climb into the wide T1 hairpin.
-- The first sector uses fast Esses inspired by classic high-speed sequences; the back straight leads into heavy braking at T12.
-- The stadium-style final sector and long multi-apex right-hander test front support and rear stability.
-- Setup implication: one setup must cover high-speed aero, long-straight drag, and slow traction zones.
+- General circuit geometry, straights, corners, and layout notes: [Circuit of the Americas](../../shared/tracks/usa-cota.md).
+- Keep this F1 25 file focused on game-specific setup focus, handling notes, and 2025 season context.
 
 ## 2025 Calendar Context
 

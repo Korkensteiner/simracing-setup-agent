@@ -17,13 +17,10 @@ Shanghai combines long straights with long, loaded corners. T1-T3 and T11-T13 es
 
 T1 tightens strongly and must not be overdriven. The exit of T13 determines the whole DRS straight. T14 is one of the most important overtaking zones and needs stable brake balance.
 
-## Wikipedia Track Details
+## Shared Track Reference
 
-- Page: [Shanghai International Circuit](https://en.wikipedia.org/wiki/Shanghai_International_Circuit).
-- 5.451 km layout with 16 turns and two snail-shaped complexes.
-- Turns 1-4 form a tightening opening sequence where exit from T4 matters for the following acceleration zone.
-- Turns 7-8 are high-load, high-speed corners; the straight between T13 and T14 is about 1.2 km.
-- Setup implication: balance long-corner front support with rear traction and low drag for the back straight.
+- General circuit geometry, straights, corners, and layout notes: [Shanghai International Circuit](../../shared/tracks/china-shanghai.md).
+- Keep this F1 25 file focused on game-specific setup focus, handling notes, and 2025 season context.
 
 ## 2025 Calendar Context
 

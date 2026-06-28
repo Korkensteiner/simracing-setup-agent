@@ -4,6 +4,8 @@
 
 This area contains Assetto Corsa track documentation. Unlike F1, track names here must clearly distinguish layouts and mod versions because the same track name can have multiple variants.
 
+General circuit geometry and reusable layout notes live in [../../shared/tracks/](../../shared/tracks/). Assetto Corsa files should link those shared profiles and then add layout IDs, Kunos/mod details, surface data, car-class notes, and sim-specific setup behaviour.
+
 ## Recommended Structure
 
 ```text

@@ -17,13 +17,10 @@ Altitude, long straight, technical Esses, and slow stadium sector. The car needs
 
 T1/T2/T3 decides the first DRS phase. The Esses need a planted car and small steering corrections. Short-shift in the stadium to avoid wheelspin.
 
-## Wikipedia Track Details
+## Shared Track Reference
 
-- Page: [Autodromo Hermanos Rodriguez](https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez).
-- 4.304 km layout with 17 turns and very high altitude at about 2,238 m.
-- Wikipedia notes that thin air reduces aerodynamic drag, allowing higher downforce with less straight-line penalty.
-- The famous Peraltada was partly bypassed by the stadium section, changing the final-sector character.
-- Setup implication: altitude makes aero choice unusual; rear traction and stadium traction matter without sacrificing the long straight.
+- General circuit geometry, straights, corners, and layout notes: [Autodromo Hermanos Rodriguez](../../shared/tracks/mexico-autodromo-hermanos-rodriguez.md).
+- Keep this F1 25 file focused on game-specific setup focus, handling notes, and 2025 season context.
 
 ## 2025 Calendar Context
 

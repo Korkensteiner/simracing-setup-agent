@@ -17,13 +17,10 @@ Twisty track with little recovery time, many medium-speed passages, and high con
 
 T2 is off-camber and easy to overdrive. T4 needs courage and a stable front. The chicane must not make the car hop; in the final sector, patience on throttle counts.
 
-## Wikipedia Track Details
+## Shared Track Reference
 
-- Page: [Hungaroring](https://en.wikipedia.org/wiki/Hungaroring).
-- 4.381 km layout with 14 turns and a compact, twisty profile.
-- The lap has limited long-straight recovery and rewards rhythm through medium-speed direction changes.
-- Overtaking is difficult compared with many power tracks, making qualifying and traction out of slow corners important.
-- Setup implication: prioritize grip, rotation, and tyre control over top-speed trimming.
+- General circuit geometry, straights, corners, and layout notes: [Hungaroring](../../shared/tracks/hungary-hungaroring.md).
+- Keep this F1 25 file focused on game-specific setup focus, handling notes, and 2025 season context.
 
 ## 2025 Calendar Context
 

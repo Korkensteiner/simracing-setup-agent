@@ -1,6 +1,8 @@
 # F1 25 - Track Index
 
-This area collects track-specific information for F1 25. Track files are intended as a foundation for later setups: they describe character, critical spots, and setup focus, but not final setup values yet.
+This area collects F1 25-specific track information. Track files are intended as a foundation for later setups: they describe game-specific character, critical spots, setup focus, and 2025 season context, but not final setup values yet.
+
+General circuit geometry, straights, corner counts, named sections, elevation, and reusable layout notes live in [../../shared/tracks/](../../shared/tracks/). Link those shared profiles instead of duplicating general track facts here.
 
 ## Track Files
 
@@ -33,4 +35,4 @@ This area collects track-specific information for F1 25. Track files are intende
 
 ## Working Rule
 
-When a concrete setup is created from a track file, place it under `docs/setups/f1-25/<track>/` and link the track file as the foundation.
+When a concrete setup is created from a track file, place it under `docs/setups/f1-25/<track>/` and link the F1 25 track file as the game-specific foundation. If the setup needs general circuit context, link the matching shared track profile too.

@@ -17,13 +17,10 @@ Stop-and-go track with several hard braking zones, strong traction phases, and h
 
 T9/T10 is the most critical braking phase because braking and turn-in overlap. T8 and T14 need late-apex lines and short-shift options against wheelspin.
 
-## Wikipedia Track Details
+## Shared Track Reference
 
-- Page: [Bahrain International Circuit](https://en.wikipedia.org/wiki/Bahrain_International_Circuit).
-- 5.412 km Grand Prix layout with 15 turns and several heavy braking/traction events.
-- T1, T4, and the T9/T10 complex are the major braking references; T10 is especially sensitive because braking and steering overlap.
-- The layout uses multiple straights, so exit traction directly affects overtaking defense and attack.
-- Setup implication: brake stability and rear-tyre protection are worth more than maximum peak rotation.
+- General circuit geometry, straights, corners, and layout notes: [Bahrain International Circuit](../../shared/tracks/bahrain.md).
+- Keep this F1 25 file focused on game-specific setup focus, handling notes, and 2025 season context.
 
 ## 2025 Calendar Context
 

@@ -17,13 +17,10 @@ Tight street circuit with maximum error-tolerance demand, many slow corners, and
 
 Portier exit is important for the tunnel. Nouvelle Chicane needs stable brakes after high speed. In the swimming pool section, the car must not hop or need correction steering.
 
-## Wikipedia Track Details
+## Shared Track Reference
 
-- Page: [Circuit de Monaco](https://en.wikipedia.org/wiki/Circuit_de_Monaco).
-- 3.337 km street circuit with 19 turns and very little full-throttle recovery.
-- Key features include Sainte Devote, Massenet/Casino, Mirabeau, the Fairmont hairpin, Portier, the tunnel, Nouvelle Chicane, Tabac, Piscine, Rascasse, and Anthony Noghes.
-- Wikipedia describes historic layout changes around the harbour chicane, Piscine, and hairpin/tunnel area.
-- Setup implication: maximum grip, steering response, and braking confidence matter more than drag.
+- General circuit geometry, straights, corners, and layout notes: [Circuit de Monaco](../../shared/tracks/monaco.md).
+- Keep this F1 25 file focused on game-specific setup focus, handling notes, and 2025 season context.
 
 ## 2025 Calendar Context
 

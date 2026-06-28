@@ -17,13 +17,10 @@ Long, fast track with a strong momentum focus. Sectors 1 and 3 need top speed; s
 
 La Source exit determines Eau Rouge and Kemmel. Les Combes needs trail braking and clean track limits. Bus Stop decides start/finish and is a good setup test for rotation.
 
-## Wikipedia Track Details
+## Shared Track Reference
 
-- Page: [Circuit de Spa-Francorchamps](https://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps).
-- 7.004 km layout with 19 turns, the longest circuit on the current F1 calendar.
-- Major sections include La Source, Eau Rouge/Raidillon, Kemmel Straight, Les Combes, Bruxelles, Pouhon, Blanchimont, and Bus Stop.
-- Wikipedia emphasizes elevation change and the mix of very fast corners with long full-throttle sections.
-- Setup implication: low-drag speed for sectors 1/3 must be traded against aero confidence through sector 2.
+- General circuit geometry, straights, corners, and layout notes: [Circuit de Spa-Francorchamps](../../shared/tracks/belgium-spa-francorchamps.md).
+- Keep this F1 25 file focused on game-specific setup focus, handling notes, and 2025 season context.
 
 ## 2025 Calendar Context
 

@@ -28,9 +28,9 @@ Current structure:
 - `.agents/` - agent guides, for example the generic Setup Agent.
 - `.codex/skills/` - repository-local Codex skills for repeatable setup workflows.
 - `docs/simulations/` - information about individual simulators, physics models, tyre behaviour, and setup menus.
-- `docs/tracks/` - track profiles, important corners, kerbs, braking points, and setup-relevant characteristics.
+- `docs/tracks/` - simulator-specific track profiles, important corners, kerbs, braking points, and setup-relevant characteristics.
 - `docs/setups/` - concrete setups by simulator, vehicle, track, and conditions.
-- `docs/shared/` - general setup principles that apply across multiple simulators.
+- `docs/shared/` - general setup principles and reusable track profiles that apply across multiple simulators.
 - `docs/notes/` - test notes, comparisons, open questions, and stint findings.
 - `docs/templates/` - setup and track templates for repeatable documentation.
 
@@ -54,6 +54,8 @@ A good setup document always describes the context:
 - setup goal, for example qualifying, race, endurance, or beginner stability
 
 Changes should be described with effect and reason. Instead of only noting values, the document should make clear why a value was changed and how the car behaves afterwards.
+
+General circuit information belongs in `docs/shared/tracks/` first. Simulator-specific track files should link to the shared profile and only add game-specific behaviour, setup focus, calendar context, or vehicle-class interpretation.
 
 ## Contributing
 

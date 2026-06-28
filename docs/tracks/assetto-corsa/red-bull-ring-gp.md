@@ -12,6 +12,7 @@
 
 ## Character
 
+- Shared circuit profile: [Red Bull Ring](../../shared/tracks/austria-red-bull-ring.md).
 - Downforce Level: medium to low; long full-throttle passages force a drag compromise, but sector 3 needs front confidence.
 - Tyre Load: medium; short lap, many hard braking/acceleration phases, left-side load from several right-handers.
 - Top-Speed Relevance: high; start/finish, T1-T3, and T3-T4 are decisive.

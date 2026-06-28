@@ -17,13 +17,10 @@ Long, tight, physically demanding street circuit with many slow corners, bumps, 
 
 Track limits and walls are constantly relevant. T13 exit decides momentum into sector 3. In the final sector, do not attack kerbs too aggressively or the car will hop.
 
-## Wikipedia Track Details
+## Shared Track Reference
 
-- Page: [Marina Bay Street Circuit](https://en.wikipedia.org/wiki/Marina_Bay_Street_Circuit).
-- Modern layout is roughly 4.94 km with 19 turns after the 2023 removal of the old Bay Grandstand section.
-- The street circuit has close walls, many slow/medium-speed corners, and heavy braking zones under night-race conditions.
-- Several short straights connect traction zones, so rear grip and brake stability strongly affect consistency.
-- Setup implication: high downforce, compliant suspension, and rear-tyre control matter more than top speed.
+- General circuit geometry, straights, corners, and layout notes: [Marina Bay Street Circuit](../../shared/tracks/singapore-marina-bay.md).
+- Keep this F1 25 file focused on game-specific setup focus, handling notes, and 2025 season context.
 
 ## 2025 Calendar Context
 

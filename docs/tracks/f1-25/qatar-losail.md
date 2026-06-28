@@ -17,13 +17,10 @@ Very fast, rhythmic track with long corners and high tyre load. Trust in aero an
 
 T1 is wide, but exit speed matters more than late braking. Sector 2 needs constant minimum speed. T12-T14 test aero balance and track limits.
 
-## Wikipedia Track Details
+## Shared Track Reference
 
-- Page: [Lusail International Circuit](https://en.wikipedia.org/wiki/Lusail_International_Circuit).
-- 5.419 km permanent circuit with 16 turns, originally built with motorcycle racing in mind.
-- Wikipedia notes the long main straight and flowing corner profile, with many sustained medium/high-speed loads.
-- The layout has few heavy braking references compared with stop-and-go tracks.
-- Setup implication: tyre temperature control and aero platform consistency dominate over slow-corner rotation.
+- General circuit geometry, straights, corners, and layout notes: [Lusail International Circuit](../../shared/tracks/qatar-losail.md).
+- Keep this F1 25 file focused on game-specific setup focus, handling notes, and 2025 season context.
 
 ## 2025 Calendar Context
 

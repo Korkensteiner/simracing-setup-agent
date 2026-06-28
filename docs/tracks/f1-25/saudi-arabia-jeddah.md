@@ -17,13 +17,10 @@ Very fast street circuit with tight walls, many blind kinks, and only a few real
 
 Many corners are almost flat, but small corrections immediately cost time or end in the wall. The final braking zone decides the whole start/finish straight.
 
-## Wikipedia Track Details
+## Shared Track Reference
 
-- Page: [Jeddah Corniche Circuit](https://en.wikipedia.org/wiki/Jeddah_Corniche_Circuit).
-- 6.174 km street circuit with 27 turns, making it one of the longest and fastest F1 street layouts.
-- The lap is dominated by fast sweeps, blind direction changes, and walls close to the racing line.
-- Limited heavy braking means small steering corrections and rear instability are very costly.
-- Setup implication: use enough aero and rear calm for confidence while keeping drag under control.
+- General circuit geometry, straights, corners, and layout notes: [Jeddah Corniche Circuit](../../shared/tracks/saudi-arabia-jeddah.md).
+- Keep this F1 25 file focused on game-specific setup focus, handling notes, and 2025 season context.
 
 ## 2025 Calendar Context
 

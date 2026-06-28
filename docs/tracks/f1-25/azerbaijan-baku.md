@@ -17,13 +17,10 @@ Street circuit with a very long straight, tight 90-degree corners, and an extrem
 
 The castle section must be driven conservatively; contact ends the lap. T15 is downhill and off-camber. T16 exit determines the longest straight.
 
-## Wikipedia Track Details
+## Shared Track Reference
 
-- Page: [Baku City Circuit](https://en.wikipedia.org/wiki/Baku_City_Circuit).
-- 6.003 km anti-clockwise street layout with 20 turns.
-- Wikipedia notes a 1 km straight toward the Old City, a 7.6 m narrow uphill section, and a 2.2 km stretch along Neftchilar Avenue back to the line.
-- The mix of very long full-throttle running and extremely narrow castle-sector streets is the main compromise.
-- Setup implication: low drag must not destroy confidence in slow 90-degree corners and the castle section.
+- General circuit geometry, straights, corners, and layout notes: [Baku City Circuit](../../shared/tracks/azerbaijan-baku.md).
+- Keep this F1 25 file focused on game-specific setup focus, handling notes, and 2025 season context.
 
 ## 2025 Calendar Context
 

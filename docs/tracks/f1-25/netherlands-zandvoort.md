@@ -17,13 +17,10 @@ Short, bumpy track with banking, blind corners, and many fast load changes. The 
 
 T3 should be accelerated cleanly on the lower line. Scheivlak is a confidence point. The final corner is almost flat and directly decides DRS and the T1 attack.
 
-## Wikipedia Track Details
+## Shared Track Reference
 
-- Page: [Circuit Zandvoort](https://en.wikipedia.org/wiki/Circuit_Zandvoort).
-- 4.259 km coastal dune circuit with 14 turns and notable banking.
-- Key sections include Tarzan, Hugenholtz, Scheivlak, and the banked Arie Luyendykbocht onto the main straight.
-- Elevation changes, blind crests, and banking make line choice and platform confidence important.
-- Setup implication: aero stability and bump control must support aggressive but precise rotation.
+- General circuit geometry, straights, corners, and layout notes: [Circuit Zandvoort](../../shared/tracks/netherlands-zandvoort.md).
+- Keep this F1 25 file focused on game-specific setup focus, handling notes, and 2025 season context.
 
 ## 2025 Calendar Context
 

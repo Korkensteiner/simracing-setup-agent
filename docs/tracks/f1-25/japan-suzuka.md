@@ -17,13 +17,10 @@ Old-school track with high aero share, fast rhythm passages, and little error to
 
 The Esses must be driven in rhythm; overdriving costs the whole sector. Spoon demands a clean second apex for the long straight. In 130R, work with a safety margin depending on tyre age.
 
-## Wikipedia Track Details
+## Shared Track Reference
 
-- Page: [Suzuka Circuit](https://en.wikipedia.org/wiki/Suzuka_Circuit).
-- 5.807 km figure-eight layout with 18 turns and a back straight that crosses over the front section.
-- Key named sections include the Esses, Degner, Hairpin, Spoon, 130R, and the final chicane.
-- Wikipedia notes the 1.2 km back straight and the split between east and west course sections.
-- Setup implication: prioritize aero confidence and platform precision through sustained rhythm changes.
+- General circuit geometry, straights, corners, and layout notes: [Suzuka Circuit](../../shared/tracks/japan-suzuka.md).
+- Keep this F1 25 file focused on game-specific setup focus, handling notes, and 2025 season context.
 
 ## 2025 Calendar Context
 

@@ -17,13 +17,10 @@ Modern semi-street circuit with long straights, fast corners, and a slow, tight 
 
 Sector 1 demands courage and clean steering inputs. The slow middle section is error-prone and needs patience on throttle. T17 exit is decisive for the straight.
 
-## Wikipedia Track Details
+## Shared Track Reference
 
-- Page: [Miami International Autodrome](https://en.wikipedia.org/wiki/Miami_International_Autodrome).
-- 5.412 km temporary circuit around Hard Rock Stadium with 19 corners.
-- Wikipedia lists an F1 qualifying average speed of roughly 224 km/h, so the track is not purely slow despite the tight middle sector.
-- The long straights reward exits from the slow complexes, especially before braking zones.
-- Setup implication: blend straight-line efficiency with traction and stable direction changes.
+- General circuit geometry, straights, corners, and layout notes: [Miami International Autodrome](../../shared/tracks/usa-miami.md).
+- Keep this F1 25 file focused on game-specific setup focus, handling notes, and 2025 season context.
 
 ## 2025 Calendar Context
 

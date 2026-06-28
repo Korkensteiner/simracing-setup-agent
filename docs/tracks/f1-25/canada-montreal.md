@@ -17,13 +17,10 @@ Fast stop-and-go track with walls, hard braking zones, and important chicane exi
 
 T6/T7 and T8/T9 need precise kerb dosage. Hairpin exit decides the long straight. The final chicane ends directly at the Wall of Champions.
 
-## Wikipedia Track Details
+## Shared Track Reference
 
-- Page: [Circuit Gilles Villeneuve](https://en.wikipedia.org/wiki/Circuit_Gilles_Villeneuve).
-- 4.361 km semi-permanent circuit with 14 turns on Notre Dame Island.
-- Wikipedia describes it as having evolved into a power track where straight-line speed is a major priority.
-- Almost half the lap runs alongside the Olympic Basin; the final chicane exits toward the famous Wall of Champions.
-- Setup implication: combine low drag and strong braking stability with enough kerb tolerance for chicanes.
+- General circuit geometry, straights, corners, and layout notes: [Circuit Gilles Villeneuve](../../shared/tracks/canada-montreal.md).
+- Keep this F1 25 file focused on game-specific setup focus, handling notes, and 2025 season context.
 
 ## 2025 Calendar Context
 

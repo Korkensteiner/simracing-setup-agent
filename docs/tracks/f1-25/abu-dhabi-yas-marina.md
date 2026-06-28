@@ -17,13 +17,10 @@ Modern circuit with long DRS straights, technical braking zones, and a flowing f
 
 T5/hairpin exit decides the first DRS straight. The banked left in the middle section needs patience and must not be overdriven. The final sector demands clean rhythm under load.
 
-## Wikipedia Track Details
+## Shared Track Reference
 
-- Page: [Yas Marina Circuit](https://en.wikipedia.org/wiki/Yas_Marina_Circuit).
-- 5.281 km modern layout with 16 turns after the 2021 redesign.
-- Key sections include the T5 hairpin, two long DRS straights, the banked T9 left-hander, and the technical hotel/marina final sector.
-- The redesign removed several slower complexes to improve flow and overtaking potential.
-- Setup implication: protect exits onto the straights while keeping enough rotation for the final sector.
+- General circuit geometry, straights, corners, and layout notes: [Yas Marina Circuit](../../shared/tracks/abu-dhabi-yas-marina.md).
+- Keep this F1 25 file focused on game-specific setup focus, handling notes, and 2025 season context.
 
 ## 2025 Calendar Context
 

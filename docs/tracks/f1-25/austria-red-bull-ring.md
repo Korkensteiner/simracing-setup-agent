@@ -17,13 +17,10 @@ Short lap with long full-throttle passages, major elevation changes, and strict 
 
 T1 and T3 reward early throttle but punish wheelspin. T4 is downhill and easy to overdrive. Sector 3 is fast, but track limits decide lap validity.
 
-## Wikipedia Track Details
+## Shared Track Reference
 
-- Page: [Red Bull Ring](https://en.wikipedia.org/wiki/Red_Bull_Ring).
-- 4.318 km layout with 10 turns and major elevation change.
-- The lap is built around uphill acceleration/braking into T1 and T3, then downhill braking toward T4.
-- Short lap distance magnifies small errors, especially exits leading onto full-throttle sections.
-- Setup implication: traction and braking stability must survive kerb use without giving away sector 3 front confidence.
+- General circuit geometry, straights, corners, and layout notes: [Red Bull Ring](../../shared/tracks/austria-red-bull-ring.md).
+- Keep this F1 25 file focused on game-specific setup focus, handling notes, and 2025 season context.
 
 ## 2025 Calendar Context
 

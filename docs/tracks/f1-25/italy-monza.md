@@ -17,13 +17,10 @@ Extremely fast low-downforce track with heavy braking zones and chicane-heavy ke
 
 T1/T2 demands maximum braking stability and clean exit. Lesmo 2 is more important than Lesmo 1 because the DRS straight follows. Ascari needs balance across several kerbs.
 
-## Wikipedia Track Details
+## Shared Track Reference
 
-- Page: [Monza Circuit](https://en.wikipedia.org/wiki/Monza_Circuit).
-- 5.793 km layout with 11 turns and the strongest low-downforce identity on the calendar.
-- Important sections include Rettifilo, Roggia, the two Lesmos, Ascari, and Curva Alboreto/Parabolica.
-- Long straights dominate lap time, but chicanes and kerb usage decide whether low drag is usable.
-- Setup implication: minimum wing only works if braking stability and kerb recovery stay controlled.
+- General circuit geometry, straights, corners, and layout notes: [Monza Circuit](../../shared/tracks/italy-monza.md).
+- Keep this F1 25 file focused on game-specific setup focus, handling notes, and 2025 season context.
 
 ## 2025 Calendar Context
 
