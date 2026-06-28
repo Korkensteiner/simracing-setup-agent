@@ -1,5 +1,7 @@
 # Setup Agent
 
+![Simracing Setup Agent logo](docs/assets/logo.png)
+
 This repository collects knowledge and documentation for creating, understanding, and comparing racing setups for racing simulators.
 
 It is not a software or coding project. The goal is to make setup work reproducible: which simulation is being driven, which track is relevant, which vehicle is used, which conditions applied, and why a setup was changed in a specific direction.
@@ -20,8 +22,9 @@ The documentation should not only collect values, but also explain which problem
 
 All content lives in the `docs/` folder.
 
-Planned structure:
+Current structure:
 
+- `docs/assets/` - repository images and other documentation assets, including the project logo.
 - `.agents/` - agent guides, for example the generic Setup Agent.
 - `.codex/skills/` - repository-local Codex skills for repeatable setup workflows.
 - `docs/simulations/` - information about individual simulators, physics models, tyre behaviour, and setup menus.
@@ -29,13 +32,14 @@ Planned structure:
 - `docs/setups/` - concrete setups by simulator, vehicle, track, and conditions.
 - `docs/shared/` - general setup principles that apply across multiple simulators.
 - `docs/notes/` - test notes, comparisons, open questions, and stint findings.
+- `docs/templates/` - setup and track templates for repeatable documentation.
 
-Documentation areas currently exist for `f1-25` and `f1-26`.
+Documentation areas currently exist for `f1-25`, `f1-26`, and `assetto-corsa`.
 
 Example setup file:
 
 ```text
-docs/setups/acc/gt3/spa-francorchamps/dry-race-stable.md
+docs/setups/assetto-corsa/red-bull-ring-gp/tatuus-fa01/dry-hotlap.md
 ```
 
 ## Documentation Principle
