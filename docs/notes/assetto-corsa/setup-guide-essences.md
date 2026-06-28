@@ -2,6 +2,13 @@
 
 ## Sources
 
+- docs/shared/vehicle-setup-reference.md
+- docs/simulations/assetto-corsa/setup-reference.md
+- https://steamcommunity.com/sharedfiles/filedetails/?id=260129087
+- https://driver61.com/wp-content/uploads/2021/04/Driver61-Assetto-Corsa-Competizione-Setup-Guide-V1.pdf
+- https://en.wikipedia.org/wiki/Racing_setup
+- https://coachdaveacademy.com/tutorials/the-ultimate-acc-car-setup-guide/
+- https://traxion.gg/assetto-corsa-competizione-basic-setup-guide/
 - https://steamcommunity.com/sharedfiles/filedetails/?id=2231125504
 - docs/shared/setup-principles.md
 
@@ -49,3 +56,5 @@ Assetto Corsa setups should first establish stability, traction, and reproducibl
 ## Working Rule
 
 Every Assetto Corsa setup note separates `Source`, `Derivation`, `Assumption`, and `Test Result`. Exact values from community guides are not adopted if vehicle, track, conditions, and version are missing.
+
+For detailed option-by-option effects, use [../../shared/vehicle-setup-reference.md](../../shared/vehicle-setup-reference.md). For Assetto Corsa-specific differences and AC/ACC comparison, use [../../simulations/assetto-corsa/setup-reference.md](../../simulations/assetto-corsa/setup-reference.md). For dedicated ACC setup work, use [../../simulations/assetto-corsa-competizione/setup-reference.md](../../simulations/assetto-corsa-competizione/setup-reference.md).

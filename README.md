@@ -34,12 +34,13 @@ Current structure:
 - `docs/notes/` - test notes, comparisons, open questions, and stint findings.
 - `docs/templates/` - setup and track templates for repeatable documentation.
 
-Documentation areas currently exist for `f1-25`, `f1-26`, and `assetto-corsa`.
+Documentation areas currently exist for `f1-25`, `f1-26`, `assetto-corsa`, and `assetto-corsa-competizione`.
 
 Example setup file:
 
 ```text
 docs/setups/assetto-corsa/red-bull-ring-gp/tatuus-fa01/dry-hotlap.md
+docs/setups/assetto-corsa-competizione/monza/ferrari-296-gt3/dry-race-stable.md
 ```
 
 ## Documentation Principle
@@ -56,6 +57,8 @@ A good setup document always describes the context:
 Changes should be described with effect and reason. Instead of only noting values, the document should make clear why a value was changed and how the car behaves afterwards.
 
 General circuit information belongs in `docs/shared/tracks/` first. Simulator-specific track files should link to the shared profile and only add game-specific behaviour, setup focus, calendar context, or vehicle-class interpretation.
+
+General vehicle setup physics belong in `docs/shared/vehicle-setup-reference.md`. Simulator-specific setup menus, value ranges, tyre windows, and source conflicts belong in `docs/simulations/<simulation>/`.
 
 ## Contributing
 

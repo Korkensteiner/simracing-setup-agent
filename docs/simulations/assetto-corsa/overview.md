@@ -17,6 +17,7 @@ Evaluated on 2026-06-15. The Steam page shows the guide `Beginner Setup Guide` f
 - Setup options can be missing or named differently depending on vehicle.
 - Mod vehicles can have different physics, different setup ranges, and different tyre data.
 - Assists, tyre model, track grip, and temperatures are important for comparability.
+- General setup physics are documented in [../../shared/vehicle-setup-reference.md](../../shared/vehicle-setup-reference.md); Assetto Corsa-specific interpretation is documented in [setup-reference.md](setup-reference.md). Dedicated ACC documentation lives in [../assetto-corsa-competizione/](../assetto-corsa-competizione/).
 
 ## To Document
 

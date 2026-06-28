@@ -6,6 +6,8 @@ This file describes the setup areas for Assetto Corsa. Unlike F1 25/F1 26, there
 
 Sources:
 
+- docs/shared/vehicle-setup-reference.md
+- docs/simulations/assetto-corsa/setup-reference.md
 - https://steamcommunity.com/sharedfiles/filedetails/?id=2231125504
 - docs/shared/setup-principles.md
 
@@ -48,3 +50,5 @@ Sources:
 ## Working Rule
 
 Assetto Corsa values are documented only vehicle- and track-specifically. If a source only describes a general direction, it is marked as `Derived`; concrete numbers remain `TBD` until they have been validated in the vehicle.
+
+Use [setup-reference.md](setup-reference.md) for detailed AC/ACC source synthesis and [../../shared/vehicle-setup-reference.md](../../shared/vehicle-setup-reference.md) for simulator-independent setup physics.
