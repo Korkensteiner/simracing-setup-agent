@@ -15,6 +15,8 @@ A good setup comes from controlled testing, not random adjustment. Use a reprodu
 
 Basic rule: make only one relevant change at a time. If several values are changed at once, the effect can no longer be traced cleanly.
 
+Repository workflow: use [race-engineer-workflow.md](race-engineer-workflow.md) for the full engineer-style loop: collect context, classify by driving phase, diagnose multiple possible causes, recommend one change, test, and store feedback. Use [diagnosis-knowledge-base.md](diagnosis-knowledge-base.md) for shared rule structure and starter priorities.
+
 ## Setup Order
 
 1. Drive a baseline and note problems.

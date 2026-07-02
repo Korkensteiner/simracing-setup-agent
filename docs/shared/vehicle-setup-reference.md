@@ -6,6 +6,8 @@ This document is the simulator-independent setup knowledge base. It describes ve
 
 Simulation-specific value ranges, menu names, tyre windows, available parameters, homologation limits, and car-specific exceptions must stay in the relevant `docs/simulations/<sim>/` and `docs/setups/<sim>/` files.
 
+For the engineer-style diagnosis loop, use [race-engineer-workflow.md](race-engineer-workflow.md). For data-driven shared diagnosis rules and starting priorities, use [diagnosis-knowledge-base.md](diagnosis-knowledge-base.md).
+
 ## Source Basis
 
 | Source | Scope Used Here | Quality Notes |
