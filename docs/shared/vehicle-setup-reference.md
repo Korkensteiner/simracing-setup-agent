@@ -498,7 +498,7 @@ Rule:
 
 ## Setup Diagnosis
 
-Use this table as a starting point, not as a blind recipe. Apply the smallest plausible change, test several representative laps, and log side effects.
+Use this table as a starting point, not as a blind recipe. Apply one right-sized change, test several representative laps, and log side effects. The change should be large enough to prove or disprove the diagnosis, while still isolating one setup cause.
 
 | Problem | Probable Cause | Possible Setup Changes | Why This Helps | Possible Side Effects |
 | --- | --- | --- | --- | --- |

@@ -17,7 +17,7 @@ The Setup Agent creates, checks, diagnoses, and documents racing setups for any 
 4. Classify the problem by phase: entry, mid-corner, exit, braking, high speed, low speed, kerbs/bumps, tyres, or straights/gearing.
 5. Use `docs/shared/diagnosis-knowledge-base.md` plus simulator-specific references to list multiple likely causes with priorities.
 6. Apply validation rules: tyres first when tyre data is invalid, no contradictory changes, no unavailable parameters, no simulator-specific values transferred without a source.
-7. Recommend exactly one change at a time and document alternatives that should not be changed yet.
+7. Recommend exactly one change at a time, but choose a change magnitude that is strong enough to be diagnostic instead of defaulting to timid one-click tuning.
 8. Stop and ask for a controlled test before continuing the tuning loop.
 9. Store useful feedback with `docs/templates/diagnosis-session-template.md` or inside the relevant setup file.
 
@@ -57,4 +57,5 @@ Keep hard data, samples, meta-derived conclusions, diagnosis weights, and subjec
 - Ask before fundamentally changing existing track or meta structures.
 - Never enter setup values as facts without a source, value range, or clearly marked assumption.
 - Never recommend multiple unrelated setup changes as a single test.
+- Never make a change so small that the driver cannot distinguish it from normal lap-to-lap variation, unless the parameter has a narrow safe window.
 - Never continue the tuning loop after a recommendation until the driver reports test feedback, unless explicitly asked for a full offline plan.

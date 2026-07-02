@@ -14,7 +14,7 @@ Use this workflow for all simulators unless a simulator-specific document gives 
 | Information Collector | Gather simulator, vehicle, session, setup, driver, hardware, assists, and test conditions. | Completed context table or clearly marked `TBD` fields. |
 | Problem Classifier | Convert the report into one or more phase-specific problem categories. | Structured problem labels such as `corner-entry-understeer` or `exit-wheelspin`. |
 | Diagnosis Engine | Map each problem label to multiple possible causes with confidence weights. | Ranked cause list, source status, and rejected causes. |
-| Recommendation Engine | Rank possible changes, apply validation constraints, and select one change only. | One recommended change plus alternatives and explicit do-not-change areas. |
+| Recommendation Engine | Rank possible changes, choose an appropriate change magnitude, apply validation constraints, and select one change only. | One recommended change plus alternatives and explicit do-not-change areas. |
 | Explanation Generator | Explain the expected effect, why it should help, side effects, and what to watch during the test. | Driver-facing setup note. |
 | Test Workflow | Stop after the recommendation and ask for controlled laps. | Test instruction and feedback options. |
 | Learning / Feedback | Store the result and use repeated success/failure to adjust future priority. | Feedback log entry tied to simulator, car, problem, change, and outcome. |
@@ -93,6 +93,22 @@ Every recommendation must include:
 
 If exact current values are missing, recommend the next evidence-gathering step instead of inventing a numeric target.
 
+## Change Magnitude
+
+One change at a time does not mean the smallest possible change. A professional setup test should be large enough for the driver to feel and measure, while still isolating one cause.
+
+Choose the magnitude from the problem severity, setup range, and risk:
+
+| Situation | Magnitude Rule |
+| --- | --- |
+| Mild symptom, car already close, race/endurance target | Use a small-to-medium change to avoid disturbing a usable baseline. |
+| Clear repeated symptom, driver says the current setup is not effective | Use a medium change that is clearly felt within a short test. |
+| Severe blocker, car cannot attack the relevant corner/phase | Use a large but still plausible change inside the normal setup range. |
+| Geometry, tyre pressure, brake bias, or values with narrow safe windows | Use smaller increments and explain the safety reason. |
+| ARB, wing, differential, ride height, gearing, or electronics with broad ranges | Use a meaningful step based on the available range and track demand. |
+
+Avoid timid tuning. If a change is so small that the driver cannot distinguish it from lap variation, it is not a useful diagnostic test. If the first meaningful change overshoots, the next step can split the difference.
+
 ## Validation Constraints
 
 Run these checks before emitting a recommendation:
@@ -101,7 +117,7 @@ Run these checks before emitting a recommendation:
 | --- | --- |
 | No contradiction | Do not soften and stiffen the same component in the same recommendation. |
 | Tyres first | If pressures, temperatures, or tyre state are unknown or outside the simulator's window, fix or measure tyres before deeper balance tuning. |
-| One change | Do not combine unrelated setup changes in one test. Coupled changes are allowed only when the simulator requires them and must be documented as one coupled adjustment. |
+| One change | Do not combine unrelated setup changes in one test. The single change may still be medium or large enough to be diagnostic. Coupled changes are allowed only when the simulator requires them and must be documented as one coupled adjustment. |
 | Phase fit | Do not recommend dampers for a basic balance problem until brake bias, differential, ARB, aero, tyre, and driver-input causes have been considered. |
 | Availability | Do not recommend a setup parameter that the specific car or simulator does not expose. |
 | Session fit | Do not use hotlap-only instability for race, wet, endurance, or controller-stable targets unless the user explicitly accepts that trade-off. |

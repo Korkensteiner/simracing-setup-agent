@@ -38,7 +38,7 @@ Classify the report by phase before changing the setup: entry, mid-corner, exit,
 
 ## Step 5: Recommend One Change
 
-Rank candidate changes, apply validation constraints, and recommend exactly one change at a time. Include expected effect, side effects, what the driver should watch, and what not to change yet. If tyre pressures, temperatures, or current setup values are missing, recommend measurement or baseline collection instead of inventing a value.
+Rank candidate changes, apply validation constraints, and recommend exactly one change at a time. The single change must be large enough to diagnose the cause; do not default to one-click tuning when the symptom is clear and the setup range allows a stronger move. Include expected effect, side effects, what the driver should watch, and what not to change yet. If tyre pressures, temperatures, or current setup values are missing, recommend measurement or baseline collection instead of inventing a value.
 
 ## Step 6: Produce Output
 
@@ -49,6 +49,7 @@ For a complete setup, use these sections: `Context`, `Setup Values`, `Target`, `
 - Verify every exact value has a source, prior baseline, or marked assumption.
 - Explain each tuning change with symptom, reason, and expected effect.
 - Do not recommend multiple unrelated setup changes in one test.
+- Scale change magnitude to symptom severity, available setup range, and risk.
 - Stop after the recommendation and ask for controlled feedback before continuing.
 - Keep simulator-specific meta out of `docs/shared/`.
 - Do not add build/test/code tooling for setup documentation tasks.

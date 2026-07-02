@@ -52,7 +52,7 @@ Field meanings:
 | Conditions | Current brake bias is known; understeer appears during braking, trail braking, or brake release; rear is stable enough to accept slightly more rotation. |
 | Possible Causes | Brake bias too far forward `35%`; front ARB/spring too stiff `20%`; diff coast/preload too locked `20%`; front tyre pressure/temperature issue `15%`; front aero/contact patch issue `10%`. |
 | Priority | 85 when tyre data is credible; 55 when tyre data is unknown. |
-| Recommended Change | Move brake bias rearward by the smallest available step. |
+| Recommended Change | Move brake bias rearward by a calibrated step. Use a small step for mild push or narrow brake windows; use a medium step when entry understeer is clear and repeatable. |
 | Expected Effect | More rotation during braking and brake release; easier nose placement on entry. |
 | Side Effects | More rear instability or rear locking if moved too far. |
 | Validation | Do not use if rear locking, brake instability, or entry oversteer is already the main issue. Check tyres first if pressures or temperatures are outside the known window. |
@@ -68,7 +68,7 @@ Field meanings:
 | Conditions | Vehicle exposes coast differential or preload; problem appears after initial braking while coasting or releasing brake. |
 | Possible Causes | Coast/preload too locked `35%`; brake bias too forward `25%`; front mechanical grip lacking `20%`; front tyre issue `10%`; driver releases brake too abruptly `10%`. |
 | Priority | 75 if diff setting is available; 40 if simulator hides diff coast/power. |
-| Recommended Change | Reduce coast locking or preload by the smallest available step. |
+| Recommended Change | Reduce coast locking or preload by a calibrated step that is large enough to change entry rotation without creating obvious lift-off oversteer. |
 | Expected Effect | Freer rotation into the apex and less push while off throttle. |
 | Side Effects | More lift-off oversteer, brake-release instability, or rear tyre heat. |
 | Validation | Do not use for ACC GT3 power/coast unless the setup screen exposes it; use preload only where that is the available diff tool. |
@@ -84,7 +84,7 @@ Field meanings:
 | Conditions | Problem is steady-state near apex, not caused by braking, throttle, or cold/overheated tyres. |
 | Possible Causes | Front roll stiffness too high `30%`; rear too soft/planted `20%`; front aero/contact patch lacking `20%`; tyre pressure/temperature issue `20%`; excessive steering/sliding `10%`. |
 | Priority | 80 when tyres are in range; 45 when tyre state is unknown. |
-| Recommended Change | Soften front ARB by one step if available. |
+| Recommended Change | Soften front ARB by a meaningful step. If the ARB range is broad and mid-corner push is severe, use more than one click/value step rather than a token change. |
 | Expected Effect | More front mechanical grip and less scrub at apex. |
 | Side Effects | Slower response, more body roll, possible high-speed platform loss. |
 | Validation | Do not use if the car is already lazy in direction changes because of excessive softness or if bottoming is present. |
@@ -100,7 +100,7 @@ Field meanings:
 | Conditions | Driven wheels spin during throttle application; tyre pressure/temperature and throttle input are credible; vehicle exposes power differential or preload. |
 | Possible Causes | Power diff too locked/aggressive `35%`; rear ARB/spring too stiff `20%`; rear pressure/temperature wrong `20%`; TC too low or inconsistent `15%`; gearing too short `10%`. |
 | Priority | 80 if diff is available; 65 if electronics are the primary exposed tool. |
-| Recommended Change | Reduce power locking by the smallest available step, or reduce preload if preload is the relevant exposed diff tool. |
+| Recommended Change | Reduce power locking by a calibrated step, or reduce preload if preload is the relevant exposed diff tool. Make the change large enough to clearly alter exit traction behaviour. |
 | Expected Effect | Smoother torque delivery and less combined-wheel snap on exit. |
 | Side Effects | More inside-wheel spin, softer acceleration, less direct drive. |
 | Validation | If tyres are clearly outside their window, correct pressures first. If the simulator uses TC as the main traction tool, rank TC before mechanical changes. |
@@ -116,7 +116,7 @@ Field meanings:
 | Conditions | Front tyres lock before the rear under representative braking; brake temperatures and tyre state are not obviously invalid. |
 | Possible Causes | Brake bias too far forward `45%`; brake pressure too high `20%`; front tyre pressure/temperature issue `20%`; ABS too low `10%`; bump/track surface issue `5%`. |
 | Priority | 90 if brake bias is adjustable. |
-| Recommended Change | Move brake bias rearward by the smallest available step. |
+| Recommended Change | Move brake bias rearward by a calibrated step, respecting the simulator's brake-bias sensitivity and rear-lock risk. |
 | Expected Effect | Less front locking and better use of rear braking force. |
 | Side Effects | Rear instability or rear locking if moved too far. |
 | Validation | Do not move rearward if rear lockups or brake-entry oversteer are already present. |
@@ -132,7 +132,7 @@ Field meanings:
 | Conditions | Rear locks or rotates first under braking. |
 | Possible Causes | Brake bias too rearward `45%`; coast/preload too open `20%`; rear toe/stability too low `15%`; rear damping too aggressive `10%`; tyre pressure/temperature issue `10%`. |
 | Priority | 90 if brake bias is adjustable. |
-| Recommended Change | Move brake bias forward by the smallest available step. |
+| Recommended Change | Move brake bias forward by a calibrated step, respecting the simulator's brake-bias sensitivity and front-lock risk. |
 | Expected Effect | More rear stability during braking and less rear lock. |
 | Side Effects | More entry understeer or front locking. |
 | Validation | Do not use if front locking is already the primary blocker. |
@@ -148,7 +148,7 @@ Field meanings:
 | Conditions | Instability happens in medium/high-speed corners or braking zones where aero is active; not primarily a kerb strike or bottoming event. |
 | Possible Causes | Rear aero too low `35%`; ride-height/rake platform unstable `25%`; rear toe/stability too low `15%`; rear damping too free/aggressive `15%`; tyre pressure/temperature issue `10%`. |
 | Priority | 80 if top-speed loss is acceptable; 60 on very long-straight tracks. |
-| Recommended Change | Add rear wing by the smallest available step. If no rear-wing adjustment exists, reduce front aero by the smallest available step. |
+| Recommended Change | Add rear wing by a meaningful step. If no rear-wing adjustment exists, reduce front aero by a meaningful step. For severe high-speed instability, do not hide behind a one-click change unless the aero range is very narrow. |
 | Expected Effect | More rear support and confidence at speed. |
 | Side Effects | More drag, more high-speed understeer, lower terminal speed. |
 | Validation | Check bottoming first if the report mentions scraping, sparks, compression loss, or kerb hits. |
@@ -164,7 +164,7 @@ Field meanings:
 | Conditions | Symptom occurs when striking kerbs, bumps, or surface edges; smooth-track balance is otherwise acceptable. |
 | Possible Causes | Fast bump too stiff `30%`; ride height too low or bottoming `25%`; bumpstop engages too early/harshly `20%`; spring/ARB too stiff `15%`; fast rebound recovery issue `10%`. |
 | Priority | 85 when the trigger is clearly impact-related. |
-| Recommended Change | Reduce fast bump by one step on the affected axle if available. |
+| Recommended Change | Reduce fast bump by a meaningful step on the affected axle if available. Kerb problems need a visible compliance change, not a barely detectable click. |
 | Expected Effect | Better kerb absorption and more tyre contact after impact. |
 | Side Effects | Less platform precision and possible extra movement after kerbs. |
 | Validation | If bottoming is present, raise ride height or adjust travel before damper tuning. |
